@@ -1,0 +1,13 @@
+* text=auto eol=lf
+
+# Keep byte-level experiment inputs identical across Windows checkouts.
+findkin/models.py -text
+findkin/data.py -text
+findkin/lfw_tune.py -text
+findkin/lfw_tune_select.py -text
+findkin/lfw_compliance_shift.py -text
+findkin/evaluate.py -text
+findkin/retrieval.py -text
+findkin/robustness.py -text
+results/lfw/** -text
+results/supplementary/** -text

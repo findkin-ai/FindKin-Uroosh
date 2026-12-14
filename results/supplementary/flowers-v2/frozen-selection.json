@@ -1,0 +1,54 @@
+{
+  "mobilenet_recipe": "Higher resolution 128 px",
+  "checkpoints": {
+    "Statistical baseline": {
+      "file": "statistics.joblib",
+      "sha256": "7c045c08fe8e7422180ac00194bc961b7af6a5808acdb4235299b910dac969ac",
+      "bytes": 1721,
+      "parameters": 28,
+      "resolution": 128,
+      "pretrained": false
+    },
+    "Custom CNN": {
+      "file": "model-2.pt",
+      "sha256": "a709692879ec7500ca19c52af9ff1210d1ea909567bc76319c990f660a734d28",
+      "bytes": 44877,
+      "parameters": 10412,
+      "resolution": 96,
+      "pretrained": false
+    },
+    "Texture CNN": {
+      "file": "model-3.pt",
+      "sha256": "9efa7b52860c5ad64264e302acec98750d7405e311a30c2e972c20a40afdbdcc",
+      "bytes": 52382,
+      "parameters": 11188,
+      "resolution": 96,
+      "pretrained": false
+    },
+    "ResNet18": {
+      "file": "model-4.pt",
+      "sha256": "b0f550ecbde99485652b287f68e3b5e9597df7eb472d1fda224357022d35c29d",
+      "bytes": 44791243,
+      "parameters": 11178564,
+      "resolution": 96,
+      "pretrained": true
+    },
+    "EfficientNet-B0": {
+      "file": "model-5.pt",
+      "sha256": "22a1ccf599343b9647a74810baac3fbe30d2f56118c38510947a29d6772cc7fd",
+      "bytes": 16340143,
+      "parameters": 4012672,
+      "resolution": 96,
+      "pretrained": true
+    },
+    "MobileNetV3-Small": {
+      "file": "model-6.pt",
+      "sha256": "0011d849923b4edc83add71d8aacf4f82ac093c397158db57da85ab6d8dc8293",
+      "bytes": 3843547,
+      "parameters": 929316,
+      "resolution": 128,
+      "pretrained": true
+    }
+  },
+  "validation_sha256": "73b42bc6d51e7c98f26b6f22e143857ba56e837e9b07916f55b5831654948622"
+}

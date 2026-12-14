@@ -1,0 +1,128 @@
+{
+  "validation_grouped_cv": {
+    "cosine": {
+      "unknown_accepts": 3,
+      "unknown_count": 100,
+      "unknown_far": 0.03,
+      "unknown_far_upper95_one_sided": 0.07571079374983006,
+      "correct_known_accepts": 2,
+      "known_count": 80,
+      "correct_known_accept_rate": 0.025,
+      "known_wrong_accepts": 3,
+      "known_rejections": 75,
+      "accepted_precision": 0.25,
+      "correctness_auc": 0.6309844002151694,
+      "correctness_ap": 0.15044992055683432
+    },
+    "distinct_identity_margin": {
+      "unknown_accepts": 2,
+      "unknown_count": 100,
+      "unknown_far": 0.02,
+      "unknown_far_upper95_one_sided": 0.06161920039604067,
+      "correct_known_accepts": 1,
+      "known_count": 80,
+      "correct_known_accept_rate": 0.0125,
+      "known_wrong_accepts": 0,
+      "known_rejections": 79,
+      "accepted_precision": 0.3333333333333333,
+      "correctness_auc": 0.6078536847767618,
+      "correctness_ap": 0.17790787203588193
+    },
+    "logistic_fusion": {
+      "unknown_accepts": 5,
+      "unknown_count": 100,
+      "unknown_far": 0.05,
+      "unknown_far_upper95_one_sided": 0.10225337764327444,
+      "correct_known_accepts": 2,
+      "known_count": 80,
+      "correct_known_accept_rate": 0.025,
+      "known_wrong_accepts": 2,
+      "known_rejections": 76,
+      "accepted_precision": 0.2222222222222222,
+      "correctness_auc": 0.6256051640667025,
+      "correctness_ap": 0.1252777693755749
+    }
+  },
+  "calibration_grouped_cv": {
+    "constant": {
+      "brier": 0.05744598765432098,
+      "log_loss": 0.2306405087946374,
+      "ece": 0.0,
+      "correctness_auc": 0.46126949973103826,
+      "correctness_ap": 0.057070707070707064
+    },
+    "logistic_cosine": {
+      "brier": 0.056728762323296086,
+      "log_loss": 0.2248856536742461,
+      "ece": 0.0034859686250722655,
+      "correctness_auc": 0.6116191500806886,
+      "correctness_ap": 0.11930466433159417
+    },
+    "logistic_top_and_margin": {
+      "brier": 0.05722455978405291,
+      "log_loss": 0.2266523742626298,
+      "ece": 0.009513783065043253,
+      "correctness_auc": 0.6256051640667025,
+      "correctness_ap": 0.1252777693755749
+    },
+    "isotonic_cosine": {
+      "brier": 0.06094754743033652,
+      "log_loss": 0.4146190954971591,
+      "ece": 0.024181665288032506,
+      "correctness_auc": 0.531199569661108,
+      "correctness_ap": 0.09808055184479814
+    }
+  },
+  "gate": "cosine",
+  "cutoff": 0.9821513891220093,
+  "fusion": {
+    "kind": "logistic",
+    "columns": [
+      0,
+      1
+    ],
+    "center": [
+      0.9448098245594236,
+      0.01419480972819858
+    ],
+    "scale": [
+      0.02964532301586746,
+      0.013214970057300775
+    ],
+    "coef": [
+      0.4801766724443908,
+      0.41607393420426186
+    ],
+    "intercept": -2.9121377492275524
+  },
+  "probability_method": "logistic_cosine",
+  "constant_validation_prevalence": 0.06111111111111111,
+  "probability_fit": {
+    "kind": "logistic",
+    "columns": [
+      0
+    ],
+    "center": [
+      0.9448098245594236
+    ],
+    "scale": [
+      0.02964532301586746
+    ],
+    "coef": [
+      0.5168753703880872
+    ],
+    "intercept": -2.832036383396136
+  },
+  "refitted_validation": {
+    "unknown_accepts": 5,
+    "unknown_count": 100,
+    "unknown_far": 0.05,
+    "unknown_far_upper95_one_sided": 0.10225337764327444,
+    "correct_known_accepts": 3,
+    "known_count": 80,
+    "correct_known_accept_rate": 0.0375,
+    "known_wrong_accepts": 3,
+    "known_rejections": 74,
+    "accepted_precision": 0.2727272727272727
+  }
+}

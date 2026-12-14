@@ -1,0 +1,81 @@
+{
+  "scope": "identity-grouped out-of-fold original validation; 180 queries",
+  "bins": 10,
+  "methods": {
+    "logistic_cosine": {
+      "brier": 0.12946222866798715,
+      "ece": 0.048213889203839365,
+      "bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "count": 61,
+          "mean_confidence": 0.06318313152316625,
+          "accuracy": 0.08196721311475409
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 57,
+          "mean_confidence": 0.14265559901825559,
+          "accuracy": 0.15789473684210525
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.30000000000000004,
+          "count": 28,
+          "mean_confidence": 0.24350421537134545,
+          "accuracy": 0.10714285714285714
+        },
+        {
+          "lower": 0.30000000000000004,
+          "upper": 0.4,
+          "count": 15,
+          "mean_confidence": 0.34002433632051116,
+          "accuracy": 0.4
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 8,
+          "mean_confidence": 0.4503890109927281,
+          "accuracy": 0.5
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6000000000000001,
+          "count": 8,
+          "mean_confidence": 0.5625949928867694,
+          "accuracy": 0.5
+        },
+        {
+          "lower": 0.6000000000000001,
+          "upper": 0.7000000000000001,
+          "count": 3,
+          "mean_confidence": 0.6504535390325134,
+          "accuracy": 1.0
+        }
+      ]
+    },
+    "constant": {
+      "brier": 0.15414737654320987,
+      "ece": 0.02500000000000001,
+      "bins": [
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 144,
+          "mean_confidence": 0.1857638888888889,
+          "accuracy": 0.2013888888888889
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.30000000000000004,
+          "count": 36,
+          "mean_confidence": 0.20138888888888895,
+          "accuracy": 0.1388888888888889
+        }
+      ]
+    }
+  }
+}

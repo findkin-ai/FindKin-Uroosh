@@ -1,0 +1,2 @@
+Dataset,ECE_before,ECE_after,Offset,Inverse_Temperature,Threshold_Source
+synthetic validation/test,0.0,0.0,-1.1920928955078125e-07,11.719387107309695,validation median cosine top-score

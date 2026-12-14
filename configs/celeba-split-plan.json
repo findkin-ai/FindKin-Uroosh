@@ -1,0 +1,24 @@
+{
+  "approval": "Student approved held-out identity protocol and seed-42 local CPU pilot on 2026-12-13.",
+  "protocol": "heldout_identity",
+  "seed": 42,
+  "identity_counts": {
+    "train": 160,
+    "validation_known": 30,
+    "validation_unknown": 30,
+    "test_known": 40,
+    "test_unknown": 40
+  },
+  "images_per_identity": {
+    "train": 12,
+    "gallery": 2,
+    "query": 3,
+    "unknown": 4,
+    "shift": 2
+  },
+  "shift_attributes": [
+    "Eyeglasses",
+    "Wearing_Hat",
+    "Blurry"
+  ]
+}

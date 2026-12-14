@@ -1,0 +1,45 @@
+{
+  "protocol": "flower-quality-followup-v2",
+  "seed": 16341,
+  "archive_sha256": "4c54ace7911aaffe13a365c34f650e71dd5bf1be0a58b464e5a7183e3e595d9c",
+  "previous_manifest_sha256": "4419727ca1451f3f024e0ec34532ba4ea75151ad87a225801a11349d3f16fbbe",
+  "source_manifest_sha256": "0cfe36d6fa6ddaed454c59bae899d09dea5251f0bd4ead2b07b8ba7eef988485",
+  "per_species": {
+    "train": 48,
+    "validation": 12,
+    "test": 12,
+    "shift": 12
+  },
+  "labels": [
+    "Clean",
+    "Blur",
+    "Low illumination",
+    "JPEG compression"
+  ],
+  "canonical_resolution": 128,
+  "normal_model_resolution": 96,
+  "torch_threads": 4,
+  "batch_size": 48,
+  "custom_epochs": 12,
+  "custom_lr": 0.003,
+  "head_epochs": 16,
+  "head_lr": 0.008,
+  "fine_tune_tail_lr": 0.0002,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "selection": "Earliest maximum validation macro F1 per recipe. Best pretrained MobileNet recipe on validation; first-listed breaks ties.",
+  "model_weight_hashes": {
+    "ResNet18": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "MobileNetV3-Small": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+    "EfficientNet-B0": "7f5810bc96def8f7552d5b7e68d53c4786f81167d28291b21c0d90e1fca14934"
+  },
+  "software": {
+    "python": "3.13.7",
+    "torch": "2.14.1+cpu"
+  },
+  "code_sha256": {
+    "run_quality_followup.py": "92dc1ca549709890f61def7b6d2c646c843e9bde6800da2c586bfb6d0d519f7d",
+    "quality_followup_models.py": "93081eff1259f1e4263ddd596b96acc1f719ba6c1db05c87c60cdba0b2de0896",
+    "quality_followup_data.py": "8923bbd487112347bb6ba117b8e6b2d8890d595108a18deea062efa3e4a5b730"
+  }
+}

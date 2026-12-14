@@ -1,0 +1,4 @@
+dataset,scope,identities,images,train,val,test,visibility,pose,scene,full_dataset_size,subset_actual_size
+Synthetic identity proxy,controlled development benchmark,24,288,192,24,72,"{'occluded': 96, 'visible': 192}","{'frontal': 96, 'left': 96, 'right': 96}","{'forest': 96, 'trail': 96, 'day': 96}",N/A,288
+ForestPersons,available locally: no,N/A,0,0,0,0,N/A,N/A,N/A,96482,0
+CelebA,available locally: no,N/A,0,0,0,0,N/A,N/A,N/A,not claimed,0

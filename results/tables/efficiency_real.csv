@@ -1,0 +1,4 @@
+strategy,parameters,size_mb,latency_ms,recall_at_1
+baseline,110208,0.42214202880859375,3.4953950031194836,not_retrained
+dynamic_linear_quantized,93696,0.35915374755859375,3.2829749980010092,not_retrained
+25_percent_pruned,110208,0.42214202880859375,3.374929999699816,not_retrained

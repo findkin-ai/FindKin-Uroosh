@@ -1,0 +1,7 @@
+Component,Metric,Value,Dataset,Disclosure
+Retrieval,Recall@1,1.0,synthetic held-out test,Not CelebA or ForestPersons
+Retrieval,Recall@5,1.0,synthetic held-out test,Proxy benchmark
+Retrieval,Recall@10,1.0,synthetic held-out test,Proxy benchmark
+Retrieval,False acceptance rate,0.0,synthetic held-out test,Proxy benchmark
+Retrieval,False rejection rate,0.6527777777777778,synthetic held-out test,Proxy benchmark
+Detection,precision/recall/F1/mAP,not available,ForestPersons unavailable,No full or subset data processed

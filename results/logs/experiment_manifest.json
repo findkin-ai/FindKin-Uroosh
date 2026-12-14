@@ -1,0 +1,15 @@
+{
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "epochs": 1,
+  "synthetic_identities": 24,
+  "synthetic_images": 288,
+  "forestpersons_images_used": 0,
+  "celeba_images_used": 0,
+  "shifted_test": "32 px downsample + 5px blur + noise + 35% brightness reduction",
+  "threshold_source": "validation",
+  "full_forestpersons_claim": false
+}

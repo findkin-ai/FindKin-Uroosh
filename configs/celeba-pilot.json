@@ -1,0 +1,11 @@
+{
+  "dataset": "celeba",
+  "celeba_root": "data/raw/celeba/kaggle-v2",
+  "celeba_manifest": "data/manifests/celeba-pilot.json",
+  "seed": 42,
+  "epochs": 3,
+  "device": "cpu",
+  "batch_size": 32,
+  "image_size": 64,
+  "embedding_dim": 128
+}

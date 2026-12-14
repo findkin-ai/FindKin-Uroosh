@@ -1,0 +1,238 @@
+{
+  "seed": 34126,
+  "bootstrap_draws": 10000,
+  "scope": "Paired cluster bootstrap; fixed trained models, exploratory comparisons, no multiplicity adjustment",
+  "flowers": {
+    "prediction_sha256": "fdd2ee267d5521dbf56e74cb62e410c4b2621dbe0237daec7ad1a50c69a523ed",
+    "standard": {
+      "Statistics minus MobileNetV3-Small": {
+        "clusters": 60,
+        "accuracy": {
+          "difference": 0.11250000000000004,
+          "percentile_95_interval": [
+            0.0625,
+            0.16666666666666663
+          ]
+        },
+        "macro_f1": {
+          "difference": 0.11322794908377865,
+          "percentile_95_interval": [
+            0.06215629066125057,
+            0.16781108681949014
+          ]
+        }
+      }
+    },
+    "shift": {
+      "Texture CNN minus Statistical baseline": {
+        "clusters": 60,
+        "accuracy": {
+          "difference": 0.19583333333333336,
+          "percentile_95_interval": [
+            0.1333333333333333,
+            0.2541666666666667
+          ]
+        },
+        "macro_f1": {
+          "difference": 0.25048970057326747,
+          "percentile_95_interval": [
+            0.17678817481629627,
+            0.32343361265180304
+          ]
+        }
+      },
+      "Texture CNN minus ResNet18": {
+        "clusters": 60,
+        "accuracy": {
+          "difference": 0.02083333333333337,
+          "percentile_95_interval": [
+            -0.04583333333333339,
+            0.09166666666666667
+          ]
+        },
+        "macro_f1": {
+          "difference": 0.029020661359016486,
+          "percentile_95_interval": [
+            -0.042215675085659314,
+            0.10211323466849904
+          ]
+        }
+      },
+      "Texture CNN minus EfficientNet-B0": {
+        "clusters": 60,
+        "accuracy": {
+          "difference": 0.04166666666666663,
+          "percentile_95_interval": [
+            -0.03333333333333344,
+            0.1166666666666667
+          ]
+        },
+        "macro_f1": {
+          "difference": 0.056992822357014195,
+          "percentile_95_interval": [
+            -0.022800056774482994,
+            0.13693900874815387
+          ]
+        }
+      },
+      "Texture CNN minus MobileNetV3-Small": {
+        "clusters": 60,
+        "accuracy": {
+          "difference": 0.03749999999999998,
+          "percentile_95_interval": [
+            -0.033333333333333326,
+            0.10833333333333328
+          ]
+        },
+        "macro_f1": {
+          "difference": 0.03177539785074179,
+          "percentile_95_interval": [
+            -0.04397462668995139,
+            0.10717696749795276
+          ]
+        }
+      }
+    },
+    "paired_shift_minus_matched": {
+      "Statistical baseline": {
+        "clusters": 60,
+        "accuracy": {
+          "difference": -0.5625,
+          "percentile_95_interval": [
+            -0.6125,
+            -0.5125
+          ]
+        },
+        "macro_f1": {
+          "difference": -0.6137617388712076,
+          "percentile_95_interval": [
+            -0.6774675685018681,
+            -0.5542454369933052
+          ]
+        }
+      },
+      "Custom CNN": {
+        "clusters": 60,
+        "accuracy": {
+          "difference": -0.17916666666666664,
+          "percentile_95_interval": [
+            -0.22916666666666669,
+            -0.12916666666666665
+          ]
+        },
+        "macro_f1": {
+          "difference": -0.1478150416044971,
+          "percentile_95_interval": [
+            -0.20475979801528185,
+            -0.0973252300247478
+          ]
+        }
+      },
+      "Texture CNN": {
+        "clusters": 60,
+        "accuracy": {
+          "difference": -0.15416666666666667,
+          "percentile_95_interval": [
+            -0.2041666666666666,
+            -0.10833333333333328
+          ]
+        },
+        "macro_f1": {
+          "difference": -0.13544837587852931,
+          "percentile_95_interval": [
+            -0.18566497215679953,
+            -0.09129272787922643
+          ]
+        }
+      },
+      "ResNet18": {
+        "clusters": 60,
+        "accuracy": {
+          "difference": -0.2333333333333334,
+          "percentile_95_interval": [
+            -0.2833333333333333,
+            -0.18333333333333335
+          ]
+        },
+        "macro_f1": {
+          "difference": -0.23828659165495059,
+          "percentile_95_interval": [
+            -0.2946571018020725,
+            -0.18728132329816805
+          ]
+        }
+      },
+      "EfficientNet-B0": {
+        "clusters": 60,
+        "accuracy": {
+          "difference": -0.25,
+          "percentile_95_interval": [
+            -0.3041666666666666,
+            -0.1958333333333333
+          ]
+        },
+        "macro_f1": {
+          "difference": -0.2623449919291898,
+          "percentile_95_interval": [
+            -0.32612900141052725,
+            -0.20095701956023482
+          ]
+        }
+      },
+      "MobileNetV3-Small": {
+        "clusters": 60,
+        "accuracy": {
+          "difference": -0.2791666666666667,
+          "percentile_95_interval": [
+            -0.33333333333333337,
+            -0.22499999999999998
+          ]
+        },
+        "macro_f1": {
+          "difference": -0.2710435508236647,
+          "percentile_95_interval": [
+            -0.33342010488007934,
+            -0.21217510360773034
+          ]
+        }
+      }
+    }
+  },
+  "fei": {
+    "prediction_sha256": "2d58d6ff5392dba7a6944ec7d7200078d66d172ceeff87fa7c8e3235210c99d9",
+    "CNN minus histogram": {
+      "clusters": 50,
+      "accuracy": {
+        "difference": 0.020000000000000018,
+        "percentile_95_interval": [
+          -0.040000000000000036,
+          0.09000000000000008
+        ]
+      },
+      "macro_f1": {
+        "difference": 0.013638339527585863,
+        "percentile_95_interval": [
+          -0.05518291325032898,
+          0.08675199824538075
+        ]
+      }
+    },
+    "CNN minus mean luminance": {
+      "clusters": 50,
+      "accuracy": {
+        "difference": 0.06000000000000005,
+        "percentile_95_interval": [
+          0.010000000000000009,
+          0.1100000000000001
+        ]
+      },
+      "macro_f1": {
+        "difference": 0.05499392436143147,
+        "percentile_95_interval": [
+          0.0036477864718472306,
+          0.10821202678770529
+        ]
+      }
+    }
+  }
+}

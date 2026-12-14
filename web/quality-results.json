@@ -1,0 +1,207 @@
+{
+  "protocol": "flower-quality-v1",
+  "results_file_sha256": "be89ca3203484a314ce4732b2984fbefc8c01403cefe3501d6b02479843b26d5",
+  "sources": {
+    "train": 320,
+    "validation": 80,
+    "test": 80
+  },
+  "test_cases": 320,
+  "models": [
+    {
+      "name": "Statistical baseline",
+      "accuracy": 0.98125,
+      "precision": 0.9815759137916187,
+      "recall": 0.98125,
+      "f1": 0.9811631086971178,
+      "params": 28,
+      "trainable": 28,
+      "bytes": 1721,
+      "latency": 0.1858,
+      "p95": 0.289755,
+      "epoch": null,
+      "classes": {
+        "Clean": {
+          "precision": 0.9868421052631579,
+          "recall": 0.9375,
+          "f1-score": 0.9615384615384616,
+          "support": 80
+        },
+        "Blur": {
+          "precision": 1,
+          "recall": 1,
+          "f1-score": 1,
+          "support": 80
+        },
+        "Low illumination": {
+          "precision": 0.9518072289156626,
+          "recall": 0.9875,
+          "f1-score": 0.9693251533742331,
+          "support": 80
+        },
+        "JPEG compression": {
+          "precision": 0.9876543209876543,
+          "recall": 1,
+          "f1-score": 0.9937888198757764,
+          "support": 80
+        }
+      },
+      "confusion": [
+        [
+          75,
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          80,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          79,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          80
+        ]
+      ]
+    },
+    {
+      "name": "Custom CNN",
+      "accuracy": 0.5875,
+      "precision": 0.5804733330579195,
+      "recall": 0.5874999999999999,
+      "f1": 0.5297153159104507,
+      "params": 10412,
+      "trainable": 10412,
+      "bytes": 45175,
+      "latency": 0.54525,
+      "p95": 0.92885,
+      "epoch": 14,
+      "classes": {
+        "Clean": {
+          "precision": 0.5384615384615384,
+          "recall": 0.35,
+          "f1-score": 0.42424242424242425,
+          "support": 80
+        },
+        "Blur": {
+          "precision": 0.46710526315789475,
+          "recall": 0.8875,
+          "f1-score": 0.6120689655172413,
+          "support": 80
+        },
+        "Low illumination": {
+          "precision": 0.8163265306122449,
+          "recall": 1,
+          "f1-score": 0.898876404494382,
+          "support": 80
+        },
+        "JPEG compression": {
+          "precision": 0.5,
+          "recall": 0.1125,
+          "f1-score": 0.1836734693877551,
+          "support": 80
+        }
+      },
+      "confusion": [
+        [
+          28,
+          39,
+          5,
+          8
+        ],
+        [
+          0,
+          71,
+          8,
+          1
+        ],
+        [
+          0,
+          0,
+          80,
+          0
+        ],
+        [
+          24,
+          42,
+          5,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "MobileNetV3-Small",
+      "accuracy": 0.85625,
+      "precision": 0.8556524752232362,
+      "recall": 0.85625,
+      "f1": 0.8554411727860927,
+      "params": 929316,
+      "trainable": 2308,
+      "bytes": 3849419,
+      "latency": 6.52725,
+      "p95": 10.933365,
+      "epoch": 15,
+      "classes": {
+        "Clean": {
+          "precision": 0.7625,
+          "recall": 0.7625,
+          "f1-score": 0.7625,
+          "support": 80
+        },
+        "Blur": {
+          "precision": 0.9746835443037974,
+          "recall": 0.9625,
+          "f1-score": 0.9685534591194969,
+          "support": 80
+        },
+        "Low illumination": {
+          "precision": 0.8133333333333334,
+          "recall": 0.7625,
+          "f1-score": 0.7870967741935484,
+          "support": 80
+        },
+        "JPEG compression": {
+          "precision": 0.872093023255814,
+          "recall": 0.9375,
+          "f1-score": 0.9036144578313253,
+          "support": 80
+        }
+      },
+      "confusion": [
+        [
+          61,
+          0,
+          14,
+          5
+        ],
+        [
+          0,
+          77,
+          0,
+          3
+        ],
+        [
+          16,
+          0,
+          61,
+          3
+        ],
+        [
+          3,
+          2,
+          0,
+          75
+        ]
+      ]
+    }
+  ]
+}

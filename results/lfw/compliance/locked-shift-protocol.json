@@ -1,0 +1,58 @@
+{
+  "dataset": "original LFW locked shift",
+  "dataset_root": "data/raw/lfw/lfw_funneled",
+  "development_sha256": "c630e751c55147f323ef987c5c5cc85e2f0249f0ff8c55424decfff6cea00905",
+  "locked_sha256": "3fcc9b13b93b2e17994f4623cf616c97133ac66d22ba58f7c106f0e376da893d",
+  "baseline_operating_sha256": "edb871ec2808957b2e0ac0fdb05ae4fd0429c6f22049c5df02dc0c407d710b22",
+  "tuned_freeze_sha256": "520351a25276f3a8878596b07851b0b1213966bf83582bec0cffc65bc455992d",
+  "fresh_result_sha256": "9579ee2e917212d1f149e33922e2dfa4afe2dc0ba9e06735a473ee10fbb1b641",
+  "expanded_training_sha256": "5917a751b99e1045fb71856ff296e7b066dbc772bb761306f6b046e99f0eeaca",
+  "gallery_images": 80,
+  "probe_images": 80,
+  "identities": 40,
+  "threads": 4,
+  "image_size": 64,
+  "range": [
+    0,
+    1
+  ],
+  "model_settings": {
+    "baseline_ce": {
+      "checkpoint": "outputs/lfw-study/baseline/seed-42/findkin_embedding.pt",
+      "sha256": "1e224e542fbd17ed91fab0318b111798dab2be30c4eb34b448e4588e55e6df88",
+      "bins": 1,
+      "threshold": 0.9821513891220093
+    },
+    "tuned_triplet": {
+      "checkpoint": "outputs/lfw-tuning-v2/spatial_triplet/seed-42/model.pt",
+      "sha256": "9e76c89342ee49553e4c52212892c9527692c46e2fb08317fbede3bc25abc036",
+      "bins": 2,
+      "threshold": 0.8194849491119385
+    },
+    "untrained": {
+      "seed": 42,
+      "bins": 1,
+      "threshold": 0.9999582767486573
+    },
+    "corner_rgb": {
+      "threshold": 0.9983479380607606
+    }
+  },
+  "transform": {
+    "brightness_factor": 0.55,
+    "blur_kernel": 5
+  },
+  "unshifted_comparator": "same locked probe images",
+  "unknown_queries": 0,
+  "original_clean_probes_scored": 0,
+  "fresh_final_probes_scored": 0,
+  "code_sha256": {
+    "findkin/lfw_compliance_shift.py": "fda7a135dcd0304c8b48309a7ed5bba70b702ff2bbf7e13ba6882baea7e8ff1d",
+    "findkin/models.py": "5138b6b88ce5bd00a9eff9e66f1b6f314e31bbb52b6acc46e9fbe87c8f271519",
+    "findkin/data.py": "11daf6a258553ce34941a4469dfa997c63b0473c0055c86d12850a10cb105eca",
+    "findkin/lfw_tune.py": "ca87e92ca8fd57cead4b0cee7b1a34c3fbdf417bc10638634c7cc6a3b5966b4a",
+    "findkin/robustness.py": "0fb3e7a5a6430ed7541595933475129fa49623711291c62e5051334d562a68dc",
+    "findkin/evaluate.py": "5dde62595d8aa17b120dff7f8c316a7a03028e9f3ba2a42f8501da5b938dcd76",
+    "findkin/retrieval.py": "9f2c581bcf33560d130f278a7df30d6e9704debab214b4514fcb331df73a3b42"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "cases": [
+    {
+      "category": "unknown accepted",
+      "query_index": 167,
+      "top_gallery_index": 54,
+      "top_cosine": 0.9912670850753784,
+      "top_two_margin": 0.02145695686340332,
+      "first_genuine_rank": null,
+      "accepted": true,
+      "correct": false
+    },
+    {
+      "category": "correct enrolled candidate rejected",
+      "query_index": 29,
+      "top_gallery_index": 29,
+      "top_cosine": 0.9804738163948059,
+      "top_two_margin": 0.017281770706176758,
+      "first_genuine_rank": 1,
+      "accepted": false,
+      "correct": true
+    },
+    {
+      "category": "wrong enrolled candidate accepted",
+      "query_index": 16,
+      "top_gallery_index": 27,
+      "top_cosine": 0.9881240129470825,
+      "top_two_margin": 0.025112390518188477,
+      "first_genuine_rank": 10,
+      "accepted": true,
+      "correct": false
+    },
+    {
+      "category": "close-score wrong candidate",
+      "query_index": 78,
+      "top_gallery_index": 31,
+      "top_cosine": 0.8977092504501343,
+      "top_two_margin": 0.0002860426902770996,
+      "first_genuine_rank": 67,
+      "accepted": false,
+      "correct": false
+    },
+    {
+      "category": "first genuine candidate far down the list",
+      "query_index": 31,
+      "top_gallery_index": 79,
+      "top_cosine": 0.9708455204963684,
+      "top_two_margin": 0.008089125156402588,
+      "first_genuine_rank": 59,
+      "accepted": false,
+      "correct": false
+    }
+  ],
+  "constant_validation_prevalence": 0.06111111111111111,
+  "constant_brier": 0.018364197530864202
+}

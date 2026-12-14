@@ -1,0 +1,41 @@
+{
+  "protocol": "flower-quality-v1",
+  "seed": 341,
+  "source_counts_per_species": {
+    "train": 64,
+    "validation": 16,
+    "test": 16
+  },
+  "image_size": 96,
+  "labels": [
+    "Clean",
+    "Blur",
+    "Low illumination",
+    "JPEG compression"
+  ],
+  "batch_size": 64,
+  "torch_threads": 4,
+  "archive_sha256": "4c54ace7911aaffe13a365c34f650e71dd5bf1be0a58b464e5a7183e3e595d9c",
+  "weights_sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+  "source_manifest_sha256": "4419727ca1451f3f024e0ec34532ba4ea75151ad87a225801a11349d3f16fbbe",
+  "custom_cnn": {
+    "epochs": 14,
+    "learning_rate": 0.003
+  },
+  "transfer_head": {
+    "epochs": 24,
+    "learning_rate": 0.01,
+    "frozen_backbone": true
+  },
+  "optimizer": "AdamW, weight_decay=0.0001",
+  "loss": "CrossEntropyLoss",
+  "selection": "earliest maximum validation macro F1",
+  "latency": "batch one from a prepared tensor or feature array including model scoring",
+  "python": "3.13.7",
+  "torch": "2.14.1+cpu",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "source_code_sha256": {
+    "run_quality_study.py": "b0c79063dcdd4715bde2144396448a167fa2470effc154aaa4bf0e880d22369b",
+    "quality_study_data.py": "160e2e1721f8f06f398ed2040b7acd08f2f6793e5b3859bf23c01555c9f15266"
+  }
+}

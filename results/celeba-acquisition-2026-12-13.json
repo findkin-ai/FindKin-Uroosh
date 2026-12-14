@@ -1,0 +1,35 @@
+{
+  "source": "https://www.kaggle.com/datasets/jessicali9530/celeba-dataset",
+  "kaggle_version": 2,
+  "images": 202599,
+  "attribute_rows": 202599,
+  "attribute_columns": 40,
+  "missing_images": 0,
+  "images_without_attributes": 0,
+  "attribute_positive_counts": {
+    "Eyeglasses": 13193,
+    "Wearing_Hat": 9818,
+    "Blurry": 10312
+  },
+  "sidecar_sha256": {
+    "list_attr_celeba.csv": "67be7fa3c3a2a58013c78a6312ef26edfcb139109d5e8bf9727acc286566a286",
+    "list_bbox_celeba.csv": "9fe197385879d4ff4f3926184b69c6b4325b189f852fd092837b0f67e020f1f0",
+    "list_eval_partition.csv": "62b4e7ba17c331076e4bd867cef693fae43835b5d6de4ef87108ae05cb7e0a95",
+    "list_landmarks_align_celeba.csv": "24c6c3c59f55f45de021ee0a6389c6007af9081b37b4d3d627dfe63b32877611"
+  },
+  "mirror_image_partitions": {
+    "0": 162770,
+    "1": 19867,
+    "2": 19962
+  },
+  "mirror_partition_duplicate_rows": 0,
+  "mirror_partition_missing_images": 0,
+  "decoded_images": 202599,
+  "image_formats": {
+    "JPEG/RGB/178x218": 202599
+  },
+  "corrupt_images": 0,
+  "corrupt_example_names": [],
+  "extra_byte_identical_files": 131,
+  "attribute_matches_single_file_download": true
+}

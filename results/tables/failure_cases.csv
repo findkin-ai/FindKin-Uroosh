@@ -1,0 +1,6 @@
+input,reference,prediction,expected,similarity,confidence,condition,correct,category,root_cause,possible_mitigation
+synthetic_test_0,label_5,label_19,label_5,0.9902939796447754,0.9999909400939941,shifted_test,False,low_resolution,downsampling removes identity-specific detail,preserve higher resolution inputs
+synthetic_test_13,label_21,label_22,label_21,0.9944202899932861,0.9999912977218628,shifted_test,False,blur,blur weakens edges and local texture,add blur augmentation and denoising
+synthetic_test_14,label_21,label_22,label_21,0.9944475889205933,0.9999912977218628,shifted_test,False,image_noise,noise perturbs embedding coordinates,train with noise augmentation
+synthetic_test_20,label_0,label_10,label_0,0.9926583766937256,0.9999911785125732,shifted_test,False,illumination,brightness shift changes feature contrast,use illumination normalization
+synthetic_test_30,label_0,label_10,label_0,0.992698073387146,0.9999911785125732,shifted_test,False,visual_similarity,synthetic identities share visually similar structure,require human review and stronger gallery separation

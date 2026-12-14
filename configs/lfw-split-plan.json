@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "approval": "Student approved 2026-12-13. Leave final shifted test closed.",
+  "groups": [
+    {
+      "count": 40,
+      "roles": {
+        "gallery": 2,
+        "in_dist_test": 2,
+        "shifted_test_locked": 2
+      }
+    },
+    {
+      "count": 120,
+      "roles": {
+        "train": 6
+      }
+    },
+    {
+      "count": 40,
+      "roles": {
+        "val_gallery": 2,
+        "val": 2
+      }
+    },
+    {
+      "count": 100,
+      "roles": {
+        "val_unknown": 1
+      }
+    },
+    {
+      "count": 100,
+      "roles": {
+        "ood_unknown": 1
+      }
+    }
+  ],
+  "locked_transform": {
+    "brightness_factor": 0.55,
+    "blur_kernel": 5
+  }
+}

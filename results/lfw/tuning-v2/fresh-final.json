@@ -1,0 +1,38 @@
+{
+  "freeze_sha256": "520351a25276f3a8878596b07851b0b1213966bf83582bec0cffc65bc455992d",
+  "fresh_manifest_sha256": "8d4b37c08b55e1dd76b35082bf313d8c6d356286e2a27152098db7cade5a129a",
+  "checkpoint_sha256": "9e76c89342ee49553e4c52212892c9527692c46e2fb08317fbede3bc25abc036",
+  "checkpoint": "outputs\\lfw-tuning-v2\\spatial_triplet\\seed-42\\model.pt",
+  "enrolled_gallery_images": 100,
+  "retrieval": {
+    "recall_at_1": 0.25,
+    "recall_at_5": 0.53,
+    "recall_at_10": 0.68,
+    "rank1_accuracy": 0.25,
+    "mean_average_precision": 0.28873099815551045
+  },
+  "acceptance": {
+    "unknown_accepts": 9,
+    "unknown_count": 150,
+    "unknown_far": 0.06,
+    "unknown_far_upper95_one_sided": 0.10236408418426388,
+    "correct_known_accepts": 3,
+    "known_count": 100,
+    "correct_known_accept_rate": 0.03,
+    "known_wrong_accepts": 7,
+    "known_rejections": 90,
+    "accepted_precision": 0.15789473684210525
+  },
+  "candidate_discrimination": {
+    "auroc": 0.6426666666666666,
+    "ap": 0.2501873335839435
+  },
+  "calibration": {
+    "method": "logistic_cosine",
+    "brier": 0.09986736796943388,
+    "log_loss": 0.34693996456244985,
+    "ece": 0.09139444761712659,
+    "constant_validation_prevalence_brier": 0.09790123456790126
+  },
+  "historical_shift": "closed"
+}

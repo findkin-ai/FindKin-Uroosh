@@ -1,0 +1,3842 @@
+[
+  {
+    "source": "895609db21c8",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/13901930939_a7733c03f0_n.jpg",
+    "rgb_sha256": "895609db21c83b136844f1137904425fdebcf8f3ce407ec9ceb93ab54fb73641",
+    "dhash": "d0f0e0c8cce8e020"
+  },
+  {
+    "source": "31a967d7666d",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4746633946_23933c0810.jpg",
+    "rgb_sha256": "31a967d7666d12501f3c27c91694dc53e817b0539a4a00daeb2049ca2000b704",
+    "dhash": "de9cb9bbb93c4c4b"
+  },
+  {
+    "source": "2276a55b75bd",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/8446495985_f72d851482.jpg",
+    "rgb_sha256": "2276a55b75bd12449d5c1631860097bbfec38551c35f7abce331dd078c44f82d",
+    "dhash": "9cf2d0b0f04ecab2"
+  },
+  {
+    "source": "bc7f96bf30ac",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/10712722853_5632165b04.jpg",
+    "rgb_sha256": "bc7f96bf30acc1183a4e35619df3154721db6077e09b999564bf4ad19808d5ce",
+    "dhash": "63353c7c763676e7"
+  },
+  {
+    "source": "a5f9374cf8ac",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/10555826524_423eb8bf71_n.jpg",
+    "rgb_sha256": "a5f9374cf8acad8bce2f002425841fefd4849e510fa4e06abf9796e6e63c8d86",
+    "dhash": "7a6c686c694ceff7"
+  },
+  {
+    "source": "6f8e77f831ee",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/14333681205_a07c9f1752_m.jpg",
+    "rgb_sha256": "6f8e77f831eed8cc2972cd6f9d250ed9d02fc9a04bc6e18b2b8e39a02373e8ad",
+    "dhash": "3090f9f37378f8cc"
+  },
+  {
+    "source": "95999bc0f8a7",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/799952628_bf836677fa_n.jpg",
+    "rgb_sha256": "95999bc0f8a790d7e8b2150f36999c479bea7da9d25447687ef5cf6133f1cdd2",
+    "dhash": "9696aa9454d2f3b6"
+  },
+  {
+    "source": "da74a9bc9615",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/5623010186_796ca8d29a.jpg",
+    "rgb_sha256": "da74a9bc961534ee478225d3917821e125336a81d3d34bf1ffcc17f01496b038",
+    "dhash": "f6f686c7a6868fef"
+  },
+  {
+    "source": "04e3f8fdd024",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/16401288243_36112bd52f_m.jpg",
+    "rgb_sha256": "04e3f8fdd0240dfd667abe4c3379549d259b0e5fea6e309c8e24c067cbb1f33d",
+    "dhash": "33b8c9cccecbcc4e"
+  },
+  {
+    "source": "c7d00d94e77a",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/9345273630_af3550031d.jpg",
+    "rgb_sha256": "c7d00d94e77ae0b962fcd2d8af4857ca3e74e7ab26df10b7a404070b19b74c6e",
+    "dhash": "67ee1c3e7ae8e4c8"
+  },
+  {
+    "source": "ea7a64e9fd89",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/16482676953_5296227d40_n.jpg",
+    "rgb_sha256": "ea7a64e9fd8974cff7c6b22d9474ebb1c7ec710eb250dce73d293dc850eb5b68",
+    "dhash": "e8e8b0c4cc98bc34"
+  },
+  {
+    "source": "47ea4a5933cc",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/10172379554_b296050f82_n.jpg",
+    "rgb_sha256": "47ea4a5933cc50cced80598324e7741af4bcd0156f2c77cfb2ebf3205356d4f8",
+    "dhash": "8da0cccc0f471b33"
+  },
+  {
+    "source": "6258a17182a0",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/8383753520_8391dd80ee_m.jpg",
+    "rgb_sha256": "6258a17182a0aee1f9b9d2db03880f541373d6db78b8db40bf9e95662fc53fd8",
+    "dhash": "b0f4ecccd4d0e0f4"
+  },
+  {
+    "source": "10b397f3e1a8",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/1344985627_c3115e2d71_n.jpg",
+    "rgb_sha256": "10b397f3e1a8a01a50fb6791163bb190885e034b64323f9efe6d7fc202660a81",
+    "dhash": "2062c878bbfdf9f1"
+  },
+  {
+    "source": "4ac012ded4db",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/8759177308_951790e00d_m.jpg",
+    "rgb_sha256": "4ac012ded4db907290371e2b92a89cf368d0014096f63f16d9bca92682a2530b",
+    "dhash": "73f0c0ccccf4f0b1"
+  },
+  {
+    "source": "28196f0cae90",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/1285423653_18926dc2c8_n.jpg",
+    "rgb_sha256": "28196f0cae904e7e713933953616210807ac237fb6389a808ec460b407854622",
+    "dhash": "7eca3b214383362f"
+  },
+  {
+    "source": "5b149710e854",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/5110110938_9da91455c4_m.jpg",
+    "rgb_sha256": "5b149710e854ba9ff2dc75f3b8aba5e42a2b7549272061fd570f8235dfcb4cb4",
+    "dhash": "3838e8c0c0000002"
+  },
+  {
+    "source": "d5c2bc87ecc0",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/754296579_30a9ae018c_n.jpg",
+    "rgb_sha256": "d5c2bc87ecc09a8e87e96c6d6b5e12c290368d2460f4439412d986579f14d2f0",
+    "dhash": "929040383c7c5dd8"
+  },
+  {
+    "source": "807c54f02703",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/301964511_fab84ea1c1.jpg",
+    "rgb_sha256": "807c54f02703cf914e3ee7bb6dd2b66044821e7bba0094a6fcdacf2f4011dd7e",
+    "dhash": "83a0a684041e9f1f"
+  },
+  {
+    "source": "fd46c3e843f1",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/498159452_b71afd65ba.jpg",
+    "rgb_sha256": "fd46c3e843f1f0324dbe176c87c878baecaed6aafca4390f1cf0589549f42900",
+    "dhash": "6174e3d293c1c6c6"
+  },
+  {
+    "source": "71cae893ba23",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2488902131_3417698611_n.jpg",
+    "rgb_sha256": "71cae893ba23a540c711cd1dfcc6cad5e67cef15d6f03176447dc42480fdae67",
+    "dhash": "ccb430f36e64ecb3"
+  },
+  {
+    "source": "801902010bb4",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/9094631844_1a6abca29e.jpg",
+    "rgb_sha256": "801902010bb4c9bb2d0e9398ebb1fd9b3c34a33b866f63a6bac9a2a3f53dd995",
+    "dhash": "e100c0660c62e86c"
+  },
+  {
+    "source": "aa9d2b70b73e",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3999978867_c67c79597f_m.jpg",
+    "rgb_sha256": "aa9d2b70b73efd8ea033d40f112ab5c265fe2083bf517eccd81d1cc1dec27bfc",
+    "dhash": "1e1e8e46c64c0d0d"
+  },
+  {
+    "source": "ac5343ba46c4",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/299129811_d6ebda9970.jpg",
+    "rgb_sha256": "ac5343ba46c497e20fa78bdc2b8fe7ac3254c599a73215396c280f21988a0d35",
+    "dhash": "9190b8b0707f7e38"
+  },
+  {
+    "source": "2c57a0172f84",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/9346508462_f0af3163f4.jpg",
+    "rgb_sha256": "2c57a0172f84221355b957a87d5fb49eda67d63ccf5e0379c25c5cb3b816c141",
+    "dhash": "d1c9583991d9f9f9"
+  },
+  {
+    "source": "aca6627f0cdc",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3504430338_77d6a7fab4_n.jpg",
+    "rgb_sha256": "aca6627f0cdc502bf7a0771425e9b24534b4405df997827502efe776fbc25c00",
+    "dhash": "959c98f3e3e2b35d"
+  },
+  {
+    "source": "ea5c7d0588cc",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2561352120_7961d8263f.jpg",
+    "rgb_sha256": "ea5c7d0588ccc2d522a9e4a6faac65d43bce55d7e0263d27f40a86811905472e",
+    "dhash": "300206060781d395"
+  },
+  {
+    "source": "db1111dc0cdf",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/1314069875_da8dc023c6_m.jpg",
+    "rgb_sha256": "db1111dc0cdf69b1cea8b95b97447c15a137e2e59f36acde114e7469a60040bb",
+    "dhash": "f1f1c8d898d8e0e2"
+  },
+  {
+    "source": "118e312ccfe2",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/6208851904_9d916ebb32_n.jpg",
+    "rgb_sha256": "118e312ccfe2597b94dc41e525a9c16de466975d6d3c29e8b94ff80038d528d3",
+    "dhash": "8483a131b88cc9e1"
+  },
+  {
+    "source": "9811cb7e444c",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/17357636476_1953c07aa4_n.jpg",
+    "rgb_sha256": "9811cb7e444ce3167e83e964114bcc8370da9aa4d033ceec35d267c0ca44c4d4",
+    "dhash": "fcfc5cd8e467ef87"
+  },
+  {
+    "source": "dc5a5f82a86d",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2513618768_ff7c004796_m.jpg",
+    "rgb_sha256": "dc5a5f82a86d0990a86fd026815f6162dcf9d48f943d1905bac91bfca32e7f9b",
+    "dhash": "6aa0c6c34767e1ed"
+  },
+  {
+    "source": "1824d66904ed",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3975010332_3209f9f447_m.jpg",
+    "rgb_sha256": "1824d66904eda8903033566143efae14a0776c006abe3f6c3d9689b99a050a65",
+    "dhash": "86cecc9c99bdfed9"
+  },
+  {
+    "source": "1f60f3f0ceeb",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/302782756_d35cb3e468.jpg",
+    "rgb_sha256": "1f60f3f0ceeb418df204c113684bec36a33d5d06b16178b3a26676327a080f8a",
+    "dhash": "c0ce8f8fc7cf9ebe"
+  },
+  {
+    "source": "e6946b316610",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/8120563761_ed5620664f_m.jpg",
+    "rgb_sha256": "e6946b3166109bcdbe1a14867431119a387a7e03cebc284782082c386cb8e2cc",
+    "dhash": "d04ccdc9e3f2568c"
+  },
+  {
+    "source": "b02396bbf12a",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/14621687774_ec52811acd_n.jpg",
+    "rgb_sha256": "b02396bbf12ad0498ffdd8abf1c30da49d926cb53ae5ab96d026bf3bb38955e2",
+    "dhash": "7b6c2cb2dbc58d9b"
+  },
+  {
+    "source": "7039a254ed24",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3848258315_ed2fde4fb4.jpg",
+    "rgb_sha256": "7039a254ed24016526ec476583a18b52aa99b6600b2f1888296e23c407f849e4",
+    "dhash": "446676377f6f2c4c"
+  },
+  {
+    "source": "47b1e854462a",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/14569895116_32f0dcb0f9.jpg",
+    "rgb_sha256": "47b1e854462a23603e9f6d92c73c77efdfc07bc39f06f703631745d556447fe6",
+    "dhash": "45173c4c9410135e"
+  },
+  {
+    "source": "d0bce8395681",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/459931395_24bf6531fe_n.jpg",
+    "rgb_sha256": "d0bce83956810086f64042c369c7b082f94a963ff5deba8c2a3688293469e630",
+    "dhash": "babe9656757479c8"
+  },
+  {
+    "source": "953b094977c2",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4318007511_e9f4311936_n.jpg",
+    "rgb_sha256": "953b094977c2e445bfb264bbf7454fe5be8ab0339211528642050bf7e6306953",
+    "dhash": "3c9c170b1dcd5f2e"
+  },
+  {
+    "source": "df2ed1d7654f",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4837182901_69a6cc782b_n.jpg",
+    "rgb_sha256": "df2ed1d7654f2dd7393840c0b04b53fc5c9dffbb714e0eeea5892ee805f32b63",
+    "dhash": "a6e2d8cccce43232"
+  },
+  {
+    "source": "5e605fa81dbb",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4890424315_6a59696357_n.jpg",
+    "rgb_sha256": "5e605fa81dbbb1f3d514d1d7e24d9bba6a46a0651defcee7e95dacf38610a59d",
+    "dhash": "3e9a9cce8e858b81"
+  },
+  {
+    "source": "5dc2d4898dd3",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/174131220_c853df1287.jpg",
+    "rgb_sha256": "5dc2d4898dd3a139b9f800398d322895928044ff120c69e8452a3370fba2b5bd",
+    "dhash": "c7ccccc7d6e6e5e7"
+  },
+  {
+    "source": "a3fcbbc14b54",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4613992315_143ccc2a10_m.jpg",
+    "rgb_sha256": "a3fcbbc14b54cafc9ae42bfbdbbe3b981dcd0179aaba68388bdb6b6bb7013641",
+    "dhash": "02c7c3ec77467c18"
+  },
+  {
+    "source": "9b971a8017a7",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/15306268004_4680ba95e1.jpg",
+    "rgb_sha256": "9b971a8017a739c81aa8b4afc963aeb9c71164f2fbd8354d81b68830ec9d2d93",
+    "dhash": "3953373939313566"
+  },
+  {
+    "source": "8bf23d265729",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/391364011_5beaaa1ae2_m.jpg",
+    "rgb_sha256": "8bf23d2657296f26be2be3798d3f3f3fedbc2800ee5e14154db789fd4f6f1456",
+    "dhash": "dcfcba98bc3c3c3e"
+  },
+  {
+    "source": "2a39d439e3a3",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2514748602_343d4727c0_n.jpg",
+    "rgb_sha256": "2a39d439e3a397b325b7f58ed0cd4e60501b1756591611b1ee347a6122fb29d5",
+    "dhash": "3ab390f018383838"
+  },
+  {
+    "source": "1bb70f1fd231",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/7633425046_8293e3d0e9_m.jpg",
+    "rgb_sha256": "1bb70f1fd23182d7acf4825e40d67948eb3624da398f3a1b49f559ff481132f6",
+    "dhash": "9f9e9658382bebce"
+  },
+  {
+    "source": "22d1f8e74ebf",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/15853110333_229c439e7f.jpg",
+    "rgb_sha256": "22d1f8e74ebfc75c0ffe24ccbe67f522009daaadfc5902329e67143e3e1db7cf",
+    "dhash": "c2be3c3b3b3e9cc5"
+  },
+  {
+    "source": "05296c8ec862",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/173350276_02817aa8d5.jpg",
+    "rgb_sha256": "05296c8ec86214f68937a9cdb7ace183bdeec9a501c63d5fcea6a837bcaa7540",
+    "dhash": "d840e0d0c1e1640c"
+  },
+  {
+    "source": "0bb3b9e16254",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/7416083788_fcb4c4f27e_n.jpg",
+    "rgb_sha256": "0bb3b9e16254e99485f716ec97f3976ac0165034e51a118b0db6ce7386479c5e",
+    "dhash": "7c2420e070168686"
+  },
+  {
+    "source": "c322dd7cc0c8",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/1140299375_3aa7024466.jpg",
+    "rgb_sha256": "c322dd7cc0c8d093bde3d55a8888f6dea04bdfab396195d9841834ba63958867",
+    "dhash": "8c9cc42727c3c333"
+  },
+  {
+    "source": "351eff5ff0fb",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4141147800_813f660b47.jpg",
+    "rgb_sha256": "351eff5ff0fbf2f835a5eb23d89e30a041696c369005d9a1f9da2fe387faf737",
+    "dhash": "bfc7e4e6bd9f9795"
+  },
+  {
+    "source": "c2a219f40acc",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2521408074_e6f86daf21_n.jpg",
+    "rgb_sha256": "c2a219f40accc114249fdc9de236717d1238ac74d79d88d383154e206f946f38",
+    "dhash": "b1f0e0cccce8f172"
+  },
+  {
+    "source": "71e34cc66ab0",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/18635898912_eb8e058ef0.jpg",
+    "rgb_sha256": "71e34cc66ab01f242f4b73e86876f627923a30470746c734d2d3359a40ce726d",
+    "dhash": "cc0ccf5d192c60a1"
+  },
+  {
+    "source": "87e796aefe24",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/8645839873_0151fb92bf_n.jpg",
+    "rgb_sha256": "87e796aefe245e724e9c5a103afa310e519ddfd2ef70a024e2a3bc72cdfc5916",
+    "dhash": "04819f1d1989c0c8"
+  },
+  {
+    "source": "caf7b49cabba",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/12585131704_0f64b17059_m.jpg",
+    "rgb_sha256": "caf7b49cabba6db12d3956a4c1d2a40986f7f31686cf310c3f15fd7b462036d2",
+    "dhash": "f0eccaac9cd83830"
+  },
+  {
+    "source": "e35bdcba5ed5",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2057816617_18448093d0_n.jpg",
+    "rgb_sha256": "e35bdcba5ed54ac0b0a1a9802d08d563b003b0655b07dd600649c57d5bb2da08",
+    "dhash": "9f8b7af2c68ca023"
+  },
+  {
+    "source": "d0a05342c06a",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3456403987_5bd5fa6ece_n.jpg",
+    "rgb_sha256": "d0a05342c06a5fe60bccef13e36355061f48236388ebacd3c55232fc553b1ed2",
+    "dhash": "c470616869f0e0c0"
+  },
+  {
+    "source": "fdd6f7c75656",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/107592979_aaa9cdfe78_m.jpg",
+    "rgb_sha256": "fdd6f7c75656f9fd8f8ebf2067a2bbec81c53a6de0ebceedf1867e426787555f",
+    "dhash": "f8d88c8eccecf070"
+  },
+  {
+    "source": "995a47e5656a",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/7630517248_98fb8bee1f_n.jpg",
+    "rgb_sha256": "995a47e5656aad4a103b60f30050a358f0429c56ef77cf36709c5d10df6b9a96",
+    "dhash": "2c2e69cccccff1b1"
+  },
+  {
+    "source": "84c8e2a1a1f2",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/14866200659_6462c723cb_m.jpg",
+    "rgb_sha256": "84c8e2a1a1f246f365b2342fa83605b6679b70df848aa033974f1d8e16c49af0",
+    "dhash": "e0c8cce0c78e7c5c"
+  },
+  {
+    "source": "9d1db2bc73f7",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/9595857626_979c45e5bf_n.jpg",
+    "rgb_sha256": "9d1db2bc73f7cf0dca1b55b9fd4c59c2d3e9ccd8160ba757a053f77d7241fafe",
+    "dhash": "d0f4c4cccce8f0f1"
+  },
+  {
+    "source": "565fae81d1ec",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/19544831049_0d738d4872_m.jpg",
+    "rgb_sha256": "565fae81d1ec5b896801b4d0dd10f785c3bbadbcad3a7314dd0affa5a56ac956",
+    "dhash": "f0f0e4c6f4e868e6"
+  },
+  {
+    "source": "d6b22e19d89b",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4085794721_7cd88e0a6c_m.jpg",
+    "rgb_sha256": "d6b22e19d89b3859c59ac16614140f60a6cb69df7a507f323a96582f0db55562",
+    "dhash": "b8ecc8c0f0f77110"
+  },
+  {
+    "source": "4258a67828cb",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2229906591_e953785d13.jpg",
+    "rgb_sha256": "4258a67828cb530b0aaf1c088ff3626c4d3896fafd07e611d4dc668fecee0dcf",
+    "dhash": "b8b2f1f8f8f94c2c"
+  },
+  {
+    "source": "171252cf09e7",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3459346147_faffff51c7_n.jpg",
+    "rgb_sha256": "171252cf09e72cf5e83b5fe857b0427bd76fb609090d2b57529716ea45d846be",
+    "dhash": "b1f0f0ec64703032"
+  },
+  {
+    "source": "9dffc688c065",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/284497199_93a01f48f6.jpg",
+    "rgb_sha256": "9dffc688c065f512f3c9e38b28c9d8ce9b5bb12e68358117da70f8968e77b10c",
+    "dhash": "000080d0dad61133"
+  },
+  {
+    "source": "a27278bd54c1",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8747223572_dcd9601e99.jpg",
+    "rgb_sha256": "a27278bd54c1b805a468caa7fdf95147c6554f54a4b0b8e40f689bd590b1177b",
+    "dhash": "7f9f9f5f3e3c2809"
+  },
+  {
+    "source": "1d330a68de61",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3856725141_0db85f466d_n.jpg",
+    "rgb_sha256": "1d330a68de6151b2cd768306cefd05a52dbd9119aeb8fbefbce6fe26cb3addcb",
+    "dhash": "94d7e6e0068743d5"
+  },
+  {
+    "source": "65b9d39546ab",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/6983113346_21551e1b52_n.jpg",
+    "rgb_sha256": "65b9d39546abdf19ce946e6c8b867f068b1a4750e5827190c5d13eaa86ad4ab4",
+    "dhash": "79b1384c54143e4c"
+  },
+  {
+    "source": "969be42f4f75",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/5608832856_f5d49de778.jpg",
+    "rgb_sha256": "969be42f4f75a92afc788567855b38ec4945a8abaaf3b202921f60406687a893",
+    "dhash": "df9bdb9a1c1c1c11"
+  },
+  {
+    "source": "19f57818f3b9",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/14200639491_2a4611916d_n.jpg",
+    "rgb_sha256": "19f57818f3b90f67a87357799d5ebde440c4ee162aa6dc7b8971725885330701",
+    "dhash": "c8e4e0ccccdcd8d9"
+  },
+  {
+    "source": "6a7d07c4fe7d",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/14375349004_68d893254a_n.jpg",
+    "rgb_sha256": "6a7d07c4fe7dc7062d54b67d444e18500a2a831926e1f20d01ef10f1af64dc2b",
+    "dhash": "e4e098180881c3e3"
+  },
+  {
+    "source": "8686436e809e",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/19617501581_606be5f716_n.jpg",
+    "rgb_sha256": "8686436e809ebd4558625a0d24c6383bb67653de6e6a2efbd40d973030c8ae16",
+    "dhash": "327ae6e763727a6e"
+  },
+  {
+    "source": "dee2a590d827",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8791577794_7573712cb4_n.jpg",
+    "rgb_sha256": "dee2a590d827ac417fb7321889f516bd9ecbde7a3075ac7950e797375d59911d",
+    "dhash": "8406070f07078f86"
+  },
+  {
+    "source": "2b9ca44df260",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/478851599_25bfd70605_n.jpg",
+    "rgb_sha256": "2b9ca44df2608fcef558d481432e6a814307f1904afb13b8b19f9b35f41f22db",
+    "dhash": "8921604cccc8e0f0"
+  },
+  {
+    "source": "f26c0d2e5b16",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/5725836812_a7d1c5540d_m.jpg",
+    "rgb_sha256": "f26c0d2e5b161af95326bbd687c74a1abd132fa996a1e0f261e15a94031147fb",
+    "dhash": "0405179733baa632"
+  },
+  {
+    "source": "3e197dc67241",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/145173479_7d04346c20.jpg",
+    "rgb_sha256": "3e197dc67241dcc5a812ba4bedb5b14ec8dce1cc6c94ed628b004fc6f88fcb2a",
+    "dhash": "f8f8b837b696ce8e"
+  },
+  {
+    "source": "18e13344c923",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/9300335851_cdf1cef7a9.jpg",
+    "rgb_sha256": "18e13344c923d12a546b372538d66ac2e10a23ec9ae406201a65a15b96c06499",
+    "dhash": "e0c88382c681c1cc"
+  },
+  {
+    "source": "f7d995c15688",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/19526570282_1d1e71b0f3_m.jpg",
+    "rgb_sha256": "f7d995c156883e2e60fe8925f0fb40eb9a74424215c15827059750f13c3f9240",
+    "dhash": "f2e0c8ccccfc7073"
+  },
+  {
+    "source": "cedf818db96b",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3383422012_6c9d83671f_n.jpg",
+    "rgb_sha256": "cedf818db96b0e4dc9fca8c9eb308b15aba934d2c148e24669611326f8760202",
+    "dhash": "e3c7232200141e0b"
+  },
+  {
+    "source": "8c0046397782",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8723679596_391a724d4f_m.jpg",
+    "rgb_sha256": "8c004639778201ecb65f5f4e468833630427e8c0e8a4240a90c87dc6887194ad",
+    "dhash": "26e0f0c8ccf464e1"
+  },
+  {
+    "source": "71f9f7142781",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/5772194932_60b833091f.jpg",
+    "rgb_sha256": "71f9f7142781fd3f15df7b08d017ccd7b6e4d68e4149695eb5ea26fad3538569",
+    "dhash": "878383030383c1cf"
+  },
+  {
+    "source": "a096f5167803",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3954167682_128398bf79_m.jpg",
+    "rgb_sha256": "a096f51678030ebaa88e94a20c666d7ebba8a07116a99a47a1a2efccc437b56c",
+    "dhash": "0747278488030316"
+  },
+  {
+    "source": "f40e3bff5e23",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3483575184_cb8d16a083_n.jpg",
+    "rgb_sha256": "f40e3bff5e234f3d602885b4a84b0cccc4e8c7691f8e62291f6e12160f2d868f",
+    "dhash": "3e92d63ce4c74e67"
+  },
+  {
+    "source": "0e4a728f0401",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/6897671808_57230e04c5_n.jpg",
+    "rgb_sha256": "0e4a728f04017d148663cd00c454a7ded372b776679bb94d47e514d76f7c3c53",
+    "dhash": "5fdfcfcb4b9f3f7e"
+  },
+  {
+    "source": "f34b4979bb2f",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/4684022752_89631bd98e_n.jpg",
+    "rgb_sha256": "f34b4979bb2f7b98db0b3b0eeec78ae9ae9f005680b876309acf1827673b0dc4",
+    "dhash": "f0f0e0cc90901b30"
+  },
+  {
+    "source": "9479e3c68de2",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3476980444_c276bea402_m.jpg",
+    "rgb_sha256": "9479e3c68de28cc34f0eac74061d127cd7dccdeed6b88db64a5a727171c36ac8",
+    "dhash": "e26048c169f03021"
+  },
+  {
+    "source": "f933ec2462f2",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/18342918441_b1bb69a2fd_n.jpg",
+    "rgb_sha256": "f933ec2462f298a4790ecda7276115c132d763ce326c8431e1e8f15c95ca9c11",
+    "dhash": "46c6ccec468e1646"
+  },
+  {
+    "source": "33b9e9f0a77a",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/14313509432_6f2343d6c8_m.jpg",
+    "rgb_sha256": "33b9e9f0a77a809f5f1a6805b97bc32d4beb9dee6cf2bfd2de2e76fa4c681453",
+    "dhash": "cc9e0f0f0f8ecccc"
+  },
+  {
+    "source": "d3173c07ba50",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/6994925894_030e157fe0.jpg",
+    "rgb_sha256": "d3173c07ba50046f0457cae6a9eea81b7bec6ac26389e2eadf449968b0281e21",
+    "dhash": "1e4f0f070f0f8ffe"
+  },
+  {
+    "source": "9c4b6af56c11",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/1241011700_261ae180ca.jpg",
+    "rgb_sha256": "9c4b6af56c11bc964b9ad51850a583aac473c0c5e3fb20c2526717ad9f79b565",
+    "dhash": "9c9e86c084c2a0f0"
+  },
+  {
+    "source": "ad818e425a3a",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/142813254_20a7fd5fb6_n.jpg",
+    "rgb_sha256": "ad818e425a3acc88f6d5bb4b01b58a90f5dd89bc9803194c89da7cbc766d97e5",
+    "dhash": "3694f0cc8c0e6ce4"
+  },
+  {
+    "source": "9620a33985eb",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/4557781241_0060cbe723_n.jpg",
+    "rgb_sha256": "9620a33985eb937e94fd6b4883e8c92b3f4f8f12baa583832d29bacf6111b5d8",
+    "dhash": "4773f1d8cce8f1b7"
+  },
+  {
+    "source": "de803df165d2",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/19435491090_7af558e17e.jpg",
+    "rgb_sha256": "de803df165d242eb975b8cb892235f673367339b96e1537f36da6ccb2e8e9051",
+    "dhash": "80808a00d8d89844"
+  },
+  {
+    "source": "d4b0509b5bde",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2465442759_d4532a57a3.jpg",
+    "rgb_sha256": "d4b0509b5bdee4f8448a2b7f7815c45d17ebebdc4fe3bf5a75ca24c9512835ec",
+    "dhash": "01e1f9436b4b6270"
+  },
+  {
+    "source": "97001592c316",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/344318990_7be3fb0a7d.jpg",
+    "rgb_sha256": "97001592c316e6383ed106ec53675bd7fe8adee8a14e54c9032a9c294206dbba",
+    "dhash": "8e0e0e4f0b19082c"
+  },
+  {
+    "source": "2678f69ecbaf",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/11296320473_1d9261ddcb.jpg",
+    "rgb_sha256": "2678f69ecbaf74f6f358d3be999407c410cc83d99ba0e7eb7d5e076054dddf54",
+    "dhash": "3debcb81111bbae1"
+  },
+  {
+    "source": "e1dfcdea3274",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/18876985840_7531dc8e6a.jpg",
+    "rgb_sha256": "e1dfcdea3274b7ca992be83a0483ef0c84fee944a58d0d6c8edc3e80066f2b1a",
+    "dhash": "90b2f0d8e9e1f091"
+  },
+  {
+    "source": "2d9afc1c32d3",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/23659122395_3467d88c02_n.jpg",
+    "rgb_sha256": "2d9afc1c32d3146ed0ec59a38bd3247054828b52dfd13d4a36c5f84cfe12bae6",
+    "dhash": "3cb8f6e666785854"
+  },
+  {
+    "source": "45c91afbb5ac",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8689302980_9bd2f7b9fe_n.jpg",
+    "rgb_sha256": "45c91afbb5accdc1dc1fbc24ec6fd1564bf1268806b0ea95778174a5480c4ee7",
+    "dhash": "3970e6c6e6617130"
+  },
+  {
+    "source": "077acf715290",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/5644234724_cb0917ee33_m.jpg",
+    "rgb_sha256": "077acf7152900fea1d4751b89f277fb6f778fab34aed3f80963acf56bac03900",
+    "dhash": "fff6fefcf4f6d2d2"
+  },
+  {
+    "source": "1ea994de7685",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/5768217474_f6b1eef6d5_n.jpg",
+    "rgb_sha256": "1ea994de768522f185d3bd27a5e11edfae75fc223c8157fe430b7e734018e784",
+    "dhash": "cc8e0727030b0a8c"
+  },
+  {
+    "source": "1262c190428c",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/17346385582_7ba433dbbe.jpg",
+    "rgb_sha256": "1262c190428c318cf4f9252092c352d1b2c45e7900578bbcce182bd2d1d57abe",
+    "dhash": "c080603030f0e0e0"
+  },
+  {
+    "source": "1e403348e9a4",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8831808134_315aedb37b.jpg",
+    "rgb_sha256": "1e403348e9a44e7281f0322221e34e9138a5345b098e1b562615a39a704fecd8",
+    "dhash": "31387c36f6b0f131"
+  },
+  {
+    "source": "4d1002de43ba",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/13900486390_5a25785645_n.jpg",
+    "rgb_sha256": "4d1002de43ba82cb78d28be4a77a1a5b393cbe93a53bdbbe5d1d191a2505a505",
+    "dhash": "7178f8e6e46c6a4a"
+  },
+  {
+    "source": "0e322cce1144",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/14362539701_cf19e588ca.jpg",
+    "rgb_sha256": "0e322cce11446c6cae8db619b7b0d0dcbe375198029537ea06065cef8da7c6c4",
+    "dhash": "2606060488600041"
+  },
+  {
+    "source": "02ccf2ffa373",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/14065420729_9b388bf7cb_m.jpg",
+    "rgb_sha256": "02ccf2ffa3734d7918ca437c2a7b7686e35ab04c3856082e4ea2fbff34f069e2",
+    "dhash": "e0c0f0e8e8f1f0f8"
+  },
+  {
+    "source": "f42d9b168331",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/17244252705_328e0bcda6.jpg",
+    "rgb_sha256": "f42d9b1683316972d51168ba1f91c7c76380cbd30ccdb3443862612e368bc9a2",
+    "dhash": "e0f0ccccccc8c8c8"
+  },
+  {
+    "source": "f5ac1f00f940",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/9200211647_be34ce978b.jpg",
+    "rgb_sha256": "f5ac1f00f9408fd94ee1a7fd37faef60ac9e3d0179f84e39eb34fd4440181c50",
+    "dhash": "6878e4c6c6c67831"
+  },
+  {
+    "source": "2be37cd56ed1",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8969938579_4c2032dd96_n.jpg",
+    "rgb_sha256": "2be37cd56ed18be85bd2dcd33c420f28730ffdb661767079d89818776252d0d6",
+    "dhash": "e88c1e1f1f9cf8f4"
+  },
+  {
+    "source": "09d29ac30a4d",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/160456948_38c3817c6a_m.jpg",
+    "rgb_sha256": "09d29ac30a4db5d2a1dfbfd158f1aee2008eabe8911630c4af01707c2b89287f",
+    "dhash": "f0ccccccf8705316"
+  },
+  {
+    "source": "4be6273f1cf9",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/14373114081_7922bcf765_n.jpg",
+    "rgb_sha256": "4be6273f1cf9aad7038db24ee036660b3f5883d2733eb04d02d7cf672d0f6393",
+    "dhash": "1bb999988c2612d1"
+  },
+  {
+    "source": "6e8ec964b86a",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3696596109_4c4419128a_m.jpg",
+    "rgb_sha256": "6e8ec964b86a90601dd67abc28055295f13e3ffaac6436182e544cbb3a008718",
+    "dhash": "21e0ccc6ccccd8c0"
+  },
+  {
+    "source": "4e358a2874fc",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3612582808_4503fa1f8b_m.jpg",
+    "rgb_sha256": "4e358a2874fcfbd2243785e56e311b07bf408c9fd1aeaf8492e1b0aa70a85576",
+    "dhash": "f8e4e0c0e0c0f8f8"
+  },
+  {
+    "source": "d5d51f4f6205",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/9719816995_8f211abf02_n.jpg",
+    "rgb_sha256": "d5d51f4f6205192c8671ec864a28678d51d9458b99aa4c346155dc79b6e3db88",
+    "dhash": "a5e4f073650d93b2"
+  },
+  {
+    "source": "7456487c24e7",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/1273326361_b90ea56d0d_m.jpg",
+    "rgb_sha256": "7456487c24e74be195137532f17d55b07df9fe12d98bc54bebb5029dfd4da97f",
+    "dhash": "3230e8d8c8c8f266"
+  },
+  {
+    "source": "3325394ae104",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3554992110_81d8c9b0bd_m.jpg",
+    "rgb_sha256": "3325394ae1040e7ed204e81e367d0b699927741b4d39e2887e84d97ad587c2f3",
+    "dhash": "e8ccc29af0f0f232"
+  },
+  {
+    "source": "be586050b07a",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/10777398353_5a20bb218c.jpg",
+    "rgb_sha256": "be586050b07aa2734034b9490c7e365eb007bc10663c2a741315e58f44cc6555",
+    "dhash": "31f5ccc183c3c596"
+  },
+  {
+    "source": "2dc74d74169a",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/4645161319_c308fc31ef_n.jpg",
+    "rgb_sha256": "2dc74d74169a4eb0a1e1c33aa3252ab473e0b2a24628f29a1566d023662b4014",
+    "dhash": "3a3ab1f8ccecf8f0"
+  },
+  {
+    "source": "24a10be3769b",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/1798082733_b8080b1173_m.jpg",
+    "rgb_sha256": "24a10be3769b528752b3bc5cc9a68ea352fcd4b8ef4570a980beebf19076f928",
+    "dhash": "86f074762e460602"
+  },
+  {
+    "source": "b0feae321749",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2294126841_e478564e77_n.jpg",
+    "rgb_sha256": "b0feae321749c6778dfaf8c3364a22b9508bd95638ae42f9dc65a449a7fa96da",
+    "dhash": "e3f0bc9e1e1a5b5b"
+  },
+  {
+    "source": "515fdd32f362",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/22679060358_561ec823ae_m.jpg",
+    "rgb_sha256": "515fdd32f362f300a3fb10c1acab9628c1df1056d4f80d75ca34c900adae3d8b",
+    "dhash": "ffffcfc7c5d476a2"
+  },
+  {
+    "source": "c5a64e400646",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/6208857436_14a65fe4af_n.jpg",
+    "rgb_sha256": "c5a64e400646ba09665a517e8a2619b4a0e222b1df804183022fa15fc7cbe435",
+    "dhash": "1371e9ccccd8f064"
+  },
+  {
+    "source": "8536f870ade9",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/18215579866_94b1732f24.jpg",
+    "rgb_sha256": "8536f870ade9d503839dd13baa4a2358e386a55ce48f32ab74b3d413443b0376",
+    "dhash": "74e4e3e2cae0e0f0"
+  },
+  {
+    "source": "774be11b2ad1",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/16744522344_8d21b1530d_n.jpg",
+    "rgb_sha256": "774be11b2ad14dd65b568bc99e4ef80ca3099769821aac74448ec616a7c6f2a3",
+    "dhash": "c112c8c8e892964d"
+  },
+  {
+    "source": "be1653ca9a36",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2477986396_19da36d557_m.jpg",
+    "rgb_sha256": "be1653ca9a36984b97319ab13b7cb2115d1694d73ad411f3824bc1542bde2fc0",
+    "dhash": "01102820606cedb1"
+  },
+  {
+    "source": "b34d6643fb76",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/4606893762_c2f26c7e91_n.jpg",
+    "rgb_sha256": "b34d6643fb764feaf2a04b799f5dc751b7e5a3d13af418593b1a7f3964d511a9",
+    "dhash": "665e7e7dfbecf9f9"
+  },
+  {
+    "source": "263a14f1e4d3",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/18389368680_91c24a2087_z.jpg",
+    "rgb_sha256": "263a14f1e4d39700e087cc70653ca9cb179d41d40e966e68ec0343452fe7988f",
+    "dhash": "72f636389a8a188c"
+  },
+  {
+    "source": "404eeef7183b",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/9298314004_c1a8146521.jpg",
+    "rgb_sha256": "404eeef7183b2d8d461ec8a34c957d1c60ec9e3c22e51046a0424187b28a0fdc",
+    "dhash": "9c16d6d6beeec949"
+  },
+  {
+    "source": "1012ff735dd7",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5398974188_799753449c.jpg",
+    "rgb_sha256": "1012ff735dd7f0705e95ef36c866f9d8e0fc11948bc7b7a5365b3bce3d95cb15",
+    "dhash": "58dc6c3c3c3c3830"
+  },
+  {
+    "source": "439fc3187cb6",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/23891005905_17ce9e6936.jpg",
+    "rgb_sha256": "439fc3187cb64ff5fb34b073d4c807462a28c1bf45aa30d86f0099ffdd292c5e",
+    "dhash": "79310c9c6cde870e"
+  },
+  {
+    "source": "4943fd8a30bb",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/8960904651_9a0b727258.jpg",
+    "rgb_sha256": "4943fd8a30bb39ec34d73ef13e2cec8787738fd3233c31bfd83defe2c1a6d963",
+    "dhash": "213134476f66efaf"
+  },
+  {
+    "source": "e51c82a11d9c",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/2053476785_c162a3e358.jpg",
+    "rgb_sha256": "e51c82a11d9c556c9f2941bbaa381f07a7872389e6f1b2e412a0d49adf8b71dd",
+    "dhash": "4fc7a72c2c745456"
+  },
+  {
+    "source": "c92b1d156d40",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4503599544_3822e7d1be.jpg",
+    "rgb_sha256": "c92b1d156d401cb37f8c978eaac79558370f71f0a4b54dc36b7c5bc8357dc620",
+    "dhash": "f5d58782138d85e5"
+  },
+  {
+    "source": "39bd31c5b4fb",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3109712111_75cea2dee6.jpg",
+    "rgb_sha256": "39bd31c5b4fb81a2e5e38d9ffa1fb575828780ea4a4216e33ec275e187205c20",
+    "dhash": "2082933f3161c347"
+  },
+  {
+    "source": "0e96ddebbb14",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/15951588433_c0713cbfc6_m.jpg",
+    "rgb_sha256": "0e96ddebbb148e6a63ee967676a37807b26e38856787f2c14fccd237dd6e493e",
+    "dhash": "cc9e317031313c36"
+  },
+  {
+    "source": "a24ccd183e9e",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/15172358234_28706749a5.jpg",
+    "rgb_sha256": "a24ccd183e9e2e3b597a6950477273550ed50df93058b0df11c236bb61d18eae",
+    "dhash": "0717792829180d17"
+  },
+  {
+    "source": "b7ddd0d5d5ec",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/873660804_37f5c6a46e_n.jpg",
+    "rgb_sha256": "b7ddd0d5d5ecfba9ec401610563bf7dd5eb6059e74d4a1d715de91b3b74b392d",
+    "dhash": "e6e2e4f6fcfcf486"
+  },
+  {
+    "source": "c3264b61a761",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/14221192676_eb8c89a7d6_n.jpg",
+    "rgb_sha256": "c3264b61a761373b75797553f5f939dbf464998eb96f2689b5e9496582a95010",
+    "dhash": "adb6124bcbc6246a"
+  },
+  {
+    "source": "09c8df6dda58",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/466486216_ab13b55763.jpg",
+    "rgb_sha256": "09c8df6dda58e8511c4a01a4a8fbc14946f804d0fe4da56531d0367ff6990316",
+    "dhash": "799cc667f0b1781e"
+  },
+  {
+    "source": "b8471e166a65",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/8063462557_e0a8bd6c64_n.jpg",
+    "rgb_sha256": "b8471e166a65d8ddb3eb8b208d8e2910b98b6d4ffee8962ab266949ed950935b",
+    "dhash": "e0f737371b17e3c1"
+  },
+  {
+    "source": "9f3adc2d8dfe",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/16903172207_2cd7aca66a.jpg",
+    "rgb_sha256": "9f3adc2d8dfe2d4858d319bc744d353bf2876d6f196a5ad1ba70b3b7c5323ff8",
+    "dhash": "2736c6ce4c86d295"
+  },
+  {
+    "source": "bf1a1fabbc7b",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/12572786553_634868f7f2_n.jpg",
+    "rgb_sha256": "bf1a1fabbc7b01016398719cf9aedc7bd78d76d9d6f73e3287de242d70b2de96",
+    "dhash": "f0f0cd8fb939fb4f"
+  },
+  {
+    "source": "ad7cd3beeaf5",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3276552939_8c31b22d3e.jpg",
+    "rgb_sha256": "ad7cd3beeaf53463c03ba776c8e19f0aab7dee5a356096e515e414ca28e069c6",
+    "dhash": "36f0f23b3e8e83b3"
+  },
+  {
+    "source": "558c4f2890fd",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/6690926183_afedba9f15_n.jpg",
+    "rgb_sha256": "558c4f2890fd72c34180c85d68c928f69638c41ae4bf35daf8ab899cb8aad126",
+    "dhash": "6565c2f0f0f1e1e1"
+  },
+  {
+    "source": "977ed2a92220",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/12045735155_42547ce4e9_n.jpg",
+    "rgb_sha256": "977ed2a922208fbc88fea4f252ddbbedf4278122ad52650277744351ff00d7c0",
+    "dhash": "a4b5b4f44dcde7e3"
+  },
+  {
+    "source": "70bd6d04984f",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5182167964_9d1a0be0b8_n.jpg",
+    "rgb_sha256": "70bd6d04984f0a408a22466667e607a0c7c7dd65e761ba60dfa1e965ee18dcad",
+    "dhash": "11989cfcc4c1e3e7"
+  },
+  {
+    "source": "e4c407173b0f",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4558025386_2c47314528.jpg",
+    "rgb_sha256": "e4c407173b0f5521d4eb7212e49734df4b0a193f029f01d2cd0fc13c0c691b41",
+    "dhash": "1b365c4c441c1c23"
+  },
+  {
+    "source": "b592e81f17cb",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4797595918_79887b1229_n.jpg",
+    "rgb_sha256": "b592e81f17cba0c746c05ae05524c7da8ca537e2daa880ee8e41ebe6245de209",
+    "dhash": "d9783cb4fe1e5a58"
+  },
+  {
+    "source": "ca34bb207851",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4505921907_21c8002fde.jpg",
+    "rgb_sha256": "ca34bb207851251f2939b11573252c4ea366a30948086ff0961e210b76c4a35e",
+    "dhash": "8e0e646f2fa7c6d0"
+  },
+  {
+    "source": "663d8e68cf21",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/1540738662_7b4152e344_m.jpg",
+    "rgb_sha256": "663d8e68cf21564e3fe97c7ebe726f6dd9ac6976f8103693540fe704797449ac",
+    "dhash": "26074f091b0681c0"
+  },
+  {
+    "source": "8088aa80dcf9",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5180896559_b8cfefc21e.jpg",
+    "rgb_sha256": "8088aa80dcf959f65797784d7d6514a96d94a0ef1b920953c7212b284bd39281",
+    "dhash": "4d270b337b060486"
+  },
+  {
+    "source": "ce4dbe0da173",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/20596941736_f2c5f496cf.jpg",
+    "rgb_sha256": "ce4dbe0da17399afc6b2367481045ab654d09751f1cbdde7b73d880be4ce8137",
+    "dhash": "e0b8f031198acced"
+  },
+  {
+    "source": "4128aa4103b1",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/2331651885_619653a5d3.jpg",
+    "rgb_sha256": "4128aa4103b10115cf8b79eb0bad7de45a1b8ed484f7dd6b676c51bdce07ed85",
+    "dhash": "9f9bb43e29b3f164"
+  },
+  {
+    "source": "69fefa41b6a3",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/6936225976_a91b60d8c2_m.jpg",
+    "rgb_sha256": "69fefa41b6a363df448844048ae559e7740f5da4f337c937f2cb35d8652a91cd",
+    "dhash": "9878d0e2e2939186"
+  },
+  {
+    "source": "5e1009d06183",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4609166128_b7ed49b40b_m.jpg",
+    "rgb_sha256": "5e1009d06183cf0541e77b03930f23a71613405f3f47cc2e34e156c3f388387d",
+    "dhash": "4178f8ccc8e0e2ac"
+  },
+  {
+    "source": "b62c4021cf0e",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5419629292_2f06e4b295.jpg",
+    "rgb_sha256": "b62c4021cf0eab77160fefc0b87c010ad4fd0c672e6046b8ffd560e44d2c7f9d",
+    "dhash": "3e1f4f6f6f3f2f23"
+  },
+  {
+    "source": "bc790870eab8",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/756943228_e15a7b2318.jpg",
+    "rgb_sha256": "bc790870eab83b74aee3c31d5f6f42eaace18a9698009ed8bd1b2d752ce92c80",
+    "dhash": "7179f1f1e1c1b025"
+  },
+  {
+    "source": "fa994508f3a6",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3102535578_ec8c12a7b6_m.jpg",
+    "rgb_sha256": "fa994508f3a6c6670b618182e2f843a0b3f467d4ba2662e12b149cd67316cda8",
+    "dhash": "7071f1703c0c0c88"
+  },
+  {
+    "source": "4b41bd94f641",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5892908233_6756199a43.jpg",
+    "rgb_sha256": "4b41bd94f64127e4c234accfa06986b02879486ea78bf1d62128605fdcd7ebea",
+    "dhash": "e0c0c8c8a03030b8"
+  },
+  {
+    "source": "6bb96e041835",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/6105809987_8f3d7a8d67_n.jpg",
+    "rgb_sha256": "6bb96e0418354a3ce8fe7ef03c9fd6b9d4976c9a894a3ed02c420a3b4f822f00",
+    "dhash": "00030707070f0707"
+  },
+  {
+    "source": "9e57f0037d4f",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/16339359979_6d742660b8_n.jpg",
+    "rgb_sha256": "9e57f0037d4f4cb2639ad800d00b7c6164493df6f2aca65ae06552e6c3fa220f",
+    "dhash": "dbfcbe8f4f0ecad9"
+  },
+  {
+    "source": "42510d2922a2",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/16157873719_bf0bdf8558_n.jpg",
+    "rgb_sha256": "42510d2922a2b07b0870fdf675d9e4a4b85406a2bb1f2a3618dfa81d6cfb3418",
+    "dhash": "1c1c9496ce9edeb1"
+  },
+  {
+    "source": "6f8306b07eb4",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/7419966772_d6c1c22a81.jpg",
+    "rgb_sha256": "6f8306b07eb4c12c35492b756361547b925594b06d0a1c066dded84cbaa49a7f",
+    "dhash": "f1bfbb23250961c1"
+  },
+  {
+    "source": "816b12b0583b",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/7502389724_85b4a6c855_n.jpg",
+    "rgb_sha256": "816b12b0583b0dc306f0c057764f1066bace44e70d7774bbe6b1a1bb98cccc09",
+    "dhash": "86c6869cdcfca4d2"
+  },
+  {
+    "source": "9ffc18de6eb8",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4951581805_b049304f1b_n.jpg",
+    "rgb_sha256": "9ffc18de6eb86e25696e82281456969d8c106a5d37625bcaba7ae35709b2d695",
+    "dhash": "e6c7dc9c100c0f1c"
+  },
+  {
+    "source": "ed6f5dc4d560",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3753920123_c7ebc18ee3.jpg",
+    "rgb_sha256": "ed6f5dc4d560614a73d8e57ed3c7130b9401b92cb4a44866bdb4014b04e66cdd",
+    "dhash": "7878ead8baaa5098"
+  },
+  {
+    "source": "56a593f3511f",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/18376177250_86060cbdc9.jpg",
+    "rgb_sha256": "56a593f3511f8d9a7968f03ef606b83711af78c81fad52fc0c2dcf1ac3335e8c",
+    "dhash": "16c4443c9ccced3d"
+  },
+  {
+    "source": "9ec03b94dc13",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/6969041818_a505baa68e_m.jpg",
+    "rgb_sha256": "9ec03b94dc133ca906436b68bc60671292945bd1f01a0e6f6ee4320e39ff7437",
+    "dhash": "56e7b9a96a5d0f17"
+  },
+  {
+    "source": "0898b671bdcf",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/15274443248_76b9f3eb24.jpg",
+    "rgb_sha256": "0898b671bdcfa595d52d2844d9652f45b20f1cbf51095afb26cd7d1c33fcd676",
+    "dhash": "c101d667e6ecfaf3"
+  },
+  {
+    "source": "b2e117f57981",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/2215318403_06eb99176a.jpg",
+    "rgb_sha256": "b2e117f579818dc84aa8108766ae243bac702bbaf75ab1c3566a55c4a9f79bd1",
+    "dhash": "958e9a97a38bdac5"
+  },
+  {
+    "source": "6a61845525ee",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5223191368_01aedb6547_n.jpg",
+    "rgb_sha256": "6a61845525ee489c3207f3e6abbbeac5800b8f8962a109e589c0d42baf9bc758",
+    "dhash": "78f85c5e4ee2c298"
+  },
+  {
+    "source": "5c1c955bc75d",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/24781114_bc83aa811e_n.jpg",
+    "rgb_sha256": "5c1c955bc75d6aee8d1bb701ad99e19bd6fefda5173ea65dd513b15ee9300967",
+    "dhash": "1c0d0051190c2c4e"
+  },
+  {
+    "source": "6e29bf9c8006",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4723876257_d87b781986.jpg",
+    "rgb_sha256": "6e29bf9c800635710f7d18065de9529110843ffee5740b347a69955623676ea4",
+    "dhash": "e0f1e3e1e7e07018"
+  },
+  {
+    "source": "f068460a1184",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/15277801151_5ed88f40f0_n.jpg",
+    "rgb_sha256": "f068460a1184f024fc56c107ff47eaa87d6c88df5de424ab67f6f5682c3127cf",
+    "dhash": "397979d1616c58dc"
+  },
+  {
+    "source": "eede39290776",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/11102341464_508d558dfc_n.jpg",
+    "rgb_sha256": "eede392907765a2cc33b44ad4e957287475b1d10dc4d78bff5259b29abe18fbd",
+    "dhash": "0a0e04406723fefc"
+  },
+  {
+    "source": "329eb6882ae0",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/15184419268_7230e9728e.jpg",
+    "rgb_sha256": "329eb6882ae0a4e167d6c5df54f04fc38551af4b5654523471396199001ebe10",
+    "dhash": "8007070b0f0f0707"
+  },
+  {
+    "source": "0e81b5e29711",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/9353111163_7a89b2df35_n.jpg",
+    "rgb_sha256": "0e81b5e29711807c9cc4014f8476cb4f7cad8c527f1d3c5009a48151357fc55c",
+    "dhash": "f8f8f8f1e1e074bc"
+  },
+  {
+    "source": "79e2fef6fe45",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/13231224664_4af5293a37.jpg",
+    "rgb_sha256": "79e2fef6fe451f4b31c6a42ffeb243d3390046b96daa29c339029e26984ad903",
+    "dhash": "b1f0f1e96b3befcc"
+  },
+  {
+    "source": "8c190332795c",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/9458445402_79e4dfa89c.jpg",
+    "rgb_sha256": "8c190332795cc9ced9c9f56c7e3a536da334ab3f68981be65572c1a519f25b85",
+    "dhash": "b0f0f0f03415134f"
+  },
+  {
+    "source": "07ce61b1f932",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/19566556880_476c66c5ee_n.jpg",
+    "rgb_sha256": "07ce61b1f932f36fbaff280478c4fb9980df0aea5d3ddef14f5660213ebed908",
+    "dhash": "faf8f1f9f973bd8c"
+  },
+  {
+    "source": "a4f497afa520",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3465443774_6b0c75a3b1_n.jpg",
+    "rgb_sha256": "a4f497afa520867c60c4ae3136411e6a384cbb249f5e7d86808393e071def1ef",
+    "dhash": "3270644c6c0ab3fb"
+  },
+  {
+    "source": "96d957dd0487",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5088766459_f81f50e57d_n.jpg",
+    "rgb_sha256": "96d957dd0487bb9550ff50ad0fc7e781dde4b342d6cf87fa542bb3127c1663a4",
+    "dhash": "f8e0edc8f87072e6"
+  },
+  {
+    "source": "75cda63dc1ba",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4900231976_f8ced2b42a_n.jpg",
+    "rgb_sha256": "75cda63dc1ba405fb6a0176438596715bc2bf881066dacecb0c699d28a792936",
+    "dhash": "21e4c0c2c4e97163"
+  },
+  {
+    "source": "1b2964c9cbe9",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4979895172_ca06eba616.jpg",
+    "rgb_sha256": "1b2964c9cbe9e2fd79aaed8578dcbe5efdb8f91b14f75371ca0d84607727cf16",
+    "dhash": "d4ce9e5eda5a68ca"
+  },
+  {
+    "source": "dba48d963522",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/15011625580_7974c44bce.jpg",
+    "rgb_sha256": "dba48d9635224471ddd6979fc192e27ace743f14abf433c827f406e835c45964",
+    "dhash": "f153cb17960e48cc"
+  },
+  {
+    "source": "c6fdfd6284da",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/14145188939_b4de638bd3_n.jpg",
+    "rgb_sha256": "c6fdfd6284da247c655d7f947513071260648486073c3d3430251fdf35586296",
+    "dhash": "c0fcf0e0c1c1e1e3"
+  },
+  {
+    "source": "599297290607",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/537207677_f96a0507bb.jpg",
+    "rgb_sha256": "59929729060728287d1de2c77bad22a70c5fcecc7648cc00bb5d4eaf9b7c878a",
+    "dhash": "2b737974e7f7c6ce"
+  },
+  {
+    "source": "5a848425c065",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/12395698413_c0388278f7.jpg",
+    "rgb_sha256": "5a848425c065be12acd9cffa98e1a61017fc60aa1d7dfafc0cbada723a3ebc5c",
+    "dhash": "ee7bdacafc7de9ee"
+  },
+  {
+    "source": "85ece733f398",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/7316409504_7cf3707f8a_m.jpg",
+    "rgb_sha256": "85ece733f398faa81b208c2e4d07724c26b9f73ce7173dd86a7d2968127afd2d",
+    "dhash": "1448490490424662"
+  },
+  {
+    "source": "d34bf1c0e552",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3705716290_cb7d803130_n.jpg",
+    "rgb_sha256": "d34bf1c0e552a4cb34b90f9eacccac9fc614e6ce31c353edaa6bb43d07194808",
+    "dhash": "34ecea63f0b8d8e1"
+  },
+  {
+    "source": "48ddbffcc2dd",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/14925398301_55a180f919_n.jpg",
+    "rgb_sha256": "48ddbffcc2ddf70450910857c02ac2db4c22c2bd5f26964e78330950557ec845",
+    "dhash": "70ecc4e0f0a6b5a5"
+  },
+  {
+    "source": "61f5b03f0c9e",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/3568114325_d6b1363497.jpg",
+    "rgb_sha256": "61f5b03f0c9e97b31adfdcb2e816be22346869e41bc86634cacd733b25f7b453",
+    "dhash": "f2e87dc5c8b0a298"
+  },
+  {
+    "source": "2895e499726e",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/6116210027_61923f4b64.jpg",
+    "rgb_sha256": "2895e499726ef634ea0d62a17393bf053cb9748b2746185169a1cebfd7fe7083",
+    "dhash": "3c79e9aa9ec58b39"
+  },
+  {
+    "source": "130fe80d3db0",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9610373158_5250bce6ac_n.jpg",
+    "rgb_sha256": "130fe80d3db04816d871df0eb2542c627f3f2b6f6e61b576d1bc780bacbe5e59",
+    "dhash": "f730969496666664"
+  },
+  {
+    "source": "87bc72b57233",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/20407896403_a50fef58ac_n.jpg",
+    "rgb_sha256": "87bc72b57233686f929d5ca5e150c41abb140bd3ece8f4d9d3f7924df0e03e5d",
+    "dhash": "87030787070f0b66"
+  },
+  {
+    "source": "38e4675dd31f",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/18972803569_1a0634f398_m.jpg",
+    "rgb_sha256": "38e4675dd31f66ee8a0d7b6d36d5498340b441c806db8cc61dd9021f117c11f8",
+    "dhash": "3fb6c78f8fcd0d14"
+  },
+  {
+    "source": "727b68e5a6ba",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4846786944_2832c5c8b8.jpg",
+    "rgb_sha256": "727b68e5a6babc70a1164449558f18dc30ee1645ada6aca6d39b5cac8425bf9c",
+    "dhash": "a8149ba84a5ad2d2"
+  },
+  {
+    "source": "fb660a3378a9",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/7176729812_7c053921fb_m.jpg",
+    "rgb_sha256": "fb660a3378a9e541d9257bdbcec656295cafb0541ee3a5708a284b982f9e76d6",
+    "dhash": "c4e4ccbc7848eaf0"
+  },
+  {
+    "source": "5bb7b2a0fb6d",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/21374127408_5ffbe87bb2.jpg",
+    "rgb_sha256": "5bb7b2a0fb6d650bf2a15a9e47c7ced9c00cd8368bc33f144292b55e1064d5b8",
+    "dhash": "fef0f2e89981888a"
+  },
+  {
+    "source": "434217437c95",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/14741813110_94964c39e2_n.jpg",
+    "rgb_sha256": "434217437c956464a9039b026c3af42e5ce2a494a226d268599baab8dc29b082",
+    "dhash": "c5e3302819387cca"
+  },
+  {
+    "source": "7e9d71b812a0",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/45045003_30bbd0a142_m.jpg",
+    "rgb_sha256": "7e9d71b812a061809ccbd27762986d6f712f5e2681493c3a393c5061411c82ad",
+    "dhash": "fdfff5f5a7a6b478"
+  },
+  {
+    "source": "721f873ea530",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5952223760_85972671d6_n.jpg",
+    "rgb_sha256": "721f873ea530f92e758995d4e7cf6ac0c725474d066d6012f8e2e1a505174c0e",
+    "dhash": "f870543b1b989c2e"
+  },
+  {
+    "source": "14f3255e4ac4",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9461693602_710f20904f.jpg",
+    "rgb_sha256": "14f3255e4ac48d02f8fa64a1ddaae5fb11239527d474b6c42cb7a755a00b59ea",
+    "dhash": "0000646c2c3c3030"
+  },
+  {
+    "source": "50225bced8bd",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/15243175532_ac28c48e14_m.jpg",
+    "rgb_sha256": "50225bced8bde1512c63bbcaf64bb36ac758b084a4024ae3bbe2515d32eb83b6",
+    "dhash": "3e7a4a0e0971e804"
+  },
+  {
+    "source": "2756bd162881",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4933229561_881d4673e7_m.jpg",
+    "rgb_sha256": "2756bd162881393a5e7a4df5fa15cef0a7afdc998c6bcd2ba958b20cddcf1edb",
+    "dhash": "c652139319c8cc3c"
+  },
+  {
+    "source": "11bdda1c0179",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/7652532108_01ef94c476.jpg",
+    "rgb_sha256": "11bdda1c01794b870af82d093e0913acba9411b33067264e08a92abad9ab42cc",
+    "dhash": "33b2a4a4c4e86030"
+  },
+  {
+    "source": "5cbb432d7750",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/15495578821_92c6d14252_n.jpg",
+    "rgb_sha256": "5cbb432d77502ac16a2fc516597356a345795a843860e446f3e6fc6155a3e659",
+    "dhash": "deb6e6272706ae72"
+  },
+  {
+    "source": "90b4d873cf73",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/2443921986_d4582c123a.jpg",
+    "rgb_sha256": "90b4d873cf734e8eb60682802cca51ab195795586ae3f98b51e7e0b7dbb2410e",
+    "dhash": "30307070e0c0c0c0"
+  },
+  {
+    "source": "ce89f5081273",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/15081164641_45a7b92b3a_m.jpg",
+    "rgb_sha256": "ce89f5081273c0daebd2203abc7e8ad04f8f462ef7d4d587b3daf03242b8d5e0",
+    "dhash": "b8a9f1f0b1b191e6"
+  },
+  {
+    "source": "8a5015255ff4",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9588522189_db6166f67f.jpg",
+    "rgb_sha256": "8a5015255ff410b1f4d534d5f6c1d2f1769c45b891bcf0bc9edf6739728626a3",
+    "dhash": "7b6c4fab8b0a1d4e"
+  },
+  {
+    "source": "8a0781f13495",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/21984860006_20dfacea1c_m.jpg",
+    "rgb_sha256": "8a0781f13495158d809c05723bf6f00b399dabf119a74bb7efcd33b0c8e90986",
+    "dhash": "c0b0b0e0d0d1e1f1"
+  },
+  {
+    "source": "78b6df50de13",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4414080766_5116e8084e.jpg",
+    "rgb_sha256": "78b6df50de132b99f3801d13e8dbb03f108fb914e7a43208f028fd1b7a8da1f2",
+    "dhash": "efefffff3ef8f8b0"
+  },
+  {
+    "source": "c9bb6a3646bb",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/3840761441_7c648abf4d_n.jpg",
+    "rgb_sha256": "c9bb6a3646bbf099742a5bfaf9eb1960631f1b1d2ff8d9a614f9a16ae4d0b4a1",
+    "dhash": "cc28326327e3f2bc"
+  },
+  {
+    "source": "025ec048da96",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4745980581_a0b7585258_n.jpg",
+    "rgb_sha256": "025ec048da9602af13e4db4af86589327cff1b224957fbb53cc548672e58bda3",
+    "dhash": "72f8f8f0ece0d2e0"
+  },
+  {
+    "source": "28239c6c84c8",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/1240624822_4111dde542.jpg",
+    "rgb_sha256": "28239c6c84c83efc46d97b99478d1177ed5bd554317bc58e6eaa2c033ece1186",
+    "dhash": "ecec3c26ce3c3070"
+  },
+  {
+    "source": "126ea4e34ec5",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/1880606744_23e3dc4f6b_n.jpg",
+    "rgb_sha256": "126ea4e34ec5fc824d3842a8c3d482af8b30aa9633325a3296afaa4c6df1dfac",
+    "dhash": "4848ccd494eef8f0"
+  },
+  {
+    "source": "ee5cd890aabb",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4489516263_e49fe82637_n.jpg",
+    "rgb_sha256": "ee5cd890aabb17a5896aa0d0e31b2684fad381266758e1cf5de31659caec1b77",
+    "dhash": "66a4c4d64a629c18"
+  },
+  {
+    "source": "f93773e6fa41",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5027895361_ace3b731e5_n.jpg",
+    "rgb_sha256": "f93773e6fa4197afee9beb1624dbb64988c6141ccf221de9fd37d6685e76c871",
+    "dhash": "ce2e2c12238688c8"
+  },
+  {
+    "source": "82aab1bc01b7",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/20667988875_6e73ac2879_n.jpg",
+    "rgb_sha256": "82aab1bc01b7ed0a5ae3b515c05dfd6610093c9afdec6e54f3d638b052edfec1",
+    "dhash": "33342598dada7235"
+  },
+  {
+    "source": "85d3a5355fbb",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5995136822_8e1eed76f5_n.jpg",
+    "rgb_sha256": "85d3a5355fbb2139305f70ceab7fdc4d55a59a6eef667fd6924e164f137d4821",
+    "dhash": "e2e0880ce9f3c3e3"
+  },
+  {
+    "source": "e7756521a3d7",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/145303599_2627e23815_n.jpg",
+    "rgb_sha256": "e7756521a3d70ca9bf33401e049f65dae8cb2d8043544e017c28c48b18a0313a",
+    "dhash": "60ce0f0f0f0ca928"
+  },
+  {
+    "source": "353bd7676cc6",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/18766965343_9f42d4bedc_m.jpg",
+    "rgb_sha256": "353bd7676cc639436e370f0a934ff74ef4395ed65319ab41e05ab20e703a452d",
+    "dhash": "f0f0e0b839997973"
+  },
+  {
+    "source": "9d3dd216f131",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/14460081668_eda8795693_m.jpg",
+    "rgb_sha256": "9d3dd216f131f66c25d44d2e75c8fbd326339a22a440baf9e1a98195987d5d37",
+    "dhash": "f1e6c747c1d363e3"
+  },
+  {
+    "source": "555007ff9fe7",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/6606806621_5267acdd38.jpg",
+    "rgb_sha256": "555007ff9fe70b815965a9896822ecee9954bf24c224a560d8947645c8c5c121",
+    "dhash": "6d4df94d3d9d1536"
+  },
+  {
+    "source": "43c49f1e541a",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5994569021_749d5e2da3_n.jpg",
+    "rgb_sha256": "43c49f1e541ad39b6e5a6b09d339b843acaf07ca2c49de6b7a190233e603e6d8",
+    "dhash": "95deced68cfc78fc"
+  },
+  {
+    "source": "18d9d323201c",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/3681233294_4f06cd8903.jpg",
+    "rgb_sha256": "18d9d323201c448ebe55616f07294640c5fac8ba7ad9b2e5f207b0a3106b7a4b",
+    "dhash": "64cc0e0e0c382ccf"
+  },
+  {
+    "source": "dbc6fc13a701",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/6482016425_d8fab362f6.jpg",
+    "rgb_sha256": "dbc6fc13a70192970fdbf2496bf4e0148dad9b1e8b236469f5d2887270a96ffb",
+    "dhash": "e3b138c84c7c3931"
+  },
+  {
+    "source": "1b9561cd5b8e",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/6265084065_7a8b30cc6e_n.jpg",
+    "rgb_sha256": "1b9561cd5b8e380c52bbd5444b4f257279e7e9b449cfceac29fc569e6c17692a",
+    "dhash": "97771d1c9d0defaf"
+  },
+  {
+    "source": "b6cfbf072407",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/3838274225_36010c6254_n.jpg",
+    "rgb_sha256": "b6cfbf0724079c73c9c97dfe314b5f155ebabb8b1b5c1dde49f308e53b5cb5f7",
+    "dhash": "797bd722481054dc"
+  },
+  {
+    "source": "5d742431abab",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/3514340206_efb8198a80_n.jpg",
+    "rgb_sha256": "5d742431abab47b609e0fbd939f55afa84e50aae7a815cc60e027e578544c35e",
+    "dhash": "42c5667c769985ac"
+  },
+  {
+    "source": "3eb8d07c23bd",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/8014734302_65c6e83bb4_m.jpg",
+    "rgb_sha256": "3eb8d07c23bd0f56cf0214300c19988cc8c4746084b89e8b638dfd71c58c370b",
+    "dhash": "4b7561697f36759c"
+  },
+  {
+    "source": "0444d6e452d5",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/6495554833_86eb8faa8e_n.jpg",
+    "rgb_sha256": "0444d6e452d5050032a1cda87acde3987d67d389b5a5ee30b8929d26cb5b82a5",
+    "dhash": "52adbc9697e77358"
+  },
+  {
+    "source": "415bbffcb007",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9384867134_83af458a19_n.jpg",
+    "rgb_sha256": "415bbffcb007100f14720aca436b55173cdc7d7003c287c728e105c10eb55a9b",
+    "dhash": "e77378488e9ed6ef"
+  },
+  {
+    "source": "01100b9eff32",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5028817729_f04d32bac8_n.jpg",
+    "rgb_sha256": "01100b9eff329cdd883e87b2624e37fa52322b14167dc9471297fafd3adbfd44",
+    "dhash": "0583341ca4dcd892"
+  },
+  {
+    "source": "3083aed53bee",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/3001531316_efae24d37d_n.jpg",
+    "rgb_sha256": "3083aed53beeae2ab780294d163bad817bd8da9a8049f44a7a84168eed920290",
+    "dhash": "d2c6c3c7c7a7fcf8"
+  },
+  {
+    "source": "234b34ab1ea5",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5896354497_6a19162741.jpg",
+    "rgb_sha256": "234b34ab1ea5d85583c9b1df0e41a409826fcce0db5f6ee5d44962c90978042e",
+    "dhash": "837b7470606ef8fc"
+  },
+  {
+    "source": "43acb5fac80c",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/3848405800_8eea982c40.jpg",
+    "rgb_sha256": "43acb5fac80cf73c5eca615223cf9d07c8261b78087948667a1309b5a803caf3",
+    "dhash": "8807af722b6b2af2"
+  },
+  {
+    "source": "2408ea52d2f7",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/7369484298_332f69bd88_n.jpg",
+    "rgb_sha256": "2408ea52d2f7a7aedb8bacf614f1f7d2cf744429bc108f9603b70b701b5eb2fb",
+    "dhash": "17f460d8d8603393"
+  },
+  {
+    "source": "d1756709435a",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/15118243470_7e0a7f159c_n.jpg",
+    "rgb_sha256": "d1756709435ac8b07deee811256b7dc6fb97579b922b7d6b6f7d3f7bb165a881",
+    "dhash": "101c0e0e07070c0c"
+  },
+  {
+    "source": "b6c877cc7f65",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/2619000556_6634478e64_n.jpg",
+    "rgb_sha256": "b6c877cc7f65b0f70a03db6d2db67de19a1afcebd2d5fb027702ad44d6365001",
+    "dhash": "a88c0e07c7c0c60c"
+  },
+  {
+    "source": "2b7bf2014b58",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/8266310743_02095e782d_m.jpg",
+    "rgb_sha256": "2b7bf2014b58b3d4f30ed8d9357bf3913007a1797baebc741d1e84cdcf8ba7d9",
+    "dhash": "1d1c1b193b2f2f2f"
+  },
+  {
+    "source": "ec026aa90c5e",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/2694860538_b95d60122c_m.jpg",
+    "rgb_sha256": "ec026aa90c5ec94daa8197acdc407e04266b45d6760c3f2251e26d1a05d14a59",
+    "dhash": "8d4eccdcbcca8eae"
+  },
+  {
+    "source": "a4f00092c22d",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/15118397087_bfb7ea70d5_n.jpg",
+    "rgb_sha256": "a4f00092c22d273acca988e2ab7e386ce1b598b1d4989267fe2d6f29fcc53481",
+    "dhash": "030303070f1c9212"
+  },
+  {
+    "source": "806cdbb225e1",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5437996076_cf7e2ac32e_n.jpg",
+    "rgb_sha256": "806cdbb225e1b9a873b1092e3c674652d6ac8eb977177b7770fc8c0430c3d2db",
+    "dhash": "f878d8dadb9c0090"
+  },
+  {
+    "source": "1e6103bcf58d",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/15108515192_f686dce398_n.jpg",
+    "rgb_sha256": "1e6103bcf58dd82e33fffb57859a1cfbb7014b1424c8a9ef7cd35e7c0c5512bb",
+    "dhash": "490c68c8cbc968a0"
+  },
+  {
+    "source": "80a0b0c46f24",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4933821940_38064522a8.jpg",
+    "rgb_sha256": "80a0b0c46f244ec8dc041d9266009eb36260c11b8ca0310bacd4c5844526e89e",
+    "dhash": "0303458cc466c46c"
+  },
+  {
+    "source": "12bde396a61c",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9783416751_b2a03920f7_n.jpg",
+    "rgb_sha256": "12bde396a61ccd08a220445da8e77a65d0b01d21ef77fefd737a2d32a6f530a4",
+    "dhash": "129294901286eca0"
+  },
+  {
+    "source": "90224754b8c0",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/18843967474_9cb552716b.jpg",
+    "rgb_sha256": "90224754b8c0000d4ea6b6ef413d7efb9c32284211874a30599d584eb9d25012",
+    "dhash": "3f377663abab4c0c"
+  },
+  {
+    "source": "803ba43249b0",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/969913643_9d5cd2fe45_m.jpg",
+    "rgb_sha256": "803ba43249b0ebf0b7e0ef6d61f97ae239dbf8bd40f97559c7cafd45d1fadecb",
+    "dhash": "e63713c3ceeef1ab"
+  },
+  {
+    "source": "075f1b1874b7",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/2894191705_a1d2d80c80.jpg",
+    "rgb_sha256": "075f1b1874b7c415679fce1c6971a2575ef6b10e1fa199e4702cac102dcc03d2",
+    "dhash": "8792d88cda723070"
+  },
+  {
+    "source": "707bafe5a224",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/16975010069_7afd290657_m.jpg",
+    "rgb_sha256": "707bafe5a2244fe64db075fa51c1d258623ecd5fc2c823b2f0be09f3d7a4226a",
+    "dhash": "3074e6ce8e8e8cbc"
+  },
+  {
+    "source": "bd25f0c33d3e",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/14925397651_97dcddc383_n.jpg",
+    "rgb_sha256": "bd25f0c33d3e5c268fd514cbcf03e2f95e7cd363b2f812051c7fcd2d0eedec70",
+    "dhash": "63f1888998f26a70"
+  },
+  {
+    "source": "a66061e7a14c",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/164671753_ab36d9cbb7_n.jpg",
+    "rgb_sha256": "a66061e7a14cc23550533a2faebdb413a628374266f61d96fa56e5d6e250d55a",
+    "dhash": "c6c6c7070f06c687"
+  },
+  {
+    "source": "99d9ec47ac6c",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5973935729_2868f2db1f_n.jpg",
+    "rgb_sha256": "99d9ec47ac6c6236840ca729e6d11f7f0c23ec2ed41e251638229efe9464b19a",
+    "dhash": "430b0f0d0f07170f"
+  },
+  {
+    "source": "6954e54fff56",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/2402342888_dd65677013.jpg",
+    "rgb_sha256": "6954e54fff5697f9636807db84b19b2370c64197916d77aee9cf6a9c967b0e0e",
+    "dhash": "07470f0e78383c3c"
+  },
+  {
+    "source": "e49c5265015d",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14078067903_92f5eb27ff.jpg",
+    "rgb_sha256": "e49c5265015d3d02480274f1950d92092c044dbb6f0a639f9ebc4bd58a8afda5",
+    "dhash": "73f6eeeececc6bf9"
+  },
+  {
+    "source": "fc52610701d6",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/489506904_9b68ba211c.jpg",
+    "rgb_sha256": "fc52610701d6f7c5e5e7f4343a06f1bfd3c95fa87a5fe6e374d1687a1269b2b0",
+    "dhash": "b8b0f4de9f9f9b99"
+  },
+  {
+    "source": "aede0f26d36d",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/6958243974_8851425ddb_n.jpg",
+    "rgb_sha256": "aede0f26d36d9cbf8a513c4314fb3eabbdca67f86f3c10cf4ac3020b3e92f36d",
+    "dhash": "b4fb7bec713137a5"
+  },
+  {
+    "source": "a0edf5494a1a",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/12025038686_7f10811d4b_n.jpg",
+    "rgb_sha256": "a0edf5494a1aca3fb4dae8bfd6c63670edce3d87078b0f5c24321bddd5481ef8",
+    "dhash": "9898b8f91dcc8a9a"
+  },
+  {
+    "source": "e128cf819654",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/518256494_368a72db37.jpg",
+    "rgb_sha256": "e128cf8196542a8a403bc9dd255c9da9dfa23b94eef3e1b3d80367fd2d773d87",
+    "dhash": "71cdee875518b4a3"
+  },
+  {
+    "source": "24196c06e3f7",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8712263493_3db76c5f82.jpg",
+    "rgb_sha256": "24196c06e3f7dce453e19ce735860994afe3ab537dbe43f1d024f637858c3a58",
+    "dhash": "3ed79888c05c199d"
+  },
+  {
+    "source": "1017b67516dd",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13472393854_b2530f7029_n.jpg",
+    "rgb_sha256": "1017b67516dd5963f40f2bd9c098c04957339203df0b3a00e3bbf0bfc74b838c",
+    "dhash": "6232b89c36294a67"
+  },
+  {
+    "source": "a3387e317238",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/5697471591_200ff951fa_n.jpg",
+    "rgb_sha256": "a3387e31723882b61a96a8256acc8471f16365a21009858ac6ec1eab4fd3c27d",
+    "dhash": "870818313d4c4456"
+  },
+  {
+    "source": "f5dfe5e57b4f",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13542672763_20c3cb9272.jpg",
+    "rgb_sha256": "f5dfe5e57b4fdb0e14f199d287fc2e00886956a795193e62c70ae00572c6c353",
+    "dhash": "0302b7e76a28684a"
+  },
+  {
+    "source": "bc9cd1172919",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/11441893003_ab83672800.jpg",
+    "rgb_sha256": "bc9cd1172919eaf3f0af02bdd53c90c939d0274aa82c576f732bb0708357e029",
+    "dhash": "6365454c33928a86"
+  },
+  {
+    "source": "cb7a37cfeb31",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3626132563_d955973447_n.jpg",
+    "rgb_sha256": "cb7a37cfeb31e4b5dcc386da1ac35edd38b314269897542d4e56ec833e284040",
+    "dhash": "d48e5e3439319a98"
+  },
+  {
+    "source": "edad10769953",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/5680695867_baff72fc7c.jpg",
+    "rgb_sha256": "edad107699532b5034a8029287b3d4882829714cd6a9db152dfda6995f7f1047",
+    "dhash": "f070e8a8b4b3b226"
+  },
+  {
+    "source": "6fe0e5f88971",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/16670377091_87987f50a4_n.jpg",
+    "rgb_sha256": "6fe0e5f889719e54da2246cde9176137752003afedaaed389e0daf04915c96d4",
+    "dhash": "79fb3f9dc36466b4"
+  },
+  {
+    "source": "7787c65743f1",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13903946578_187f904c9a_n.jpg",
+    "rgb_sha256": "7787c65743f19d1925507e416012ec7dd593c87efc9bc6b231674739802af283",
+    "dhash": "3de5e76349b67265"
+  },
+  {
+    "source": "c006180f2d91",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8454719295_4276c0e9c5_n.jpg",
+    "rgb_sha256": "c006180f2d91cabbc996ca7ff9b34762e5e67e121badf85209c2b54b4caf4727",
+    "dhash": "8082c5c3c1c1c100"
+  },
+  {
+    "source": "2fd75be8266a",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/2489638840_72ff3ee527_n.jpg",
+    "rgb_sha256": "2fd75be8266a3e16e73ffa738ec23c74462d2bb039716a90ae0270f7ea447f76",
+    "dhash": "240ecbd34b59cccc"
+  },
+  {
+    "source": "5a70c3e83d92",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/7166539842_43b7e02883.jpg",
+    "rgb_sha256": "5a70c3e83d9258bb95d189601cf27ee359351cfabc7cfe887bdb550f6f932389",
+    "dhash": "a5a7237265c63839"
+  },
+  {
+    "source": "2f92dd4847b5",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8619064872_dea79a9eb9.jpg",
+    "rgb_sha256": "2f92dd4847b567840e1a90470cd820e5a33fe0b049c90ac7b3963e131ce21924",
+    "dhash": "0141480e8db1b7b3"
+  },
+  {
+    "source": "2a4f3479803f",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/15452909878_0c4941f729_m.jpg",
+    "rgb_sha256": "2a4f3479803fd5332cbd3886ad178202f499a79a73e9f27ff509ce46ae171afb",
+    "dhash": "c068494b27e7e3f9"
+  },
+  {
+    "source": "77049b774f0a",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8729501081_b993185542_m.jpg",
+    "rgb_sha256": "77049b774f0ad354568ef83ece7f2c22fea297d7e75b74a51bfa93361eab8785",
+    "dhash": "69290a0b4b494933"
+  },
+  {
+    "source": "09b322a44d93",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14127532150_112823a8f6.jpg",
+    "rgb_sha256": "09b322a44d932c73e8496df5c3b3a6ea838deed1a27c57d0b97cf9647f02bf09",
+    "dhash": "6b2f2644b8fc9cb8"
+  },
+  {
+    "source": "0644403514ea",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13911047024_8966d70560_n.jpg",
+    "rgb_sha256": "0644403514eaa508d9198131d788d3d3b914ddc9c8257f4b227a99b878699fd8",
+    "dhash": "e1b2b890103ce990"
+  },
+  {
+    "source": "9372ec0e16db",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3529889389_ab4cb6c43b.jpg",
+    "rgb_sha256": "9372ec0e16db542ff544a7d7a6fd0a45b821dba1c246536e0e517cb1675e6dd2",
+    "dhash": "0000002307060606"
+  },
+  {
+    "source": "e3e7869b6152",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4562423077_00b16240dc_n.jpg",
+    "rgb_sha256": "e3e7869b6152abd0cd7c41f6a3a413c63ba798180ccc40758dea3b325c774253",
+    "dhash": "07263552120ea82f"
+  },
+  {
+    "source": "052b6ed937b6",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/17282288501_e8738c9cfb_n.jpg",
+    "rgb_sha256": "052b6ed937b61a7122492aab5296279de865cca82c00498f7f46d4268343d979",
+    "dhash": "7c303332989cce63"
+  },
+  {
+    "source": "61e38d74940c",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8712270665_57b5bda0a2_n.jpg",
+    "rgb_sha256": "61e38d74940c16629f8dd39288d328557244542deac8c2fe67e74346401721e0",
+    "dhash": "f8dcaab2b4ae2e53"
+  },
+  {
+    "source": "c973967071d7",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14097676864_4ca8e8b20d_n.jpg",
+    "rgb_sha256": "c973967071d73f46d5bcf4c7107f3e4a885f672ab21f4e9ec5d63cc543b0ddf0",
+    "dhash": "cad4c24a72f8d8cb"
+  },
+  {
+    "source": "85975f564145",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/574373182_2776669a79_n.jpg",
+    "rgb_sha256": "85975f564145ea8454b5a691038f99df3e0805f99e2f92a4fbbf5c9355e841da",
+    "dhash": "e360d0d8d0e1e29b"
+  },
+  {
+    "source": "5fdd5a25f9c0",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/16506668270_b823935dc3.jpg",
+    "rgb_sha256": "5fdd5a25f9c0c29609b80d0216916befc9cafff0c129645d698d8bc7a83d4f64",
+    "dhash": "8c9e9ea6a7a3d7d5"
+  },
+  {
+    "source": "15d97c722ce7",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8673412732_f8fd690ee4_n.jpg",
+    "rgb_sha256": "15d97c722ce754d7e34483b8fdb872c2d808033597c6ee59336ec32641c7caa4",
+    "dhash": "bd844443cbc13131"
+  },
+  {
+    "source": "4ad45d95fa73",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/112951022_4892b1348b_n.jpg",
+    "rgb_sha256": "4ad45d95fa73691a39b1c46971729be0988e73dec65ec04b26dad86bbf430499",
+    "dhash": "0042444a72325959"
+  },
+  {
+    "source": "b786d23cb23e",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8757486380_90952c5377.jpg",
+    "rgb_sha256": "b786d23cb23ed3ce4f3172c8b4b9080c6b1082118d19bf618376d444469da24b",
+    "dhash": "991931e007f39bfa"
+  },
+  {
+    "source": "d7bc8a2433cb",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3501996215_1c6d1a3386_n.jpg",
+    "rgb_sha256": "d7bc8a2433cb1a57af0179b6004a479f23e620756a79410cc7d04368179314ef",
+    "dhash": "e1f07069694d75da"
+  },
+  {
+    "source": "55bcbfd96c80",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/470690620_9d3a5bb239.jpg",
+    "rgb_sha256": "55bcbfd96c806c4ca88d215bb85045885c5557220775435c8a8cbab81171f093",
+    "dhash": "a388d281cd89524a"
+  },
+  {
+    "source": "b6225ce802ab",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3430229687_32645b5738.jpg",
+    "rgb_sha256": "b6225ce802abf2dc937717d1fabe3648cd5d37c488317ef8abb7b3d0fbd4349c",
+    "dhash": "fcfee6ecfdfcfcf8"
+  },
+  {
+    "source": "67418150ed13",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/495094547_fd2d999c44.jpg",
+    "rgb_sha256": "67418150ed13225451a1785814d61af23b5b1877e7ade31f5a664a509f123017",
+    "dhash": "93919115595d553d"
+  },
+  {
+    "source": "0912f7c09299",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/16303377824_6e9128b4bd.jpg",
+    "rgb_sha256": "0912f7c0929914eed7b7110e778465024cec1068218ee5b25446164d8fab00f6",
+    "dhash": "2b19f9aa9e22a292"
+  },
+  {
+    "source": "a4008e02b266",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3422915985_9bf7264d36.jpg",
+    "rgb_sha256": "a4008e02b266fd0114c6e54923af3f5f76a1165093582457937a673863bbd033",
+    "dhash": "649a5b69233b3812"
+  },
+  {
+    "source": "0cffde185270",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3459922572_bc8516b5fe_m.jpg",
+    "rgb_sha256": "0cffde18527040d7fa2d857251900b10b79b35e3de7a062cdcef3f1305790b7e",
+    "dhash": "b49400f78c4564c2"
+  },
+  {
+    "source": "9c2041bf2863",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4591323356_030d8b6967_m.jpg",
+    "rgb_sha256": "9c2041bf2863d1b368a291e9b32a639e46dc7e7e9c54a43877549cf627013700",
+    "dhash": "ccece8d0fac68ebe"
+  },
+  {
+    "source": "3a20c9b019df",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4599815420_8ee42c2382.jpg",
+    "rgb_sha256": "3a20c9b019dfb6dbaadd200f1138464d347442fb29ee338b3d4dc97c50644b90",
+    "dhash": "d8c3c6065cdc6c64"
+  },
+  {
+    "source": "3c27acb1e3a4",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13926327692_a07357ff0d.jpg",
+    "rgb_sha256": "3c27acb1e3a454361f74876ecf484798eac3c1b6a7f6883323a2805fb77589be",
+    "dhash": "6860232203050c8c"
+  },
+  {
+    "source": "98f3d2459e99",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14275234071_6e6f473356.jpg",
+    "rgb_sha256": "98f3d2459e993c533e847fe53433989841b36c866f5fb3f5ae2e7ecc8fac2f89",
+    "dhash": "813250506888ac88"
+  },
+  {
+    "source": "1f4f992b7774",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3601085193_de1195d3d7_n.jpg",
+    "rgb_sha256": "1f4f992b7774647c069fa45608d11dbd421e3da0699483bcec17fcf244b94f6b",
+    "dhash": "36762d2dc1d3f390"
+  },
+  {
+    "source": "c13ac0e01d20",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/5565089564_a30c318f44.jpg",
+    "rgb_sha256": "c13ac0e01d203d5e9c563573f32bfd92c3783af4f9f1146d0f1eb64216c9b3f2",
+    "dhash": "0c4edb183769697d"
+  },
+  {
+    "source": "8ddf5e94f353",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/16986144192_55e0e6c152.jpg",
+    "rgb_sha256": "8ddf5e94f353184a4a676d8305845ab5894b99200156a68129974ce630a17f81",
+    "dhash": "100019da53dbcb43"
+  },
+  {
+    "source": "97d36a9f3a39",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4573822295_5c5c6a5f6a.jpg",
+    "rgb_sha256": "97d36a9f3a39857d23213062a439e0e4b83b5893c523cef4fe55ecfe545856ac",
+    "dhash": "171e0f268e9f8f8f"
+  },
+  {
+    "source": "6fbb86baf8b5",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/5529939805_1679b014e1_n.jpg",
+    "rgb_sha256": "6fbb86baf8b5f38861da34bb3eccd2ea3fefd5c1a5f520447ba3709b2def973c",
+    "dhash": "990dc68e1a988ccf"
+  },
+  {
+    "source": "586b53901a90",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/5430796647_f21b7b0fea.jpg",
+    "rgb_sha256": "586b53901a90ac1ca8c752733f0080dd0df81176cb11d45ecc5d4e1ed9107b1d",
+    "dhash": "001058597a280a8b"
+  },
+  {
+    "source": "9535fdf9a78b",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4520582070_d14a14f038.jpg",
+    "rgb_sha256": "9535fdf9a78bf2d1531b3da0cab295f6b63bc15446f87af91a242ca5150500d9",
+    "dhash": "62626ccc5666f1d3"
+  },
+  {
+    "source": "7f6e6c67a927",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13555215723_cf2c11626b_b.jpg",
+    "rgb_sha256": "7f6e6c67a9279516d36c1fe7dcdcbe3bf6ec0b266ce26a22fc4387cd6fc2105a",
+    "dhash": "7d3d7e4186064098"
+  },
+  {
+    "source": "94c3512c9788",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/17012955700_7141d29eee.jpg",
+    "rgb_sha256": "94c3512c978881d861349b7f0fdddd364568bc571397aaf3f1b0b33765b45c86",
+    "dhash": "3bfef662e0a0b002"
+  },
+  {
+    "source": "9c44dc955f70",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4312181724_16dab26afb_n.jpg",
+    "rgb_sha256": "9c44dc955f70fecb781abadd474bdbb7de548c54d2f605f4eb0aafb6727fd8aa",
+    "dhash": "e7e47072d1190d0d"
+  },
+  {
+    "source": "e28a998a5ef1",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/7448453762_aea8739f1b.jpg",
+    "rgb_sha256": "e28a998a5ef1c8080de0426c45deeaacde300be9267c348d7eac5f6c1974ff18",
+    "dhash": "f435cce2c98bcb48"
+  },
+  {
+    "source": "c034e8cf7edd",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/15275199229_962387f24d.jpg",
+    "rgb_sha256": "c034e8cf7edd663b3ae50209d25fb6ff622aeccee048c4bb927c4e197fca8805",
+    "dhash": "f2c6c50d84c0cccc"
+  },
+  {
+    "source": "c6f90ed6ec5d",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/17198868382_697b23c715_n.jpg",
+    "rgb_sha256": "c6f90ed6ec5d443007d0475ad042a5e9015596e9590d8e4e23e90bc2abfd94ca",
+    "dhash": "60645421c5c8c892"
+  },
+  {
+    "source": "6f2274df67a4",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/6998661030_46cbb7892a.jpg",
+    "rgb_sha256": "6f2274df67a472e9e3737363e124b831857eff92db9ab00c91285f2cf808bae3",
+    "dhash": "1a32b2d4cce8e2e9"
+  },
+  {
+    "source": "25bef83e803b",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13954659583_03981dea99_n.jpg",
+    "rgb_sha256": "25bef83e803bb88da73974d370a57ed2616a7ed260b1fd3a7d675a873c1ed335",
+    "dhash": "05155b5bde971398"
+  },
+  {
+    "source": "9531bbd17e89",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/7342871880_c17fe0eb4f_m.jpg",
+    "rgb_sha256": "9531bbd17e89425f94fec5c9ba7202a6466b82ebfddff813fb42b0302323f01d",
+    "dhash": "120c4cc182c7ce06"
+  },
+  {
+    "source": "576e8e5d34db",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/146884869_b1a8fa9c4e_n.jpg",
+    "rgb_sha256": "576e8e5d34db7bd4b549abd496bc0aed3ae294450613472e5973d8b62e1d2531",
+    "dhash": "2c26b6b2989cbdf5"
+  },
+  {
+    "source": "b97c848c1033",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3150964108_24dbec4b23_m.jpg",
+    "rgb_sha256": "b97c848c1033da1d81dcc70e4ccb521889da1a381e1bd858bf3e9db7c1d43f8d",
+    "dhash": "fcba1e1c74e4e8e9"
+  },
+  {
+    "source": "2a8d672f753a",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14093565032_a8f1e349d1.jpg",
+    "rgb_sha256": "2a8d672f753af85c1239d4c405936021389aee47639c001660d9bcad52898e96",
+    "dhash": "86868e8ccccb91d1"
+  },
+  {
+    "source": "3e6f5d5f7442",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8603340662_0779bd87fd.jpg",
+    "rgb_sha256": "3e6f5d5f7442d4078f42bc54826843d3f506106febea6fe690ef9f160c7f2aa1",
+    "dhash": "101457152b0787e6"
+  },
+  {
+    "source": "84cd27c4812f",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/21805938544_bf6bb0e4bc.jpg",
+    "rgb_sha256": "84cd27c4812f1020b8f7f852f83bd2b0d0105f9f9ca91f07de90beadf450ac19",
+    "dhash": "7397c7e626ad6b6a"
+  },
+  {
+    "source": "75c5c9d4457b",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3474942718_c418dae6f1.jpg",
+    "rgb_sha256": "75c5c9d4457b9016210c1bc1a684ff6100f1a979a6cd683e5e170ab0660763dd",
+    "dhash": "13168684c9ddc7ef"
+  },
+  {
+    "source": "31190df5c5c3",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/6480809573_76a0074b69_n.jpg",
+    "rgb_sha256": "31190df5c5c3b439d779b06c1f57d54cdec41063311abee52aa2f922c8836a0b",
+    "dhash": "8482216506068e8e"
+  },
+  {
+    "source": "7b4df550c52f",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/11642632_1e7627a2cc.jpg",
+    "rgb_sha256": "7b4df550c52fe6a3d577ad25d7d71bf3513453fc6396f835af837ff9e46b2cce",
+    "dhash": "0002003023430333"
+  },
+  {
+    "source": "3e26eb328340",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/512477177_d9004cbcf1_n.jpg",
+    "rgb_sha256": "3e26eb3283409a8b97d3088a986a1e8954d66c93954448d55970b18a3f1f17e5",
+    "dhash": "e0c8cc756d2e4dce"
+  },
+  {
+    "source": "f7caa8f2cc73",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/1306119996_ab8ae14d72_n.jpg",
+    "rgb_sha256": "f7caa8f2cc73a6eeaeb2b84197ea845ba7ca3df167c5460a633e16648f3f92fa",
+    "dhash": "98d8d8dcecfcf6d7"
+  },
+  {
+    "source": "3ce76f02ca0a",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/5435521200_92029bbe2b_n.jpg",
+    "rgb_sha256": "3ce76f02ca0a429c4f59a1d7a0dbec029378df55c870d23f927a88a5b215e77c",
+    "dhash": "60f0b8b869617978"
+  },
+  {
+    "source": "14d56e3f9ef0",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/391364010_4b0942d400_m.jpg",
+    "rgb_sha256": "14d56e3f9ef0d6ca0c4002cfde334faac9125a1d727e373a9bef239fb1926ac3",
+    "dhash": "e3fb79b8bc2e2f1f"
+  },
+  {
+    "source": "4342315d6f4f",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3713290261_8a66de23ab.jpg",
+    "rgb_sha256": "4342315d6f4fc90ed5392836e9847c921173ffc346f2b03bf5e24da9cb5fe0be",
+    "dhash": "983936363171a4c8"
+  },
+  {
+    "source": "1176f37779b0",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/25360380_1a881a5648.jpg",
+    "rgb_sha256": "1176f37779b0f97336c92ee77f0162221d7333479dc01ce4fd9f319222f1dc46",
+    "dhash": "9238f1d8d8d30fcd"
+  },
+  {
+    "source": "d288cd262949",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/9515186037_3be48fe68f.jpg",
+    "rgb_sha256": "d288cd2629493bad56380e1b31d6a1bb41d35f679e54f1dc7c1a137f9b768669",
+    "dhash": "c2e2f0f090983822"
+  },
+  {
+    "source": "0f72941801e4",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/506018088_4f7a15a7c5_n.jpg",
+    "rgb_sha256": "0f72941801e461e42ed5f61a38e8e0a6fb250cffcbf2b090bd3acc148c69be40",
+    "dhash": "d1f0f03838b157e4"
+  },
+  {
+    "source": "60821ec40c76",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4694730335_2553e77aa5_z.jpg",
+    "rgb_sha256": "60821ec40c7605660d8af06820584f31ae519450e26d7b0f3eac56815f104583",
+    "dhash": "ff7f7fbe9ebf3f2b"
+  },
+  {
+    "source": "162ae5f1254b",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/9175280426_40ecc395b8_m.jpg",
+    "rgb_sha256": "162ae5f1254b002601fe8fa71e8bcf85a7d1b5434eae412fbde1d990840f9500",
+    "dhash": "f09ab0f0f0f68c80"
+  },
+  {
+    "source": "afccbcc89f4c",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/530738000_4df7e4786b.jpg",
+    "rgb_sha256": "afccbcc89f4c39224ba21d2bc965ebb1953d2ffbee6e5ac8be2032a5a43b911a",
+    "dhash": "88cac6ceb97ccacf"
+  },
+  {
+    "source": "6489e6779ab2",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3957488431_52a447c0e8_m.jpg",
+    "rgb_sha256": "6489e6779ab22b8c8fc6c04a1eb34856b95547025417b1647cd7975cf52d970b",
+    "dhash": "0de7f87c64fcebf3"
+  },
+  {
+    "source": "7e454e195271",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/477207005_6327db8393_m.jpg",
+    "rgb_sha256": "7e454e19527122a21a7d6b249363984cb2b61a8fbdfa86b8090471d0895078f2",
+    "dhash": "70f0e8d4dce0e060"
+  },
+  {
+    "source": "1eb508cd5048",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2674176237_e265ea64cc_n.jpg",
+    "rgb_sha256": "1eb508cd5048af5332cc4d84a475ae153ebde121e87aadb21cd3147a865616b8",
+    "dhash": "385c9cdc6c2c3490"
+  },
+  {
+    "source": "8667d9e194ff",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/645330051_06b192b7e1.jpg",
+    "rgb_sha256": "8667d9e194ffd2b3ed0c74e30102986951e4ed8dbc1236aef43832a3f866154e",
+    "dhash": "c7f1b33be7262262"
+  },
+  {
+    "source": "9725f13a4bea",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8727612532_6f3d0904aa_n.jpg",
+    "rgb_sha256": "9725f13a4beafb500898a414b4cc8448c9904b5315f0b7b35f573049f5fe3958",
+    "dhash": "f0c0bcfb33e38772"
+  },
+  {
+    "source": "10a381ba1e86",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8327657321_2cbceec396_n.jpg",
+    "rgb_sha256": "10a381ba1e86e76506f1d39ce614e5bc8f519e83335ec5a87b7dd64d5438d3dc",
+    "dhash": "f8f8fcdcc6c6c4e8"
+  },
+  {
+    "source": "b96005930b9d",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/7132676187_7a4265b16f_n.jpg",
+    "rgb_sha256": "b96005930b9d78ee3e3c1239a6e195cbf09b4502ace32133785851e0b302bd7d",
+    "dhash": "faf8f6f3c1ccf8d8"
+  },
+  {
+    "source": "8f140bbdcf10",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2553703483_558d12668c_n.jpg",
+    "rgb_sha256": "8f140bbdcf10a8f8b8ddf59fe839e780ca88b18f1cf3ebcac64421d983789d15",
+    "dhash": "f0f08c0e0e8ecce0"
+  },
+  {
+    "source": "9081b55d58db",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/7148085703_b9e8bcd6ca_n.jpg",
+    "rgb_sha256": "9081b55d58db8be348c3ff470ef2da53aa9936003b27dff7af68598fc4127b2f",
+    "dhash": "63f6f2f2f9f9f0e4"
+  },
+  {
+    "source": "61d2c2bb7902",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/4708723476_a1b476a373.jpg",
+    "rgb_sha256": "61d2c2bb7902d2af9f3a4cfa7f1fde2d3869875eb9c6809de50f7258085deea9",
+    "dhash": "62bb9bd97545c9c1"
+  },
+  {
+    "source": "c7fa92581209",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/5647842237_b1c5196718_n.jpg",
+    "rgb_sha256": "c7fa92581209dd02c102f41bf0f09a32628162e66f9759b5127c14c63d40e49c",
+    "dhash": "f9e0e3c8c851f3e0"
+  },
+  {
+    "source": "828a0a7b1624",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8681388520_c697dee897_n.jpg",
+    "rgb_sha256": "828a0a7b16242288233b40cbf21d1f1e350dbe2805fc05627dcaef715d6eb644",
+    "dhash": "6370ec6ee6bc191c"
+  },
+  {
+    "source": "da842da1d03a",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/6250363717_17732e992e_n.jpg",
+    "rgb_sha256": "da842da1d03aad694004127388be5065e5a7dbd9af8fb6f82e33d0a64b9abb92",
+    "dhash": "80c0c0c0803020a0"
+  },
+  {
+    "source": "de16ce59f896",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2597655841_07fb2955a4.jpg",
+    "rgb_sha256": "de16ce59f89646656d3ca7ed5acb4cf93874d8a67d647db22183e5bb6bd04692",
+    "dhash": "00a07878fcf8e080"
+  },
+  {
+    "source": "6a05988ae71f",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8740787470_67230d0609.jpg",
+    "rgb_sha256": "6a05988ae71fc17ddbf59688ef9fedcda2b1494ef8945bfb1c30d996d0c4a4d6",
+    "dhash": "c8c4c4c6e6743c98"
+  },
+  {
+    "source": "76e270eee236",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2116997627_30fed84e53_m.jpg",
+    "rgb_sha256": "76e270eee236c2068a4163fa5330b7f8be5ecc38a384ac80a6b02ae5b3a8c09f",
+    "dhash": "f8d0c1f333323213"
+  },
+  {
+    "source": "9a52945c14ae",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/7280222348_a87725ca77.jpg",
+    "rgb_sha256": "9a52945c14aee81194d72985a3be9b7fe8f3cb5b88143d3609f98b1d6c44e272",
+    "dhash": "c988c4c5e3f9fafe"
+  },
+  {
+    "source": "f47218c4e741",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/2471103806_87ba53d997_n.jpg",
+    "rgb_sha256": "f47218c4e74100d9e82891e6eb3a7dd5c5a713a38970752f9fcd07aa641ccc6b",
+    "dhash": "f8981e6ecea6b090"
+  },
+  {
+    "source": "0902807a9703",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4675532860_890504a4a3_m.jpg",
+    "rgb_sha256": "0902807a97033accab6f23b3f34b77c520525deeef6d752a4dd19f34a3ccb889",
+    "dhash": "25a5ace18f879393"
+  },
+  {
+    "source": "a00bf94d31e9",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/14880561916_79aeb812fd_n.jpg",
+    "rgb_sha256": "a00bf94d31e978939d0fec3995a5a911b3d1dbbafb2e8ca4aa118428634b772f",
+    "dhash": "e4c5ccc6c1d93131"
+  },
+  {
+    "source": "681f92650242",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/13264214185_d6aa79b3bd.jpg",
+    "rgb_sha256": "681f926502422abd53b99af62c376e1cbf9c83dace9544fd0f176c8c778acfe2",
+    "dhash": "351d5ef8f8f0e484"
+  },
+  {
+    "source": "0cc6e4676424",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5061135742_2870a7b691_n.jpg",
+    "rgb_sha256": "0cc6e4676424d13b9e4259860e1561310cc275bc463408162c70de7a5dabdb88",
+    "dhash": "60e0c05c1d0f8cc0"
+  },
+  {
+    "source": "985ebea093d4",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/14176042519_5792b37555.jpg",
+    "rgb_sha256": "985ebea093d4efa5389066c515425751554a902c7b938f8209eb619c6b723766",
+    "dhash": "c683b3b6cefd3c3c"
+  },
+  {
+    "source": "f78246148d0d",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/22506717337_0fd63e53e9.jpg",
+    "rgb_sha256": "f78246148d0dc5e83b9c67b906d42eacd25e8809a2fc20861c7659456ae5a5df",
+    "dhash": "784e1f399f8fc6c2"
+  },
+  {
+    "source": "66a0d74ca592",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/6687138903_ff6ae12758_n.jpg",
+    "rgb_sha256": "66a0d74ca592cb46b929559d9afe447c5a2ffe1492e6e983acec2fbbe8738932",
+    "dhash": "7b7b73233e2db0b8"
+  },
+  {
+    "source": "101da9c972e8",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4654893119_45d232016b.jpg",
+    "rgb_sha256": "101da9c972e84fdc8d85971c39227a650035fb3e80c832c1aa6f4c606e190530",
+    "dhash": "8707236b43e3c387"
+  },
+  {
+    "source": "030eb3bde0e8",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/475947979_554062a608_m.jpg",
+    "rgb_sha256": "030eb3bde0e8c7a39719a8203539dc9fb2ed3c0486a355b3584dfbc122c9bdc5",
+    "dhash": "b96d63b4b5f5f5f5"
+  },
+  {
+    "source": "0e715b496fda",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5086249859_d066b37b8a_m.jpg",
+    "rgb_sha256": "0e715b496fdadd369393ecbb757f874fa1ec490dec7c88ff9180520f71e0c858",
+    "dhash": "b8f0e6cbcbe3f4f3"
+  },
+  {
+    "source": "c156fc79ec08",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/22385375599_1faf334f5d_n.jpg",
+    "rgb_sha256": "c156fc79ec08deeec657eff3076889a499ac77786880031ec1dd28d52f05cbe1",
+    "dhash": "4f79e3cb8f27063d"
+  },
+  {
+    "source": "8c78f0ac15a9",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5492988531_574cdc2bf0_n.jpg",
+    "rgb_sha256": "8c78f0ac15a98939b2dd7acefef6e7fda09363c2c6314cdc8bba6a792bfc5e3a",
+    "dhash": "18d1902434b4c4e4"
+  },
+  {
+    "source": "9bd6c0473f42",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/17051448596_69348f7fce_m.jpg",
+    "rgb_sha256": "9bd6c0473f423a0cc2ec616d17c1e877b77913bb3758d1a8bec1db0add159d3a",
+    "dhash": "4369590d0f4f8b69"
+  },
+  {
+    "source": "c3bf1bb9604d",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/14414100710_753a36fce9.jpg",
+    "rgb_sha256": "c3bf1bb9604d50df4fba81337295986a0cb591114e4cb6bd72a8e7fba842efcc",
+    "dhash": "b030fb3b656153da"
+  },
+  {
+    "source": "be982e7a1f06",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/174109630_3c544b8a2f.jpg",
+    "rgb_sha256": "be982e7a1f0697168b54b7728d9254f1332443603fc4748faf2bca8f81653bbc",
+    "dhash": "0a1a1c18f1e383a1"
+  },
+  {
+    "source": "ef3740474f86",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4110787181_f73f12d107_m.jpg",
+    "rgb_sha256": "ef3740474f8638e81e0b3c5591761cb9aa08089cdf8dd9f551d83371ee5e39c2",
+    "dhash": "1c0e0f0e465a3585"
+  },
+  {
+    "source": "dfe05e73e7d1",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/14472246629_72373111e6_m.jpg",
+    "rgb_sha256": "dfe05e73e7d19fcc06f1b3b0ea174fc6b6fc30f24e00a21d49185bde72555799",
+    "dhash": "ccf4bccc36b67836"
+  },
+  {
+    "source": "7b9f3e6243ba",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/164670455_29d8e02bbd_n.jpg",
+    "rgb_sha256": "7b9f3e6243bad51ff4c448e28247ba3dd5cefd7f3f56608e7e1cbc6b4ba1f60f",
+    "dhash": "20e0e8cc8ccce0c4"
+  },
+  {
+    "source": "805e0fe1d2f9",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9681915384_b3b646dc92_m.jpg",
+    "rgb_sha256": "805e0fe1d2f9811781827916e12dd4ecb081ad958c88dccd6fc24f6b1bd79078",
+    "dhash": "13050f0e0e0c2353"
+  },
+  {
+    "source": "fae1edcd02b8",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/27466794_57e4fe5656.jpg",
+    "rgb_sha256": "fae1edcd02b83b0deea836e7c155bb55115c47621ce328f25d90040fb190f5a5",
+    "dhash": "f3672f0f1f1f1b18"
+  },
+  {
+    "source": "812c12fd5385",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/26254755_1bfc494ef1_n.jpg",
+    "rgb_sha256": "812c12fd5385652944b1f9c936b6cd96bdb32c628582fd48ea72a0871a271543",
+    "dhash": "8000078f0706e62f"
+  },
+  {
+    "source": "fed5ce9c73d9",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4745991955_6804568ae0_n.jpg",
+    "rgb_sha256": "fed5ce9c73d9cfc43475b4eb981e1beb8f7376ec011effa0d89a6985388375a0",
+    "dhash": "7ef8ccdc9cc8f1e3"
+  },
+  {
+    "source": "d12a558585c1",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/821368661_4ab4343f5a.jpg",
+    "rgb_sha256": "d12a558585c1b2782f01bf0eb6def94583a0e7e47cdfaa0a808f014bdaa675f6",
+    "dhash": "81272726254f9bba"
+  },
+  {
+    "source": "ca934adb8ea4",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/253586685_ee5b5f5232.jpg",
+    "rgb_sha256": "ca934adb8ea430c9d1e6977fbd72cb4ab986668628c40233d39582c0833019c8",
+    "dhash": "ca6ae0eacacc94bc"
+  },
+  {
+    "source": "d518c628316f",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/13117907313_86c99c6441.jpg",
+    "rgb_sha256": "d518c628316fc39585733bac2aca2fed77ea1355ab2a4cb4a899c235bf75f6cc",
+    "dhash": "b0171f1f1e2c2e8e"
+  },
+  {
+    "source": "0a4192b934af",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/310380634_60e6c79989.jpg",
+    "rgb_sha256": "0a4192b934af4a272397dfb413099a05ca0554dbbdc34e5c0545d30ae4d138fc",
+    "dhash": "e3a3a7ad95071e1f"
+  },
+  {
+    "source": "43b7efbe8d76",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/3951246342_930138610b_n.jpg",
+    "rgb_sha256": "43b7efbe8d76ee6eab0a9d97487aaa535c46151f224b5c5c58c094f75573bfef",
+    "dhash": "d3f474715c4d4941"
+  },
+  {
+    "source": "391899cccd1c",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9491955955_d0b2c83834.jpg",
+    "rgb_sha256": "391899cccd1c62cc303536b949322b0d39da06f4e57725e91514740ebbd5f3cd",
+    "dhash": "0200103402879727"
+  },
+  {
+    "source": "74b16900cd09",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/215798352_184d8040d1.jpg",
+    "rgb_sha256": "74b16900cd0907c315ef62364807b6ed2b0106e41b61bc4e0348947b4a448d5d",
+    "dhash": "66e63ad9dc38bcd9"
+  },
+  {
+    "source": "9b0899686a51",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5923085891_27617463fe.jpg",
+    "rgb_sha256": "9b0899686a5138b09c9edbe30bff68e894bd2eaad79ab980e1b26ab9a528c687",
+    "dhash": "00207129e6a398d4"
+  },
+  {
+    "source": "79666d845996",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/6166888942_7058198713_m.jpg",
+    "rgb_sha256": "79666d8459966d5d4f25fd41b6a8c78e3a9b1a3ba70f4e3919e5d939b91ba984",
+    "dhash": "cacad08a6c6d9113"
+  },
+  {
+    "source": "c3946aa05788",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/16930121391_a4092ecf00_n.jpg",
+    "rgb_sha256": "c3946aa0578863eeea37ea9060d3f8e4e463958ec57df149ab50ceeed6b83d03",
+    "dhash": "f3f3ea70eccc6106"
+  },
+  {
+    "source": "793b5b332ffe",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/6931708704_fccb06fea8.jpg",
+    "rgb_sha256": "793b5b332ffe1e854b0fa66a9de2d7aefae2fb5994134db7793b7c0b1fbd1009",
+    "dhash": "f06434ece97ed2d2"
+  },
+  {
+    "source": "48b01e9faf3e",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3011223301_09b4e3edb7.jpg",
+    "rgb_sha256": "48b01e9faf3e1e1f228363fec3d141d96c1eb9759ae9e8fead86a29c7d91611a",
+    "dhash": "162729d1d65263e3"
+  },
+  {
+    "source": "74f644e0903b",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/112334842_3ecf7585dd.jpg",
+    "rgb_sha256": "74f644e0903ba4cf49f5c93764517e7dcd005dfa12cca949e51772290eceebcc",
+    "dhash": "64cdc39220605050"
+  },
+  {
+    "source": "9b3a8c068b86",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14074147406_7ab87aec79_n.jpg",
+    "rgb_sha256": "9b3a8c068b8664e9df86590094bdebf98c3433924c9147454cd14446042b7468",
+    "dhash": "6c4e7cdcceccc5c0"
+  },
+  {
+    "source": "cbb16877e770",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4590703575_6371c0a186_n.jpg",
+    "rgb_sha256": "cbb16877e7702db84465419cd8633feb68aadf1e566f756f4a2ad351df1acb60",
+    "dhash": "f0f07c3ca8a0b272"
+  },
+  {
+    "source": "85b9dbdeb1f7",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/17908793211_ff0f1f81d3_n.jpg",
+    "rgb_sha256": "85b9dbdeb1f7130666bc3c63f32bf5dac512b02061a4b4fad63632e18cee66db",
+    "dhash": "294e0f0f17ee4340"
+  },
+  {
+    "source": "9c14f883b795",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/141479422_5a6fa1fd1b_m.jpg",
+    "rgb_sha256": "9c14f883b7950f7d26ea2db5589fbd6339cdf239155dff2d6d3ecb90b7e7eadb",
+    "dhash": "4ca4a6e2e6dc8c26"
+  },
+  {
+    "source": "123ccbeb041a",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/2294116183_a30d2aa2c1_m.jpg",
+    "rgb_sha256": "123ccbeb041a0463b107da4a594932d832bd8c230be118c3a81fe5421237a803",
+    "dhash": "59f8681191d1e1e3"
+  },
+  {
+    "source": "075f308c7095",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13561966423_e5c641fe11.jpg",
+    "rgb_sha256": "075f308c7095be585c01cae3c9bb08d40a3e3d6de73e753e537dc741c65984e2",
+    "dhash": "07841e8e1f1c0184"
+  },
+  {
+    "source": "dfa54ed0b68a",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/6267021825_a8316e0dcc_m.jpg",
+    "rgb_sha256": "dfa54ed0b68aefc4eb7881bd10096dc792db8a9654ba3394c3f2a43bbb94ce37",
+    "dhash": "cccccedf5b1b3d3c"
+  },
+  {
+    "source": "5f7143c93649",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/134143359_71fa8dd9a4.jpg",
+    "rgb_sha256": "5f7143c936496e1851c1af9eb956f4dd40c5b9aaefbd0d14b3025d4410d5f44b",
+    "dhash": "8696a2b2391b1e1e"
+  },
+  {
+    "source": "0b67be7ead51",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/5628970369_54eb9ed31c_n.jpg",
+    "rgb_sha256": "0b67be7ead51d367334ff478448464c44a883c631b1abb330b3af37bf5a4e4b2",
+    "dhash": "7d978bc6c78fc3e0"
+  },
+  {
+    "source": "16fa0d8add49",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/176458518_f81d4bff8e.jpg",
+    "rgb_sha256": "16fa0d8add49fd8bd1c072d4bf2c7d10e864728d29e729fac1bf4bf8b63e50ad",
+    "dhash": "efaf57d5cdede5c5"
+  },
+  {
+    "source": "94ce6cac820c",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4624404489_11e10fcd33_n.jpg",
+    "rgb_sha256": "94ce6cac820c3e93781c5d091f893d5afeb8ec1538cd0d58149a8142fb16059a",
+    "dhash": "4f597131339317d9"
+  },
+  {
+    "source": "bf1185871076",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/7070694881_e9a331fa4e_n.jpg",
+    "rgb_sha256": "bf1185871076e41825108594e4edd47c39c8ac783e51c7ec52dc96ed804cced6",
+    "dhash": "b68ef9d2c8c8b262"
+  },
+  {
+    "source": "0649a7869217",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4646886118_b5c5ceaf6d_n.jpg",
+    "rgb_sha256": "0649a786921798cfc0f5cf3fe91737778456bc96f353c70652036d4715b6678c",
+    "dhash": "c1c14d4f1c1e8b0e"
+  },
+  {
+    "source": "4e5a8466902a",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2556503265_63ae6b9e0e_m.jpg",
+    "rgb_sha256": "4e5a8466902a31407966eadfce367ab8ff741d488dcd3782de2f4b81634554a7",
+    "dhash": "967a343676e666b7"
+  },
+  {
+    "source": "8b9d58d4a1fe",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/10437754174_22ec990b77_m.jpg",
+    "rgb_sha256": "8b9d58d4a1fe7c891ec0f69c0a82499e3cc7adc956e274b91e63336242a54bc9",
+    "dhash": "f0e8e0fcdaf2f8d8"
+  },
+  {
+    "source": "4929ba12df5f",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2538504987_fe524b92a8_n.jpg",
+    "rgb_sha256": "4929ba12df5f39a84b714b8cdaf2c30606cdef7559e82d96c6d6420c5386a956",
+    "dhash": "05b4b1707044e331"
+  },
+  {
+    "source": "b879eeb27c13",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2579018590_74359dcf1a_m.jpg",
+    "rgb_sha256": "b879eeb27c136c85396b096bc35a8665b1d8b77ff38e3e8acf79cfd7f36f1dcd",
+    "dhash": "f0f0f0f0ecf0f0e0"
+  },
+  {
+    "source": "f20f667e658c",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/15760153042_a2a90e9da5_m.jpg",
+    "rgb_sha256": "f20f667e658c422ae9e3bce65da435ee6a40b8ae6b60a8d35652e4927f2dd97e",
+    "dhash": "202311a8b8fcf8f1"
+  },
+  {
+    "source": "4cdaf9be95a3",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2473825306_62fd5f8785_n.jpg",
+    "rgb_sha256": "4cdaf9be95a3fa957ac0e17274082d9ef7c1c24cb971012002eb8f860f8553eb",
+    "dhash": "34f5d9998c9cc9a9"
+  },
+  {
+    "source": "0136dfc23d95",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4440480869_632ce6aff3_n.jpg",
+    "rgb_sha256": "0136dfc23d95139d4432f228bb4e665ab6f01cd947b95fc70e63cbdf84d07b3b",
+    "dhash": "fc0efbc0f0f0f1e4"
+  },
+  {
+    "source": "b5d910b6e673",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2536529152_33ef3ee078_n.jpg",
+    "rgb_sha256": "b5d910b6e673dc2e70e5e880214920670024e8630db576b081f657c0d172bede",
+    "dhash": "b86cf4d6d0615115"
+  },
+  {
+    "source": "7fa0a5e04512",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/7568630428_8cf0fc16ff_n.jpg",
+    "rgb_sha256": "7fa0a5e04512a632376f745374ac06d85b0cf6af41282a272ce2319a2e5fbf7c",
+    "dhash": "c2e0183c9ce8a838"
+  },
+  {
+    "source": "768b4f0e2c85",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2573240560_ff7ffdd449.jpg",
+    "rgb_sha256": "768b4f0e2c850f66f7f07a5c6b05bf13c3d89cc8ecf26f5ce1fe0e8c92ba0f96",
+    "dhash": "70f0c8cc84ccf8f0"
+  },
+  {
+    "source": "f2ea8de820de",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/54377391_15648e8d18.jpg",
+    "rgb_sha256": "f2ea8de820defc3bc4c6d168f4797e91b7836b8d9c1f83a165456051ef31f036",
+    "dhash": "27262068e879153b"
+  },
+  {
+    "source": "779fccf58436",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/18582579815_4c6637e9ff_m.jpg",
+    "rgb_sha256": "779fccf584361afe8afdb19c5713d217863727f4b25d2dcdf2f1fe214bfe5802",
+    "dhash": "69eb622c9cf9f898"
+  },
+  {
+    "source": "4908490a3761",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/11870378973_2ec1919f12.jpg",
+    "rgb_sha256": "4908490a37610417c0fc370a4b59f3169b81d98a22f3e007a0d1c110e286ac2a",
+    "dhash": "80c0c0e5e494d562"
+  },
+  {
+    "source": "d38f3b215072",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/695778683_890c46ebac.jpg",
+    "rgb_sha256": "d38f3b215072f7ac126d6e3b03ba720cab3afb202a26288317b37939db4f3bca",
+    "dhash": "00005a0f0c2b4b9a"
+  },
+  {
+    "source": "9752003dc230",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3546455114_cd2dea5e02.jpg",
+    "rgb_sha256": "9752003dc230613d808d465db44d46c2994a5b98deda0cc5944054ce8de73e49",
+    "dhash": "008085a49303d313"
+  },
+  {
+    "source": "1f04ac473eb5",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/14085038920_2ee4ce8a8d.jpg",
+    "rgb_sha256": "1f04ac473eb5ed27f0418dad9f4868c8d55563eeb6b8153315b324dca1c97285",
+    "dhash": "79f0e0fcfe9f3fdf"
+  },
+  {
+    "source": "b08e7d23878c",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/16375088191_2bf2916b53.jpg",
+    "rgb_sha256": "b08e7d23878c03ad46b9bc87fb8bdf36ccb3d743608e7d79c75fbe164e909fa3",
+    "dhash": "c164242414148ccd"
+  },
+  {
+    "source": "950447018177",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2478018280_1be353ca8c_m.jpg",
+    "rgb_sha256": "95044701817707ae37aa2a4190f85ff94432414b746cec49dc6579f6debd242d",
+    "dhash": "70f0c88e8e8cccd8"
+  },
+  {
+    "source": "3127c9f9a5f7",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/61242541_a04395e6bc.jpg",
+    "rgb_sha256": "3127c9f9a5f7cadb7a41aff43d76c0e411b8ba47466ff0773b00d597eea6631a",
+    "dhash": "86e698b6b638b8f8"
+  },
+  {
+    "source": "6c4293df0a6f",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/6019234426_d25ea1230a_m.jpg",
+    "rgb_sha256": "6c4293df0a6f009fbbd3aed0eabb17c5539416ac9c97989b810212d0d49ed18f",
+    "dhash": "01193934340b0b67"
+  },
+  {
+    "source": "fe62b133ee93",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3530495617_fd84fb321a_m.jpg",
+    "rgb_sha256": "fe62b133ee939fb2af1d6a96b1e53ca94e084573765814fe0c597b6c2b1deef0",
+    "dhash": "02c2c2a0a2c15151"
+  },
+  {
+    "source": "9d954d480ded",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/9759608055_9ab623d193.jpg",
+    "rgb_sha256": "9d954d480ded8982a94134c1ab4b0526f95b6fb6d3eac735e02a4099dd094be1",
+    "dhash": "f9f0f0f8f0f0e133"
+  },
+  {
+    "source": "8090396d378e",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/14845607659_1be18c5d7f.jpg",
+    "rgb_sha256": "8090396d378ea0da66081e136d275bfb90438c1c13532dc67b7c484ebb381665",
+    "dhash": "e4860f1b32143693"
+  },
+  {
+    "source": "53ca3feb8d16",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/7197581386_8a51f1bb12_n.jpg",
+    "rgb_sha256": "53ca3feb8d169f46635e3ab3546e9999803430b6824d526e40b5be64d9d479bf",
+    "dhash": "76e872dadeccd999"
+  },
+  {
+    "source": "7a388b4890b3",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3451079245_2139200d66_n.jpg",
+    "rgb_sha256": "7a388b4890b3800f85acc503e5a4032cd4cfe76de286b1d8b7d7540db202facf",
+    "dhash": "f0c78f8f0f0f0f0f"
+  },
+  {
+    "source": "fe3e7daacf50",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/5109501167_2d9bbb0f27_m.jpg",
+    "rgb_sha256": "fe3e7daacf507608ad0ec2860f755c4a728c5907a079756faefdd06a4a3c82e1",
+    "dhash": "f0f0f8ecccece8f8"
+  },
+  {
+    "source": "ed9eff1aa2a7",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/11465213433_847c4fa261.jpg",
+    "rgb_sha256": "ed9eff1aa2a7a7c9a76e5e07bb12cb6ebf506c78450ad83b81d5db344a3518c8",
+    "dhash": "5ff8ccce8ec4e58d"
+  },
+  {
+    "source": "b3ddbc304420",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8613502159_d9ea67ba63.jpg",
+    "rgb_sha256": "b3ddbc304420cb4f75a3cb852fa0cbf08c326112395a3981aa46b0c982a9b9a5",
+    "dhash": "6361f1f1e26a4366"
+  },
+  {
+    "source": "d7be47eb6c35",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/4514343281_26781484df.jpg",
+    "rgb_sha256": "d7be47eb6c35c60b4815942b958177ad407c100e5efcdfc5a643bec1ff61e3c4",
+    "dhash": "edeccd690707834d"
+  },
+  {
+    "source": "ecb27a4b36ed",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/921252114_91e334b950.jpg",
+    "rgb_sha256": "ecb27a4b36ed6c29e88f403a38552438857816c144ffa0646e1d19395249b619",
+    "dhash": "18383434bca88000"
+  },
+  {
+    "source": "7557f067f7bf",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/10200780773_c6051a7d71_n.jpg",
+    "rgb_sha256": "7557f067f7bf873f81c6dadd8b28a273caf2ef4e5f2f6fc42fb062874b0f1efd",
+    "dhash": "1999984062362e4c"
+  },
+  {
+    "source": "a86977db0bdf",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5060519573_c628547e20_n.jpg",
+    "rgb_sha256": "a86977db0bdf5be67d336cb7f061977ee78ac8d9ecc8e7ae9db923a30a1e64cc",
+    "dhash": "f2e4e6c7cea0b0c6"
+  },
+  {
+    "source": "6c20885af2f0",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/6231418894_7946a7712b_n.jpg",
+    "rgb_sha256": "6c20885af2f03646a293acb0f0d58ffc6984e57b9a26403babf354fad0553777",
+    "dhash": "f0389e9e3e1de3c3"
+  },
+  {
+    "source": "61bf03a7c759",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3292654244_4a220ab96f_m.jpg",
+    "rgb_sha256": "61bf03a7c7594c75faa0293b9860fc5ca34e9cfcc93a3e4c787a6037d40fa2a2",
+    "dhash": "c9e9e5c183c7d7d7"
+  },
+  {
+    "source": "94e1568ab855",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/15032112248_30c5284e54_n.jpg",
+    "rgb_sha256": "94e1568ab855788525119a337d1dd07ed7773b30d39e77f346394636499643a2",
+    "dhash": "1143b33330300447"
+  },
+  {
+    "source": "38611c99d2b4",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/8742493617_c2a9bf854f_m.jpg",
+    "rgb_sha256": "38611c99d2b44f718932b81f23f55ff8db7d4210f56b1f7d4bf30250c39dbae0",
+    "dhash": "40d036971525c3e3"
+  },
+  {
+    "source": "c5f3542ab683",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/16449467833_d82aac5749_m.jpg",
+    "rgb_sha256": "c5f3542ab68320d3fce3dc4d6780f0bf356a28a8296347d0c6a141c46414e02f",
+    "dhash": "3333717147652663"
+  },
+  {
+    "source": "f07ccd018c84",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/16552686350_db8db55cd2.jpg",
+    "rgb_sha256": "f07ccd018c8491a032a038df585ed716c365c110ffd7141ef170aa1a17c7f1d6",
+    "dhash": "202021c99989cb9c"
+  },
+  {
+    "source": "d1b265ae31d5",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/1446097778_97149b8362.jpg",
+    "rgb_sha256": "d1b265ae31d59995880d9bbf589dce65f24df28d7b0c6a098c9c44470fd56c69",
+    "dhash": "39f12021c38727c6"
+  },
+  {
+    "source": "f9316226ee76",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3026375835_a20ecdd140_m.jpg",
+    "rgb_sha256": "f9316226ee762cae91a140a9e6074651310ded17caa73795a99e1fe28cf2e6cc",
+    "dhash": "2627262e0d01a149"
+  },
+  {
+    "source": "be639befd309",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/22325299158_6e32e599f8_m.jpg",
+    "rgb_sha256": "be639befd309fa4e07b36487bfb92ad0e70b4a452c04a823c6961c10fdf935af",
+    "dhash": "c08e060e272ea8e0"
+  },
+  {
+    "source": "59f08455ce04",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3072908271_08764c732a_m.jpg",
+    "rgb_sha256": "59f08455ce0417a59a8fa09a5463fdccb9ff8cf807c6472b8d3d9558c5093ad7",
+    "dhash": "838307240c1cd2c7"
+  },
+  {
+    "source": "1afa6e695ab9",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4065283966_9504b98269.jpg",
+    "rgb_sha256": "1afa6e695ab9c2b9752c718242ea6106452cd749d1e41ce510b06b113fe68951",
+    "dhash": "3cf0e0ccc0e1e121"
+  },
+  {
+    "source": "e3dd83f49735",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3450344423_63ba3190e3.jpg",
+    "rgb_sha256": "e3dd83f49735b82b23c510699d63ff08997fe417cf1fdec9dfc3e3070c8c20d5",
+    "dhash": "9864e5377df9f8f2"
+  },
+  {
+    "source": "24bd040f68ea",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/102501987_3cdb8e5394_n.jpg",
+    "rgb_sha256": "24bd040f68eafcc3a456787206ac55dcf03bc64d6769ab8b9498e63e569c8741",
+    "dhash": "e2d3ef6fe4f2f2f2"
+  },
+  {
+    "source": "9c98f274eaaa",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/9337528427_3d09b7012b.jpg",
+    "rgb_sha256": "9c98f274eaaa9dc07a50539294863852e69a4acfd0eb6e75fd2aa12f9f943065",
+    "dhash": "6a000000624a473d"
+  },
+  {
+    "source": "581dbce9a403",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/13279526615_a3b0059bec.jpg",
+    "rgb_sha256": "581dbce9a403a7bc8be7584902972867b762a7d517019505698b7261b13ee8b0",
+    "dhash": "40f0e5b3b9fcfc78"
+  },
+  {
+    "source": "004abd1cc948",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/8705462313_4458d64cd4.jpg",
+    "rgb_sha256": "004abd1cc948af3d9fa6354375a36ba79ac2e61122e0281b847c383c9d57ab15",
+    "dhash": "a8c0e14663c2cc2e"
+  },
+  {
+    "source": "feaafdb6e560",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4871455214_8b5fb87ab6_n.jpg",
+    "rgb_sha256": "feaafdb6e56001a11e15cdc75002c3c4c0285f504165d596df449e3eba818217",
+    "dhash": "c0c7e3e763627a72"
+  },
+  {
+    "source": "deff816f8578",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/6908789145_814d448bb1_n.jpg",
+    "rgb_sha256": "deff816f85789ff2e93206e346dc6e47ecdba8b4fabb79a244b68a12ff806ac2",
+    "dhash": "870b0918189d1d25"
+  },
+  {
+    "source": "c01ea00b6fcc",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5979111199_495884b578_n.jpg",
+    "rgb_sha256": "c01ea00b6fcc90c976417b8114df0dc23ebce6b59da25209d0101e82302e6bbe",
+    "dhash": "8707216d64310303"
+  },
+  {
+    "source": "9fb6ce5dd3cc",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/7530313068_ddd2dc1f44_m.jpg",
+    "rgb_sha256": "9fb6ce5dd3cc7ef6090d2a8b0f1fc39a51ba1b4f372a90067a44f4edc26be98c",
+    "dhash": "a1b078b8aea60e4e"
+  },
+  {
+    "source": "55ade3a99395",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/15054750690_198b6ab0f2_n.jpg",
+    "rgb_sha256": "55ade3a9939501cb4eea4aa85dc51842d6a0bc7160bc470579133d4a86ad54fe",
+    "dhash": "9c3878f4fcf0ecdc"
+  },
+  {
+    "source": "ef9aa90d13d5",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4398771472_44f2a0c162_n.jpg",
+    "rgb_sha256": "ef9aa90d13d5e86d0f8b349c358fd48094e43c0eb99ee2ee45a80a6c7c7c8d7a",
+    "dhash": "d85ba474763438d1"
+  },
+  {
+    "source": "6f8b4c91b494",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/6198569425_e953b9e6cc_m.jpg",
+    "rgb_sha256": "6f8b4c91b494993257a08cb98230e00efd77edf0bd582f954aa5ac977616619d",
+    "dhash": "daca97a999110204"
+  },
+  {
+    "source": "4ddc30df0b8f",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/18237156988_9ceb46a8de_n.jpg",
+    "rgb_sha256": "4ddc30df0b8ff6bdc850f3e5be2cd1db54e8bac2171927258e9061bb8fb929d7",
+    "dhash": "d91d4a59c5f13918"
+  },
+  {
+    "source": "58e577264727",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/2944298800_1984bd4f8a_m.jpg",
+    "rgb_sha256": "58e5772647272601c760e4db68e09fd62a407cfa64cf075f7abd3f038b21d2bd",
+    "dhash": "7a3d3cccdeeccc86"
+  },
+  {
+    "source": "5164281d8190",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/19504937128_a4ae90fcbd_m.jpg",
+    "rgb_sha256": "5164281d8190fa7445490058802be2f2e2efd60063dd803a77e58334a8d405b4",
+    "dhash": "bac3031910020c4c"
+  },
+  {
+    "source": "ff89826e88c1",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4805544785_a63241f6d0_n.jpg",
+    "rgb_sha256": "ff89826e88c1f1c59f760fc20b50d9f783f9b6a4223d7999c5bbe01fd1faf05d",
+    "dhash": "c672e00b2a149431"
+  },
+  {
+    "source": "32ebf7a08b02",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/12282924083_fb80aa17d4_n.jpg",
+    "rgb_sha256": "32ebf7a08b02b6b3d513d865c87403daa9476f711d1bf339762203e0252738db",
+    "dhash": "50684d69393060ca"
+  },
+  {
+    "source": "4c1f15a76897",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/22429146402_332fa2fc72_m.jpg",
+    "rgb_sha256": "4c1f15a76897cb83e7e6ee5a2151cd6b183c09a4ab2ab032ac48dcfec1ccb553",
+    "dhash": "e0c88c865c1d87cf"
+  },
+  {
+    "source": "772b42c624a5",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5069564563_ae03792c3c_m.jpg",
+    "rgb_sha256": "772b42c624a576e6830a3cb538d8a112cf03c19d8564a55876ff4cc2e2ed9cef",
+    "dhash": "9d3d0771e1c34bb7"
+  },
+  {
+    "source": "df57337edc02",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/6112510436_9fe06e695a_n.jpg",
+    "rgb_sha256": "df57337edc02959d0db6b4b780b258bb49949e1bfc9618d5276f4dce8c46fe8e",
+    "dhash": "f379636c70b0b1c7"
+  },
+  {
+    "source": "7567b64f938a",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13997641965_80d5dab542_n.jpg",
+    "rgb_sha256": "7567b64f938a3e5389f292576473ab6a1525330f4231b74762ad1da9f0983f39",
+    "dhash": "e0d03cb89b733266"
+  },
+  {
+    "source": "96517e5dbf80",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/779359602_30abcbf5bb_n.jpg",
+    "rgb_sha256": "96517e5dbf80cc6deeceaed33516c6a0c3e1df6b4e60b039dea1daa1e5a7afb7",
+    "dhash": "dc5c4867a14e46a7"
+  },
+  {
+    "source": "dfd0ca3b9d59",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/15090146325_b7e1249e60.jpg",
+    "rgb_sha256": "dfd0ca3b9d5905dc0d395522c36e5492d26f2749c1dc65ada090586d07dc5d13",
+    "dhash": "6e6e0cd8dd03c763"
+  },
+  {
+    "source": "4a7218bdfdfb",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/5691100579_4a2767360a.jpg",
+    "rgb_sha256": "4a7218bdfdfb76cbfbf9ef17e1c76edfeb50afb2438688b363765e80e22ade09",
+    "dhash": "e0e0725247cbc3a2"
+  },
+  {
+    "source": "c8d2d532af99",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/7082608511_f4cf233f59_n.jpg",
+    "rgb_sha256": "c8d2d532af993aba54f00670f4b6f6339f9537e8ed96c6e9f6477c5da5eb9620",
+    "dhash": "d0ecfce8f8fc7bd0"
+  },
+  {
+    "source": "f45db1433744",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/2434178332_7fcf85aa95_n.jpg",
+    "rgb_sha256": "f45db1433744fe66d68965304e22c414df4673c289617224b8fe6e9cae580488",
+    "dhash": "0607232bc9e1a4b4"
+  },
+  {
+    "source": "0bc59489c365",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4497973347_57480ffee9_m.jpg",
+    "rgb_sha256": "0bc59489c36502f3504568d9a7b9ab4c01ea9d65c86758ceab4a1fdbc4026796",
+    "dhash": "cc5c585ad8dc5c5a"
+  },
+  {
+    "source": "436ac2ec0799",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3909355648_42cb3a5e09_n.jpg",
+    "rgb_sha256": "436ac2ec07996d70a2c9d7d8d0d82245ddfaa2048e2223db91ce947d6d145860",
+    "dhash": "82088c535751645a"
+  },
+  {
+    "source": "076890d9b629",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3614805920_7a6610aa4b_n.jpg",
+    "rgb_sha256": "076890d9b6290c13141097b900a1327b698c1f9992def42acadd4f2618e17e84",
+    "dhash": "8030ac8c8c886774"
+  },
+  {
+    "source": "6af93e91449b",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13979098015_e8c98fd34e_n.jpg",
+    "rgb_sha256": "6af93e91449bc93a81731e88f28f0553319edd3fe3e7c3fb272364fb7abd68cd",
+    "dhash": "4b492bb15751d353"
+  },
+  {
+    "source": "fd9169d1fe8e",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8689672277_b289909f97_n.jpg",
+    "rgb_sha256": "fd9169d1fe8e74b26c4bd10c8337fb9d3072c42a1e5f126c6764c4ab262e9dd9",
+    "dhash": "3c6431493e191824"
+  },
+  {
+    "source": "c2950583ae69",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/6539831765_c21b68910e_n.jpg",
+    "rgb_sha256": "c2950583ae690c3eee5fe0662475111454d6e1fe8ab2fdbd96fe4a4006dc4fe7",
+    "dhash": "65e0c1d1f173f123"
+  },
+  {
+    "source": "6e2922dbd3f0",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/15275504998_ca9eb82998.jpg",
+    "rgb_sha256": "6e2922dbd3f0f7a3214a80fe5d93e5c6280562f0c359bab075f37a684c684a16",
+    "dhash": "b49696b4b0f8f091"
+  },
+  {
+    "source": "1c790de1e456",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/5719416820_3060e3c1f0.jpg",
+    "rgb_sha256": "1c790de1e456a12bb4142accf86e3e1caad528156b2eef09f3a07014635f0d28",
+    "dhash": "5d5b22231b070707"
+  },
+  {
+    "source": "7249276379fb",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13910131718_731353d84c_n.jpg",
+    "rgb_sha256": "7249276379fb448bc0210c5a2f99fc876d4d2212fb6990f6f852106c7dc1b4ef",
+    "dhash": "4dcc4c2f362b1310"
+  },
+  {
+    "source": "f288b29070d1",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/2503489175_f0848d3e8e.jpg",
+    "rgb_sha256": "f288b29070d1396b5a93168002594272b3af957ac1a49fc2ce48d36ed61aaacc",
+    "dhash": "466662c5949ca1a9"
+  }
+]

@@ -1,0 +1,491 @@
+{
+  "torch": "2.14.1+cpu",
+  "numpy": "2.2.0",
+  "device": "cpu",
+  "threads": 4,
+  "epochs": 3,
+  "dataset": "deterministic synthetic images; population changes with seed",
+  "pair_threshold_scope": "pair verification only; excluded from the demo",
+  "runs": [
+    {
+      "seed": 42,
+      "train_ids": [
+        1,
+        2,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        21,
+        22,
+        23
+      ],
+      "val_ids": [
+        4,
+        7,
+        8,
+        19
+      ],
+      "test_ids": [
+        0,
+        3,
+        20
+      ],
+      "test_gallery_indices": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        240,
+        242,
+        244,
+        246,
+        248,
+        250
+      ],
+      "test_probe_indices": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        241,
+        243,
+        245,
+        247,
+        249,
+        251
+      ],
+      "training_wall_seconds": 10.146079599973746,
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 2.7092639277963078,
+          "accuracy": 0.4117647058823529,
+          "val_rank1": 1.0,
+          "val_map": 1.0
+        },
+        {
+          "epoch": 2,
+          "loss": 2.529971576204487,
+          "accuracy": 0.7941176470588235,
+          "val_rank1": 1.0,
+          "val_map": 1.0
+        },
+        {
+          "epoch": 3,
+          "loss": 2.4353991115794464,
+          "accuracy": 0.8431372549019608,
+          "val_rank1": 1.0,
+          "val_map": 1.0
+        }
+      ],
+      "trained_retrieval": {
+        "probe_count": 18,
+        "gallery_count": 18,
+        "known_probe_count": 18,
+        "unknown_probe_count": 0,
+        "top1_accuracy": 1.0,
+        "accepted_accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "mean_similarity": 0.9999974370002747,
+        "false_acceptance_rate": null,
+        "false_rejection_rate": 0.0,
+        "known_wrong_match_rate": 0.0,
+        "threshold": 0.5,
+        "recall_at_1": 1.0,
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "rank1_accuracy": 1.0,
+        "mean_average_precision": 1.0,
+        "pair_verification": {
+          "roc_auc": 1.0,
+          "average_precision": 1.0,
+          "genuine_count": 108,
+          "impostor_count": 216,
+          "genuine_mean": 0.9999962857475987,
+          "impostor_mean": 0.30934404147168
+        },
+        "top_result_correctness": {
+          "roc_auc": null,
+          "average_precision": null,
+          "genuine_count": 18,
+          "impostor_count": 0
+        }
+      },
+      "untrained_rank1": 1.0,
+      "background_rgb_rank1": 1.0,
+      "control_rank1": {
+        "background_centered": 1.0,
+        "grayscale": 1.0,
+        "blur_5x5": 1.0,
+        "brightness_55pct": 0.3333333333333333,
+        "noise_std_0_15": 1.0,
+        "occlusion": 1.0
+      },
+      "clean_wrong_query_indices": [],
+      "pair_threshold_test": {
+        "validation_youden": {
+          "threshold": 0.9999954700469971,
+          "tpr": 1.0,
+          "far": 0.0,
+          "frr": 0.0,
+          "tnr": 1.0
+        },
+        "test_pair_far": 0.0,
+        "test_pair_frr": 0.23148148148148148,
+        "test_genuine_pairs": 108,
+        "test_impostor_pairs": 216
+      },
+      "cpu_latency": {
+        "parameter_count": 110208,
+        "batch_size": 1,
+        "mean_ms": 3.4946200030390173,
+        "throughput_per_second": 286.1541452662586
+      }
+    },
+    {
+      "seed": 123,
+      "train_ids": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "val_ids": [
+        3,
+        13,
+        22,
+        23
+      ],
+      "test_ids": [
+        1,
+        2,
+        8
+      ],
+      "test_gallery_indices": [
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        96,
+        98,
+        100,
+        102,
+        104,
+        106
+      ],
+      "test_probe_indices": [
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        97,
+        99,
+        101,
+        103,
+        105,
+        107
+      ],
+      "training_wall_seconds": 7.528257100027986,
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 2.705888266656913,
+          "accuracy": 0.37254901960784315,
+          "val_rank1": 1.0,
+          "val_map": 1.0
+        },
+        {
+          "epoch": 2,
+          "loss": 2.5281332848118803,
+          "accuracy": 0.696078431372549,
+          "val_rank1": 1.0,
+          "val_map": 1.0
+        },
+        {
+          "epoch": 3,
+          "loss": 2.4324469145606544,
+          "accuracy": 0.7401960784313726,
+          "val_rank1": 1.0,
+          "val_map": 1.0
+        }
+      ],
+      "trained_retrieval": {
+        "probe_count": 18,
+        "gallery_count": 18,
+        "known_probe_count": 18,
+        "unknown_probe_count": 0,
+        "top1_accuracy": 1.0,
+        "accepted_accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "mean_similarity": 0.9999983310699463,
+        "false_acceptance_rate": null,
+        "false_rejection_rate": 0.0,
+        "known_wrong_match_rate": 0.0,
+        "threshold": 0.5,
+        "recall_at_1": 1.0,
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "rank1_accuracy": 1.0,
+        "mean_average_precision": 1.0,
+        "pair_verification": {
+          "roc_auc": 1.0,
+          "average_precision": 1.0,
+          "genuine_count": 108,
+          "impostor_count": 216,
+          "genuine_mean": 0.9999973635982584,
+          "impostor_mean": 0.06089297290546475
+        },
+        "top_result_correctness": {
+          "roc_auc": null,
+          "average_precision": null,
+          "genuine_count": 18,
+          "impostor_count": 0
+        }
+      },
+      "untrained_rank1": 1.0,
+      "background_rgb_rank1": 1.0,
+      "control_rank1": {
+        "background_centered": 1.0,
+        "grayscale": 1.0,
+        "blur_5x5": 1.0,
+        "brightness_55pct": 0.6666666666666666,
+        "noise_std_0_15": 1.0,
+        "occlusion": 1.0
+      },
+      "clean_wrong_query_indices": [],
+      "pair_threshold_test": {
+        "validation_youden": {
+          "threshold": 0.9999936819076538,
+          "tpr": 1.0,
+          "far": 0.0,
+          "frr": 0.0,
+          "tnr": 1.0
+        },
+        "test_pair_far": 0.0,
+        "test_pair_frr": 0.018518518518518517,
+        "test_genuine_pairs": 108,
+        "test_impostor_pairs": 216
+      },
+      "cpu_latency": {
+        "parameter_count": 110208,
+        "batch_size": 1,
+        "mean_ms": 2.9195800016168505,
+        "throughput_per_second": 342.51501909391226
+      }
+    },
+    {
+      "seed": 2026,
+      "train_ids": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        22
+      ],
+      "val_ids": [
+        7,
+        17,
+        21,
+        23
+      ],
+      "test_ids": [
+        3,
+        10,
+        16
+      ],
+      "test_gallery_indices": [
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        120,
+        122,
+        124,
+        126,
+        128,
+        130,
+        192,
+        194,
+        196,
+        198,
+        200,
+        202
+      ],
+      "test_probe_indices": [
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        121,
+        123,
+        125,
+        127,
+        129,
+        131,
+        193,
+        195,
+        197,
+        199,
+        201,
+        203
+      ],
+      "training_wall_seconds": 7.377708000014536,
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 2.728775197384404,
+          "accuracy": 0.3333333333333333,
+          "val_rank1": 1.0,
+          "val_map": 1.0
+        },
+        {
+          "epoch": 2,
+          "loss": 2.557562215655458,
+          "accuracy": 0.7450980392156863,
+          "val_rank1": 1.0,
+          "val_map": 1.0
+        },
+        {
+          "epoch": 3,
+          "loss": 2.4378989864798153,
+          "accuracy": 0.8676470588235294,
+          "val_rank1": 1.0,
+          "val_map": 1.0
+        }
+      ],
+      "trained_retrieval": {
+        "probe_count": 18,
+        "gallery_count": 18,
+        "known_probe_count": 18,
+        "unknown_probe_count": 0,
+        "top1_accuracy": 1.0,
+        "accepted_accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "mean_similarity": 0.9999992847442627,
+        "false_acceptance_rate": null,
+        "false_rejection_rate": 0.0,
+        "known_wrong_match_rate": 0.0,
+        "threshold": 0.5,
+        "recall_at_1": 1.0,
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "rank1_accuracy": 1.0,
+        "mean_average_precision": 1.0,
+        "pair_verification": {
+          "roc_auc": 1.0,
+          "average_precision": 1.0000000000000002,
+          "genuine_count": 108,
+          "impostor_count": 216,
+          "genuine_mean": 0.9999985463089414,
+          "impostor_mean": 0.4385737110343244
+        },
+        "top_result_correctness": {
+          "roc_auc": null,
+          "average_precision": null,
+          "genuine_count": 18,
+          "impostor_count": 0
+        }
+      },
+      "untrained_rank1": 1.0,
+      "background_rgb_rank1": 1.0,
+      "control_rank1": {
+        "background_centered": 1.0,
+        "grayscale": 1.0,
+        "blur_5x5": 1.0,
+        "brightness_55pct": 0.3333333333333333,
+        "noise_std_0_15": 1.0,
+        "occlusion": 1.0
+      },
+      "clean_wrong_query_indices": [],
+      "pair_threshold_test": {
+        "validation_youden": {
+          "threshold": 0.9999951720237732,
+          "tpr": 1.0,
+          "far": 0.0,
+          "frr": 0.0,
+          "tnr": 1.0
+        },
+        "test_pair_far": 0.0,
+        "test_pair_frr": 0.0,
+        "test_genuine_pairs": 108,
+        "test_impostor_pairs": 216
+      },
+      "cpu_latency": {
+        "parameter_count": 110208,
+        "batch_size": 1,
+        "mean_ms": 3.368044999660924,
+        "throughput_per_second": 296.90814704099097
+      }
+    }
+  ]
+}

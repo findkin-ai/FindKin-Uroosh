@@ -1,0 +1,3782 @@
+[
+  {
+    "source": "50360c0d7bfa1a80",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/7629784968_b953501902_n.jpg",
+    "flickr_id": "7629784968",
+    "sha256": "50360c0d7bfa1a80a6ff7af9981838715ad7880a69fa7e9b4ad94d3583f4b23e",
+    "dhash96": "f0e88c8e27617424"
+  },
+  {
+    "source": "b5824b7ec5632e6c",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/14372713423_61e2daae88.jpg",
+    "flickr_id": "14372713423",
+    "sha256": "b5824b7ec5632e6cf21bb0f8a9b25de78b1b27fef464e5e3bc797ff2ad0a69ee",
+    "dhash96": "8692920d09425a98"
+  },
+  {
+    "source": "056972181c94fe55",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/7669550908_bc5a11276f_n.jpg",
+    "flickr_id": "7669550908",
+    "sha256": "056972181c94fe55fac07bc3508f9f36422d4cd9a510efc010e59457470745b2",
+    "dhash96": "0808b0215c6c60c4"
+  },
+  {
+    "source": "e89224cfce870c9d",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4538877108_3c793f7987_m.jpg",
+    "flickr_id": "4538877108",
+    "sha256": "e89224cfce870c9d653cf7cf7437551e6ff70fc617c48fff8ac2545e0415e9c2",
+    "dhash96": "f5a3e93875f5cc7d"
+  },
+  {
+    "source": "45556483121bd28b",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2642408410_61545fdc83_n.jpg",
+    "flickr_id": "2642408410",
+    "sha256": "45556483121bd28bc8475035281ed6d3b1cb50120a4b378e05ff20fe6755b702",
+    "dhash96": "d8e1f1e1f1f1e9fb"
+  },
+  {
+    "source": "60b4166d09a95807",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/17027891179_3edc08f4f6.jpg",
+    "flickr_id": "17027891179",
+    "sha256": "60b4166d09a95807621c01f0786b1ee0cd98847c560b1485955c17de3024ca58",
+    "dhash96": "d063c18381c3c2f3"
+  },
+  {
+    "source": "14f1738e0338c0ae",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/11023214096_b5b39fab08.jpg",
+    "flickr_id": "11023214096",
+    "sha256": "14f1738e0338c0ae30d9f5e90957fb9cb3b7cca4aa33ee962f5615489465db2d",
+    "dhash96": "9f8f1a581e1e3da7"
+  },
+  {
+    "source": "a6b6db6801a9565a",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/7377004908_5bc0cde347_n.jpg",
+    "flickr_id": "7377004908",
+    "sha256": "a6b6db6801a9565a806dbd701168e6e261a1338422f1c00f26fc20bf4d61bd6a",
+    "dhash96": "dac6c3c3c7ccd187"
+  },
+  {
+    "source": "ad11d68916d0a843",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2812442552_3eed5fb9f2_m.jpg",
+    "flickr_id": "2812442552",
+    "sha256": "ad11d68916d0a843aa562d21b036756bc5365bcdac90637b869f03c1bc86c2cf",
+    "dhash96": "383ce6cccde5f3cf"
+  },
+  {
+    "source": "54cf365747539f09",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/5693459303_e61d9a9533.jpg",
+    "flickr_id": "5693459303",
+    "sha256": "54cf365747539f0923a868f8dcdce0f9a495bcc6deab84f872f35681ac2cac4d",
+    "dhash96": "18c6b67ae2e60ca9"
+  },
+  {
+    "source": "4d64c56426ea3b7b",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/16527403771_2391f137c4_n.jpg",
+    "flickr_id": "16527403771",
+    "sha256": "4d64c56426ea3b7bcd33a25ef0963430d391b1446af7f1e16f449ef92aa6233b",
+    "dhash96": "75b4327bf23e9e13"
+  },
+  {
+    "source": "f5654632a8cc5de3",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/12348343085_d4c396e5b5_m.jpg",
+    "flickr_id": "12348343085",
+    "sha256": "f5654632a8cc5de38ec6aec5bbff1aafffb7abbc58f4465e046c36cfd4b5c4da",
+    "dhash96": "e1e3c3c7c7cada9b"
+  },
+  {
+    "source": "f3955ee7a69312b3",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2901376034_cdb4bac26b_m.jpg",
+    "flickr_id": "2901376034",
+    "sha256": "f3955ee7a69312b31bb8b5c0e45ceb11b43a0cee69633e9e68666ed5f3dbc5d1",
+    "dhash96": "747dffdfd1f2701d"
+  },
+  {
+    "source": "6e4590d8949225be",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/20948886919_cac7844f34_n.jpg",
+    "flickr_id": "20948886919",
+    "sha256": "6e4590d8949225beb30617e68cd70e2d97d18d5d90b29e54d8100614bd49c63d",
+    "dhash96": "47c0809190d0f070"
+  },
+  {
+    "source": "3c8a3e5730c5d48d",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/14399435971_ea5868c792.jpg",
+    "flickr_id": "14399435971",
+    "sha256": "3c8a3e5730c5d48d8309c152a9d0fab3073e23b43d3c7ce5353d3eb0ace4d32a",
+    "dhash96": "fdff3b3bc33671f1"
+  },
+  {
+    "source": "74f194e6135c5362",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4534460263_8e9611db3c_n.jpg",
+    "flickr_id": "4534460263",
+    "sha256": "74f194e6135c53627712188fb419891e2d0706694bc02ade4ef7df8145f1191c",
+    "dhash96": "78f0d9c5f1f1c376"
+  },
+  {
+    "source": "ed24447447193082",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2001380507_19488ff96a_n.jpg",
+    "flickr_id": "2001380507",
+    "sha256": "ed2444744719308299eb1d9449a2230520c0a3ee0684cd2f2ee98b7560eb3d38",
+    "dhash96": "d3cbe7cdcdcfc7e3"
+  },
+  {
+    "source": "7cbe851405248928",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/10391248763_1d16681106_n.jpg",
+    "flickr_id": "10391248763",
+    "sha256": "7cbe851405248928d4e8986ba19518859f3ca35941b8666da97bd666ac33bd98",
+    "dhash96": "f8fcfb497183b272"
+  },
+  {
+    "source": "98e06e519385ccdc",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2621723097_736febb4a4_n.jpg",
+    "flickr_id": "2621723097",
+    "sha256": "98e06e519385ccdce6d1047df81030cecff17d40a75d46d3306b4e584729e3b4",
+    "dhash96": "e673f9d8c8f83091"
+  },
+  {
+    "source": "33777e2bb9c5b095",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3711892138_b8c953fdc1_z.jpg",
+    "flickr_id": "3711892138",
+    "sha256": "33777e2bb9c5b0952ba47e27a5637ef2ff6b736df32c2686ad3cc74b6fac1815",
+    "dhash96": "cba9ad98c0cc9a8e"
+  },
+  {
+    "source": "2f4f92585750c90e",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/517054467_d82d323c33_m.jpg",
+    "flickr_id": "517054467",
+    "sha256": "2f4f92585750c90ea589023110ddcce472786d860acbd120f632be06f9c74182",
+    "dhash96": "9e96e6e7f3f3f3e7"
+  },
+  {
+    "source": "404017b715656b01",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3900172983_9312fdf39c_n.jpg",
+    "flickr_id": "3900172983",
+    "sha256": "404017b715656b01c22a69e203b6d48ec2dc49191da40a4c25cccb46a07043ee",
+    "dhash96": "e1e1e969e8cc8c8e"
+  },
+  {
+    "source": "f59382f274fafd49",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/5577555349_2e8490259b.jpg",
+    "flickr_id": "5577555349",
+    "sha256": "f59382f274fafd4951582bc8be53dd45111e877074da382cf25c77227c6b385d",
+    "dhash96": "c9597d57876666c6"
+  },
+  {
+    "source": "d2af1ff438527e4e",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2828733818_1c1ed0089d_n.jpg",
+    "flickr_id": "2828733818",
+    "sha256": "d2af1ff438527e4ea7160b5cf9e7d1fd367dfa2ea9d496f4367f3acab3ad552c",
+    "dhash96": "4b1a1ebcb6272707"
+  },
+  {
+    "source": "c3eb5755d3b02969",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/515112668_a49c69455a.jpg",
+    "flickr_id": "515112668",
+    "sha256": "c3eb5755d3b02969a186cf2391da0bd8a10367f2afe00c81f9f2f2463fc04020",
+    "dhash96": "ec3872762c8d0e1b"
+  },
+  {
+    "source": "046279bde3d3c528",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/20182559506_40a112f762.jpg",
+    "flickr_id": "20182559506",
+    "sha256": "046279bde3d3c528bbf1ea300986e81999062d8034cc1f171eea73a8522b0042",
+    "dhash96": "62415d698ca532ec"
+  },
+  {
+    "source": "3071d78b98cd0d6d",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3773181799_5def396456.jpg",
+    "flickr_id": "3773181799",
+    "sha256": "3071d78b98cd0d6d2442f1f38906076e96cadf8fbbf299305a5f25f5c0ca3480",
+    "dhash96": "f8f8e4bcd9981c0e"
+  },
+  {
+    "source": "77c1741c33b427d7",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3699235066_fc09a02dfe_m.jpg",
+    "flickr_id": "3699235066",
+    "sha256": "77c1741c33b427d70fdfeb99d0d41ba8f72cced7f9906add3811919f2375eacb",
+    "dhash96": "5e1779eccccc6bcb"
+  },
+  {
+    "source": "7076ada1b50d8a70",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/14600779226_7bbc288d40_m.jpg",
+    "flickr_id": "14600779226",
+    "sha256": "7076ada1b50d8a701378a4f22dd0c08b78a09390c7eaf73b62919add51ba0ed1",
+    "dhash96": "7634a6e4ccbcbcdc"
+  },
+  {
+    "source": "5214fa780fdf4861",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/11023272144_fce94401f2_m.jpg",
+    "flickr_id": "11023272144",
+    "sha256": "5214fa780fdf48613b5734c7fc890b2daacc91f94fe55d4f9aefbab9421b47d4",
+    "dhash96": "ebe1f3777efc6c5c"
+  },
+  {
+    "source": "f8c38935b9686252",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/5769217520_c90efc3c93_m.jpg",
+    "flickr_id": "5769217520",
+    "sha256": "f8c38935b9686252f0a7cd0bd88cb5df03ff2ec32d027b0a0d816446c4209ef3",
+    "dhash96": "63d31c3474e5e6f6"
+  },
+  {
+    "source": "3f2b5061e5976377",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/422094774_28acc69a8b_n.jpg",
+    "flickr_id": "422094774",
+    "sha256": "3f2b5061e5976377169efd2b866d54c523822c1d05431c5ef5a8fcdce43fcb7b",
+    "dhash96": "527078e4e4602b17"
+  },
+  {
+    "source": "abf935df3077f706",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/176375506_201859bb92_m.jpg",
+    "flickr_id": "176375506",
+    "sha256": "abf935df3077f7060b28e9e43997e769d9b9d9575148c9362a0aa05b12fb3a47",
+    "dhash96": "e0ccccccccf47163"
+  },
+  {
+    "source": "3b3b0ac180d9b0cb",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/5054771689_00dd40b971_n.jpg",
+    "flickr_id": "5054771689",
+    "sha256": "3b3b0ac180d9b0cbe6da7a293efb8625234f788f79f1daaf33b7287370dbbe99",
+    "dhash96": "e7e4e3b3b3e3e2a6"
+  },
+  {
+    "source": "6c2c4cdb99882c4f",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/519880292_7a3a6c6b69.jpg",
+    "flickr_id": "519880292",
+    "sha256": "6c2c4cdb99882c4f39449e6c9ae47045d930ed207fa20f6a3cac3d66d8bdd115",
+    "dhash96": "d89c1f1bf3f3dcfc"
+  },
+  {
+    "source": "1d4033bbff521d65",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/15760811380_4d686c892b_n.jpg",
+    "flickr_id": "15760811380",
+    "sha256": "1d4033bbff521d65881b89985dd141b1b4468fc2d021076fde3865818c19bbea",
+    "dhash96": "fcf45c0c0c000203"
+  },
+  {
+    "source": "2db7da297ddc89b4",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/5459481183_18d2d49e44_m.jpg",
+    "flickr_id": "5459481183",
+    "sha256": "2db7da297ddc89b4a1bc4ecc5da5c8876caa8df059350041a1c2151ee3fb1382",
+    "dhash96": "00d8f0f8b8a0a0a0"
+  },
+  {
+    "source": "e481fae72aeeeb1d",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/6978826370_7b9aa7c7d5.jpg",
+    "flickr_id": "6978826370",
+    "sha256": "e481fae72aeeeb1de6e91eab0fbef2c3b9899d353be54962af1f85f2ca547135",
+    "dhash96": "dd7b337dbd7e7ea9"
+  },
+  {
+    "source": "3a489cc8d21f9953",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3483303007_42e3f90da7.jpg",
+    "flickr_id": "3483303007",
+    "sha256": "3a489cc8d21f995370a8e8a9bbf48f1d738b6c3a4da2c2de93e795328d845052",
+    "dhash96": "130606414c9c2d9f"
+  },
+  {
+    "source": "3c5bffb47ca446f9",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3750771898_cfd50090ba_n.jpg",
+    "flickr_id": "3750771898",
+    "sha256": "3c5bffb47ca446f9572d068d84638029f0201187aad7ecd7c2ef53643cf0285f",
+    "dhash96": "f0f0cc8e9688b038"
+  },
+  {
+    "source": "836d99ccef507aad",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/172882635_4cc7b86731_m.jpg",
+    "flickr_id": "172882635",
+    "sha256": "836d99ccef507aad8c54725000de622c50231cdff6dcbbb7f0f27776bf38d114",
+    "dhash96": "d8f8cccccce0e4d0"
+  },
+  {
+    "source": "5cdc13af8832e860",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4496202781_1d8e776ff5_n.jpg",
+    "flickr_id": "4496202781",
+    "sha256": "5cdc13af8832e860df06174c69dfe77dff5a637137944bdfb93eab66d3cfef1c",
+    "dhash96": "78e0ccdc9cccf0f2"
+  },
+  {
+    "source": "052f1bbdf561cb72",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2454280135_ac3aa75cdc_n.jpg",
+    "flickr_id": "2454280135",
+    "sha256": "052f1bbdf561cb727c9d44271d23b6eb80a05482d331706a25a0e90be09269ee",
+    "dhash96": "8060e8ccccc8c8c9"
+  },
+  {
+    "source": "3b135a0d23570c4c",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/14264136211_9531fbc144.jpg",
+    "flickr_id": "14264136211",
+    "sha256": "3b135a0d23570c4c35355af15865508fd7bf89df693622133eb2399abdc88df6",
+    "dhash96": "f0d0f070f070c0c8"
+  },
+  {
+    "source": "1a512d2ee3e5a000",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/172967318_c596d082cc.jpg",
+    "flickr_id": "172967318",
+    "sha256": "1a512d2ee3e5a0005d72ddf2fd80620d6172bea207f81c778b51877eab5b32c0",
+    "dhash96": "f87e3f2f5b3dddcf"
+  },
+  {
+    "source": "ab2c98b4e1012f51",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4131565290_0585c4dd5a_n.jpg",
+    "flickr_id": "4131565290",
+    "sha256": "ab2c98b4e1012f51f1099fc8f5864ba8997876b83a181d30d44f18d776e64472",
+    "dhash96": "f4e2efcec2e0ec9e"
+  },
+  {
+    "source": "64a758e9d833a5e9",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4668543441_79040ca329_n.jpg",
+    "flickr_id": "4668543441",
+    "sha256": "64a758e9d833a5e9a5ea555e688d37b1d07ab28bec04e6aac999a43818247e6b",
+    "dhash96": "80a06367654b5e7a"
+  },
+  {
+    "source": "c74ae371d57d179b",
+    "split": "train",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4694734757_5c563d38dd_n.jpg",
+    "flickr_id": "4694734757",
+    "sha256": "c74ae371d57d179bd042dc080a467d2f7805ccc02ad8850c1584aae8efaab223",
+    "dhash96": "b31f9dcccc5cf3e0"
+  },
+  {
+    "source": "c247e1ddc74c1245",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/10443973_aeb97513fc_m.jpg",
+    "flickr_id": "10443973",
+    "sha256": "c247e1ddc74c12458417176313d2010c5b59094d9dbe574b803d3236ecee7156",
+    "dhash96": "e0c383b1b9c9f4f0"
+  },
+  {
+    "source": "62409fe2aaeb8b11",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/19426575569_4b53c0b726.jpg",
+    "flickr_id": "19426575569",
+    "sha256": "62409fe2aaeb8b115a9332d4df647b63ec3a4768bb125f1c45005177c6ad72cf",
+    "dhash96": "c28696ece8c3c0d8"
+  },
+  {
+    "source": "e9b5c554e62b12c3",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2470874500_43d8011e75.jpg",
+    "flickr_id": "2470874500",
+    "sha256": "e9b5c554e62b12c3384c9b14495382c2c7f006c23b63682e1edb09667d722e10",
+    "dhash96": "20c488921726f46c"
+  },
+  {
+    "source": "5d25be5d804d73bb",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/14614655810_9910e6dbd6_n.jpg",
+    "flickr_id": "14614655810",
+    "sha256": "5d25be5d804d73bb0613aa99d0d2b6143775cfbd95b4c4c1377909b2b01b8b78",
+    "dhash96": "61e0e0e0c8f8e0e4"
+  },
+  {
+    "source": "415bbb314d80124c",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/486234138_688e01aa9b_n.jpg",
+    "flickr_id": "486234138",
+    "sha256": "415bbb314d80124cf8749300c02f3036f908c2a25ca69d6fbbbf667b252633cd",
+    "dhash96": "2c3c7273fefcb418"
+  },
+  {
+    "source": "a16fd2a6bcd5d790",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/1426682852_e62169221f_m.jpg",
+    "flickr_id": "1426682852",
+    "sha256": "a16fd2a6bcd5d7909d685d023f424d044eb7879b9509010670501d52d2a00d92",
+    "dhash96": "3cf0ecccec789831"
+  },
+  {
+    "source": "d36e88656bcb35a9",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8719032054_9a3ce4f0ff.jpg",
+    "flickr_id": "8719032054",
+    "sha256": "d36e88656bcb35a99ccb41590ab1ab27ce498553a4678e357ad678e4e485737a",
+    "dhash96": "8c0c0c5838280243"
+  },
+  {
+    "source": "2d89d2f2f09a8de1",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/5572197407_a0047238a6.jpg",
+    "flickr_id": "5572197407",
+    "sha256": "2d89d2f2f09a8de15498ca040bd281f83e9d584a9677bc7f19aad9ea41e0af77",
+    "dhash96": "6e0a581cf879bc02"
+  },
+  {
+    "source": "52469269fc64272c",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2495749544_679dc7ccef.jpg",
+    "flickr_id": "2495749544",
+    "sha256": "52469269fc64272c5d1063ff14400ac09a716f30c1e35fd74c1a63ccd64fd06b",
+    "dhash96": "4170e8c8c8e07039"
+  },
+  {
+    "source": "6bcef232a55dfe40",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/4675287055_5938ed62c4.jpg",
+    "flickr_id": "4675287055",
+    "sha256": "6bcef232a55dfe402c7b8755c1c4cf16c0bebb684c51d2d91f2c4aa79231b663",
+    "dhash96": "f0f0d89e8e86f4f0"
+  },
+  {
+    "source": "7c6746c546a6e511",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/20983660733_06b35b9eb8.jpg",
+    "flickr_id": "20983660733",
+    "sha256": "7c6746c546a6e511945ba6c79d18e066f4056669a19ce4da77c3ec270c159b87",
+    "dhash96": "9064bc3f214cccd6"
+  },
+  {
+    "source": "246447ad54cb8be9",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/4893356345_24d67eff9f_m.jpg",
+    "flickr_id": "4893356345",
+    "sha256": "246447ad54cb8be95462e4f389fe71cd73ba7728eb4214616f2be3ed02eb8c11",
+    "dhash96": "b126e6e4e4a0a171"
+  },
+  {
+    "source": "d54129ed1b9c4a95",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8737699225_19e0c9f0fa_m.jpg",
+    "flickr_id": "8737699225",
+    "sha256": "d54129ed1b9c4a956e99fde6de8e2f8b21f53d77a907b7d00c2ebac407e90bfd",
+    "dhash96": "f3f3fbf0f0f0c828"
+  },
+  {
+    "source": "07e7d80e47df3e6f",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/5607983792_f8b8766ff7.jpg",
+    "flickr_id": "5607983792",
+    "sha256": "07e7d80e47df3e6fd06fc47cefce16c174350f4e7d3b814d51bdca6894e75158",
+    "dhash96": "f8f8b470f2f24018"
+  },
+  {
+    "source": "100d00fa1be5e1e5",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/19602790836_912d38aaa8.jpg",
+    "flickr_id": "19602790836",
+    "sha256": "100d00fa1be5e1e5e5983831a87c9c6375ef589ced2769fecfcd7895be063375",
+    "dhash96": "59d1503c3e9e9ada"
+  },
+  {
+    "source": "1fc1b7e5e5e0be71",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/16863587471_cc3a6ffb29_m.jpg",
+    "flickr_id": "16863587471",
+    "sha256": "1fc1b7e5e5e0be71daf4b1b1ebc51db30d92e7fdc1b034ecaaf2a730e672b595",
+    "dhash96": "b1e1c0d884a0e0c4"
+  },
+  {
+    "source": "4f7b81dad0f7a0c8",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/23192507093_2e6ec77bef_n.jpg",
+    "flickr_id": "23192507093",
+    "sha256": "4f7b81dad0f7a0c8cec28c7df35b6048c3a808d1bb2e063adfa491ed1a28df17",
+    "dhash96": "7efcf9cbcbca85c5"
+  },
+  {
+    "source": "d13f59091feae45c",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8684108_a85764b22d_n.jpg",
+    "flickr_id": "8684108",
+    "sha256": "d13f59091feae45cd9e07f0f0d48deab85b3c37482fc0f3212cbd3ba7a31148a",
+    "dhash96": "67e4ddb331430420"
+  },
+  {
+    "source": "34b2f7a566790f86",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2753166154_0cb51a127b.jpg",
+    "flickr_id": "2753166154",
+    "sha256": "34b2f7a566790f86aaad35b1a3eadf63fe25b05e2126d838fa6619c414258985",
+    "dhash96": "9ac4e7a3a9d0981c"
+  },
+  {
+    "source": "2ea73e9298933082",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8376558865_19c5cd6fd6_n.jpg",
+    "flickr_id": "8376558865",
+    "sha256": "2ea73e92989330829906768e215e23fac0dbbf25e67edf513ef44a57560e3978",
+    "dhash96": "e363716878f17363"
+  },
+  {
+    "source": "5827c42073829f0b",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/17851831751_35b071f4b0.jpg",
+    "flickr_id": "17851831751",
+    "sha256": "5827c42073829f0bb2cfa201d0030bbc611d7ea5fd9a532a49b66a93f4bfccf0",
+    "dhash96": "f3f0f0f0cc90b454"
+  },
+  {
+    "source": "9115466b8bda6417",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/19443726008_8c9c68efa7_m.jpg",
+    "flickr_id": "19443726008",
+    "sha256": "9115466b8bda6417d85739b1f593aef03a2358112755961195e30f1b6015bbbc",
+    "dhash96": "28c1c7878b8b0308"
+  },
+  {
+    "source": "bdcb39d9d2b648e5",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/7232035352_84a39e99ba_n.jpg",
+    "flickr_id": "7232035352",
+    "sha256": "bdcb39d9d2b648e5ac57bb9481781a9900cf7f2c35b9f0e398dd21665d40ec6a",
+    "dhash96": "9bedd5d1f6246dd8"
+  },
+  {
+    "source": "702347d66847753e",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/468749497_951c571eff_n.jpg",
+    "flickr_id": "468749497",
+    "sha256": "702347d66847753e62dc74791c8f6c22bea799005be34a7595523526e41f292c",
+    "dhash96": "9ebc71736370b1c7"
+  },
+  {
+    "source": "7543398d9da4fc15",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/6983105424_f33cc9b08d_m.jpg",
+    "flickr_id": "6983105424",
+    "sha256": "7543398d9da4fc15ffc59117c438f20ce8fc2b97e00973ba28076077040ecb28",
+    "dhash96": "f8c8c947070706e4"
+  },
+  {
+    "source": "e967237654209092",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/10294487385_92a0676c7d_m.jpg",
+    "flickr_id": "10294487385",
+    "sha256": "e967237654209092f4668f88a3310f3831a043d5261de2835d5bb1c8a7237d55",
+    "dhash96": "ffffbeb2f0b09257"
+  },
+  {
+    "source": "a729b7e541fbcd15",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/146242691_44d9c9d6ce_n.jpg",
+    "flickr_id": "146242691",
+    "sha256": "a729b7e541fbcd15aa30c623cf761ed4110e87e6419e77625fdc8aff6877403d",
+    "dhash96": "f2f2f0e0e0e0d088"
+  },
+  {
+    "source": "04e31f4e556fdfc9",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/18687587599_3dd4fdf255.jpg",
+    "flickr_id": "18687587599",
+    "sha256": "04e31f4e556fdfc943510bbe254e1bd2406fa4e741e911a701006b811e917a37",
+    "dhash96": "e171e8ec68f163e1"
+  },
+  {
+    "source": "ec9e660613e0d33d",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/4552591312_02fe1dcc04_n.jpg",
+    "flickr_id": "4552591312",
+    "sha256": "ec9e660613e0d33d6189634b21cc550e4d58cc99c9d985f658784f9dc28e45e3",
+    "dhash96": "b48c883968ac86b8"
+  },
+  {
+    "source": "911f4c937f9856f7",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/7141013005_d2f168c373.jpg",
+    "flickr_id": "7141013005",
+    "sha256": "911f4c937f9856f7bfe53a783a938039446559f0379fb2a749bba2e8527f554f",
+    "dhash96": "8fa7140607373325"
+  },
+  {
+    "source": "32beadcbd40a6ac6",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3581252194_8c976d333a_n.jpg",
+    "flickr_id": "3581252194",
+    "sha256": "32beadcbd40a6ac6cb2099ec698d0cb8957d3a9f6f24aec5e19db67e99b701e6",
+    "dhash96": "c6d2b1e1f1e38b6a"
+  },
+  {
+    "source": "db6288451db3b7b1",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/7950892504_33142110c2.jpg",
+    "flickr_id": "7950892504",
+    "sha256": "db6288451db3b7b1a4b90e6432f55e4335b598dd200487722b3c1087bc850113",
+    "dhash96": "1f1e1f0f8fafaf89"
+  },
+  {
+    "source": "20e9f1d26455432b",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/18995294384_77543e96b6_n.jpg",
+    "flickr_id": "18995294384",
+    "sha256": "20e9f1d26455432b60f624f4bc0a9c348660a443e73666fc7f95083cbfc127a1",
+    "dhash96": "d3f0cc8ecececc88"
+  },
+  {
+    "source": "83c523a74ae2073d",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/19586799286_beb9d684b5.jpg",
+    "flickr_id": "19586799286",
+    "sha256": "83c523a74ae2073d2cb6bf8cc066d6cfdbb62a92dfa4429b1f5dd2b03cd52b06",
+    "dhash96": "78e0c18787c7c6e0"
+  },
+  {
+    "source": "2ff9e0fd1d3fc50a",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/4258272073_f616d1e575_m.jpg",
+    "flickr_id": "4258272073",
+    "sha256": "2ff9e0fd1d3fc50aa0d23a26920f8e76c255db04eac8e5ef19548bf702afe021",
+    "dhash96": "6171f178f85d5d19"
+  },
+  {
+    "source": "c616084526192475",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2039797043_d5b709f275_n.jpg",
+    "flickr_id": "2039797043",
+    "sha256": "c616084526192475104af60b9026b0ca21812593cd35917d816519f09da5b4b0",
+    "dhash96": "10d0e0c0c0820f0d"
+  },
+  {
+    "source": "33d0dce09d3116e2",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8915661673_9a1cdc3755_m.jpg",
+    "flickr_id": "8915661673",
+    "sha256": "33d0dce09d3116e25caf8c16c26707789495fd70133594aa67df8fec0d5f08db",
+    "dhash96": "0343c3c0c0d01287"
+  },
+  {
+    "source": "4b1e49d485d1c0b3",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3688128868_031e7b53e1_n.jpg",
+    "flickr_id": "3688128868",
+    "sha256": "4b1e49d485d1c0b34fad1874fb27fa4e49831534cabb43213c80f6174e951e29",
+    "dhash96": "c7ce88b099b87273"
+  },
+  {
+    "source": "8fd63ff1dccd5867",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/11124381625_24b17662bd_n.jpg",
+    "flickr_id": "11124381625",
+    "sha256": "8fd63ff1dccd5867a0f833cc829672401a395e7d8b902a7603d22eda5d6b6cb4",
+    "dhash96": "43c3819122474e4e"
+  },
+  {
+    "source": "691b6e4a39cfe82c",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/7188112181_571434b058_n.jpg",
+    "flickr_id": "7188112181",
+    "sha256": "691b6e4a39cfe82ce7587431934d538efd67605c827fa2c935cda4d6c1e8c6a5",
+    "dhash96": "e0c4928ec6c2c0f0"
+  },
+  {
+    "source": "be73cfc44805628d",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/4265711814_9a006ee5b8.jpg",
+    "flickr_id": "4265711814",
+    "sha256": "be73cfc44805628da78f639dc6b6690d7f2147b26318d3b8c590025c3782e7c4",
+    "dhash96": "ee63230c8c8d0400"
+  },
+  {
+    "source": "bc59bf5722565b15",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8757650550_113d7af3bd.jpg",
+    "flickr_id": "8757650550",
+    "sha256": "bc59bf5722565b1514d39de39817abe1251c2b147a135e413203f3601e42043b",
+    "dhash96": "42406179e8e0f0f0"
+  },
+  {
+    "source": "200079060f4971ad",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2330339852_fbbdeb7306_n.jpg",
+    "flickr_id": "2330339852",
+    "sha256": "200079060f4971adaf11d04714a7f93bd844cec6d0089941c767b56ede35a5f3",
+    "dhash96": "e7d79fd8f8e0e6f2"
+  },
+  {
+    "source": "9b2f8c17e2cf976c",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/19551343954_83bb52f310_m.jpg",
+    "flickr_id": "19551343954",
+    "sha256": "9b2f8c17e2cf976ca05486ad5b1ae35daf75e84dee7ce89fd3be403d03a21e18",
+    "dhash96": "c0c0e0e0f0f0e0a0"
+  },
+  {
+    "source": "5ce2e6409bf3c1bd",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/6994933428_307b092ce7_m.jpg",
+    "flickr_id": "6994933428",
+    "sha256": "5ce2e6409bf3c1bd27dc2b15e76727f8a1c08dd0e40c5529711db04e92517dc2",
+    "dhash96": "861e3e7c78786000"
+  },
+  {
+    "source": "cf913eac0802a657",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/493696003_f93ffb3abd_n.jpg",
+    "flickr_id": "493696003",
+    "sha256": "cf913eac0802a6571a97fa39933cf07350876c99c8dab9feb71ab8018f6ba280",
+    "dhash96": "9090c9bc9cf86e6d"
+  },
+  {
+    "source": "d15e59d98de452f4",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/7291185504_b740bbeba4_m.jpg",
+    "flickr_id": "7291185504",
+    "sha256": "d15e59d98de452f4dd0d4f2724b6cc51f97637439404970754c7ca4b4a3f98d3",
+    "dhash96": "b6b2e9e9f05646c7"
+  },
+  {
+    "source": "fd618450258dd4f8",
+    "split": "train",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/20456824132_b1c8fbfa41_m.jpg",
+    "flickr_id": "20456824132",
+    "sha256": "fd618450258dd4f816793065aff8f61311abd5fdfe5d9585b4f2ff93be4200fa",
+    "dhash96": "80101c3c5cdcc8ca"
+  },
+  {
+    "source": "3c8a1baea19e18f3",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/475936554_a2b38aaa8e.jpg",
+    "flickr_id": "475936554",
+    "sha256": "3c8a1baea19e18f3e58688942362d4ac83599ba7b84a97a5093d6577608b7def",
+    "dhash96": "8cc1c396d6ecffff"
+  },
+  {
+    "source": "308da6c0cc187524",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/8125886145_ae99f91fd0.jpg",
+    "flickr_id": "8125886145",
+    "sha256": "308da6c0cc1875244e71f67b8b99c46ec462e6dd9ec199bb220d3fcdc363964b",
+    "dhash96": "4dae3a36b052e6a8"
+  },
+  {
+    "source": "4b37ba1860e8c338",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5736328472_8f25e6f6e7.jpg",
+    "flickr_id": "5736328472",
+    "sha256": "4b37ba1860e8c338d7b8bb7b963767613fd2f949094dc348761991151860213c",
+    "dhash96": "c7c766ccd831a109"
+  },
+  {
+    "source": "87b210f0bba287be",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5360769702_ec28c53b9e_n.jpg",
+    "flickr_id": "5360769702",
+    "sha256": "87b210f0bba287be2aa6c92cbc95109dcd7a93f9370de6afc7360694d8acb73b",
+    "dhash96": "f979191d9f9fb7df"
+  },
+  {
+    "source": "02696fa03bdbb7a0",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/1461381091_aaaa663bbe_n.jpg",
+    "flickr_id": "1461381091",
+    "sha256": "02696fa03bdbb7a06574bffb19e4162fb33f10e693131e0d59eff0b3939f1959",
+    "dhash96": "000036361712a257"
+  },
+  {
+    "source": "fd95409fb8fcaf92",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3624546109_8eb98f0cdb.jpg",
+    "flickr_id": "3624546109",
+    "sha256": "fd95409fb8fcaf9256aa3a11141652798ecc8d179abe290325c88bc4b4cf3371",
+    "dhash96": "98987262f08cd8d8"
+  },
+  {
+    "source": "a87352cd8cbee8a2",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4702438868_278b9cf41c_n.jpg",
+    "flickr_id": "4702438868",
+    "sha256": "a87352cd8cbee8a25b481ab1210d3bda3568f873323efc3b8733b48eb1f407b8",
+    "dhash96": "c34c5c6ea888f86c"
+  },
+  {
+    "source": "ff9026c13abf812c",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3141434519_aaa64c4f65_n.jpg",
+    "flickr_id": "3141434519",
+    "sha256": "ff9026c13abf812c935b1620d0918adc7e4a2047381e7c3cbc1f9f78a5d5929f",
+    "dhash96": "00e0868683c3e2ff"
+  },
+  {
+    "source": "46dad215c9a82d3c",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/8926641787_d2515dfe8f_m.jpg",
+    "flickr_id": "8926641787",
+    "sha256": "46dad215c9a82d3c04f0f2118c67d78171bc99afb2bff5cd5050901203f2b559",
+    "dhash96": "374e55763779f82b"
+  },
+  {
+    "source": "86f8351869a71aef",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5181899042_0a6ffe0c8a_n.jpg",
+    "flickr_id": "5181899042",
+    "sha256": "86f8351869a71aeff529a9ed056abdc591bc98287d0e4367de851894474be277",
+    "dhash96": "137a7bf7373d3333"
+  },
+  {
+    "source": "4bbaee10e153416e",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/160954292_6c2b4fda65_n.jpg",
+    "flickr_id": "160954292",
+    "sha256": "4bbaee10e153416e3dff0c9e3f7189b3ee8fbf1fa88a3078ef22447db79eefcf",
+    "dhash96": "1ae76f0f0d81c973"
+  },
+  {
+    "source": "6370f1d7ff218c64",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4625089819_55c45a189c.jpg",
+    "flickr_id": "4625089819",
+    "sha256": "6370f1d7ff218c648ecf122309702d0b8cffb242a77dd2edc959cc309bae6fbb",
+    "dhash96": "c0c4c121a1f9e1e1"
+  },
+  {
+    "source": "51682bb4ad5cc8db",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/353897245_5453f35a8e.jpg",
+    "flickr_id": "353897245",
+    "sha256": "51682bb4ad5cc8db412237c0aeee479646d77f1aa13bfa5628346b8e61be64a6",
+    "dhash96": "38c8cccae89b9cfc"
+  },
+  {
+    "source": "4f7aac149c822023",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3556123230_936bf084a5_n.jpg",
+    "flickr_id": "3556123230",
+    "sha256": "4f7aac149c822023f40a7bcc0c1d9051c46ed9a7fe7631f0b806c362d3f81b64",
+    "dhash96": "989e7e7367ce94b5"
+  },
+  {
+    "source": "330ca45aa6023532",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/298670754_f25edda891.jpg",
+    "flickr_id": "298670754",
+    "sha256": "330ca45aa602353289abe18849329e9cb2e3c3e054db96cd020207bad301d60d",
+    "dhash96": "c9d2b21213634d09"
+  },
+  {
+    "source": "33cd1f295caac08d",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4267024012_295e7141a3_n.jpg",
+    "flickr_id": "4267024012",
+    "sha256": "33cd1f295caac08df6dcbb3bf1e819557ebd43929fa610096876e3e38fd4706a",
+    "dhash96": "161e1e30a623303a"
+  },
+  {
+    "source": "8358b8d6ef1daa04",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/9338237628_4d2547608c.jpg",
+    "flickr_id": "9338237628",
+    "sha256": "8358b8d6ef1daa0401ba6f5d63a2e9c39a194cdef4fad461363d121d7b0da2c3",
+    "dhash96": "f2faefcfcfcf8f3f"
+  },
+  {
+    "source": "39ac7cbec2c3766d",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/7683456068_02644b8382_m.jpg",
+    "flickr_id": "7683456068",
+    "sha256": "39ac7cbec2c3766db8304800ef164fbecd3bb261696f3538761b6eca7a487afa",
+    "dhash96": "4a9c9c9cf9e9f070"
+  },
+  {
+    "source": "296e772d957ae538",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/2627513944_b1361e60ec_m.jpg",
+    "flickr_id": "2627513944",
+    "sha256": "296e772d957ae5383f39f0655bbaf6e110add255ec742f04c2fed853f579d9a1",
+    "dhash96": "e9ebebebf1f839ba"
+  },
+  {
+    "source": "74711891e05f92ab",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5570018782_c56bee942f.jpg",
+    "flickr_id": "5570018782",
+    "sha256": "74711891e05f92abd112e9e97d982bf39cf7faef844dcbe6f3a372315f50d5d2",
+    "dhash96": "e25b572698d0cc54"
+  },
+  {
+    "source": "01e655b5ec0db854",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/6473543547_4fefdbd5dc.jpg",
+    "flickr_id": "6473543547",
+    "sha256": "01e655b5ec0db854125fa5c509d94e85583319dd8e1b13c7589a86b72ba5399d",
+    "dhash96": "cae663e399e1e5cc"
+  },
+  {
+    "source": "df11b7859a38ca2d",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/15312360171_57bde98799_n.jpg",
+    "flickr_id": "15312360171",
+    "sha256": "df11b7859a38ca2d9232e97af21dbcb5d6960c209e6ea48dc7e694c8b97c53d2",
+    "dhash96": "6f6de9c94b1b1b18"
+  },
+  {
+    "source": "8053a99e358ce76a",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/921984328_a60076f070_m.jpg",
+    "flickr_id": "921984328",
+    "sha256": "8053a99e358ce76a09858f656a2bdf1d88a6e9ff60aacacf832f1c8d9bc775f1",
+    "dhash96": "c0e024206478cc8c"
+  },
+  {
+    "source": "29752e0185655a41",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/2197754124_5c8a146761_n.jpg",
+    "flickr_id": "2197754124",
+    "sha256": "29752e0185655a412d245d652849f927e2c3feab88bf2f4d921228dd84e054e8",
+    "dhash96": "f2c757576d7676c7"
+  },
+  {
+    "source": "dec60db1c46ec6d2",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3526860692_4c551191b1_m.jpg",
+    "flickr_id": "3526860692",
+    "sha256": "dec60db1c46ec6d24d61f6b2a15dc73c818aca44750fc6302f947e7e7fd4db3e",
+    "dhash96": "0e0f0f0f0f0f0c0c"
+  },
+  {
+    "source": "808ce82576614c12",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/165985535_7178ce6350.jpg",
+    "flickr_id": "165985535",
+    "sha256": "808ce82576614c121857d65517e8e22cc045b0e9563bb0e115e6a94ac052fbde",
+    "dhash96": "f8f5fb7beff96387"
+  },
+  {
+    "source": "97738884cfb788be",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/7211616670_2d49ecb3a5_m.jpg",
+    "flickr_id": "7211616670",
+    "sha256": "97738884cfb788bef3eeaf18df833a5cb51d50675680b143ef5096a10c1ecde2",
+    "dhash96": "e0ad3b8e8a82ccf0"
+  },
+  {
+    "source": "465795a9becb67de",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/6867597533_d65d1c39fb_n.jpg",
+    "flickr_id": "6867597533",
+    "sha256": "465795a9becb67de959bb916f395a997e8b206809d637b95ec98b8f8b69fab20",
+    "dhash96": "5b7064610c0888c8"
+  },
+  {
+    "source": "6723a6930f644ac4",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3921794817_276eb4386b.jpg",
+    "flickr_id": "3921794817",
+    "sha256": "6723a6930f644ac459d185b3a03b1ccf837cb57f7255453a57109b256521750d",
+    "dhash96": "8082023a3efae404"
+  },
+  {
+    "source": "d8c4fdb3f2ab7d28",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/16772483324_09f24813a1_n.jpg",
+    "flickr_id": "16772483324",
+    "sha256": "d8c4fdb3f2ab7d28d299ac36fae5e92db6c0180fc0da13417a55df413029febd",
+    "dhash96": "7bd8d23870e7adce"
+  },
+  {
+    "source": "c9ecd7d23a781899",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5840476802_dfa40deb1f_m.jpg",
+    "flickr_id": "5840476802",
+    "sha256": "c9ecd7d23a78189931edad902eca4f6b27637c3208605d9306f2f25ff250804f",
+    "dhash96": "d8d0d8786ce0c0c0"
+  },
+  {
+    "source": "7c1f6e8f13204a0f",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4764674741_82b8f93359_n.jpg",
+    "flickr_id": "4764674741",
+    "sha256": "7c1f6e8f13204a0fe14712e20bca1e2125a82c0849f698aaa19ad611b47e9fba",
+    "dhash96": "8cd8f0e0f8d8c8f1"
+  },
+  {
+    "source": "f7d0df54e9dcde47",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/17040847367_b54d05bf52.jpg",
+    "flickr_id": "17040847367",
+    "sha256": "f7d0df54e9dcde47876b293ec972a3a0a76a322c97c8263f61f69b77508009fb",
+    "dhash96": "b3e3e4e5d199d998"
+  },
+  {
+    "source": "632e8a1e6bf75097",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5497730366_44d758d8f5.jpg",
+    "flickr_id": "5497730366",
+    "sha256": "632e8a1e6bf750975e2f34cd5672c809f3c936cb31efc25daf5f79967e5f1b52",
+    "dhash96": "296f59d9ebbbe7c7"
+  },
+  {
+    "source": "81a29da29324eb11",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/14597445311_8acb60247e.jpg",
+    "flickr_id": "14597445311",
+    "sha256": "81a29da29324eb11978cb30dba4878bb80f98e657acbd9d292af647274460a59",
+    "dhash96": "f2e3e160e2b132b4"
+  },
+  {
+    "source": "1dba5c907c026051",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/14510185271_b5d75dd98e_n.jpg",
+    "flickr_id": "14510185271",
+    "sha256": "1dba5c907c026051f2c415c599953e0710a8a3efe033edcff711c476af99d1cd",
+    "dhash96": "c090b0783c687676"
+  },
+  {
+    "source": "0e40fa8cd2942ff4",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5979193298_639e877248.jpg",
+    "flickr_id": "5979193298",
+    "sha256": "0e40fa8cd2942ff4a33f97709acc8c617bcfb429eb4f5e66db90dcfdc1f21138",
+    "dhash96": "c6c7e6f8e8f3b938"
+  },
+  {
+    "source": "1a36172622e35133",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/6163179241_f093f45d95_n.jpg",
+    "flickr_id": "6163179241",
+    "sha256": "1a36172622e35133c79accb24ce138b6dcab56b02f9afe6992e7ca6ffa04d103",
+    "dhash96": "d399c2caf29830b8"
+  },
+  {
+    "source": "5adca8258298eeec",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3407482427_49d5c75291_m.jpg",
+    "flickr_id": "3407482427",
+    "sha256": "5adca8258298eeec6e0831192851d28b46824c6d7d62770799732092d6f62da1",
+    "dhash96": "70f8b9b8b8bc9ccb"
+  },
+  {
+    "source": "0f90278a6d7f34f9",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/14107161906_5737e0e4ec.jpg",
+    "flickr_id": "14107161906",
+    "sha256": "0f90278a6d7f34f94c1241fd0ae0f9b1ad740452e5b08444d269dec30fd30785",
+    "dhash96": "ace9f0783db8f8b8"
+  },
+  {
+    "source": "1a3d31a6245380ad",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4731069260_b270f47803_n.jpg",
+    "flickr_id": "4731069260",
+    "sha256": "1a3d31a6245380ad5bafac04e599af0193d8fa3c7ed533b388b8821b1dba3d01",
+    "dhash96": "899cd83968ed6ded"
+  },
+  {
+    "source": "26ddcf3ec1c61ea0",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/394990940_7af082cf8d_n.jpg",
+    "flickr_id": "394990940",
+    "sha256": "26ddcf3ec1c61ea0420e7c8aabb4e65be31e73ca2478225388aaf9aa5f24d34f",
+    "dhash96": "f0d0c2da7f3f1e4c"
+  },
+  {
+    "source": "77a9f635426b8970",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/8642943283_47e44d049d_m.jpg",
+    "flickr_id": "8642943283",
+    "sha256": "77a9f635426b8970b5eef5b38de008faeeb775803cc84d81d38cd32a96391b17",
+    "dhash96": "e0cc4f6fc78f1b3b"
+  },
+  {
+    "source": "b362576770eab840",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/15712574834_2f121c7cf9_m.jpg",
+    "flickr_id": "15712574834",
+    "sha256": "b362576770eab84003de795fabd8b7283ac091f527ca7cded6aa1e9a93021b41",
+    "dhash96": "e5611d1951756757"
+  },
+  {
+    "source": "29dd3b63a10cd732",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/16051111039_0f0626a241_n.jpg",
+    "flickr_id": "16051111039",
+    "sha256": "29dd3b63a10cd732bc460558cdeb2d784ffc839b067136acfbc23dfe8acfda04",
+    "dhash96": "00c4d0d195717054"
+  },
+  {
+    "source": "673db46d13eba7db",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/8036594516_69a7da5f73_m.jpg",
+    "flickr_id": "8036594516",
+    "sha256": "673db46d13eba7db972b8e35c0b7d048866359c245ad09df1d99c898fc5eac58",
+    "dhash96": "f4f0b2e2f8f17be2"
+  },
+  {
+    "source": "ada7e01927967049",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3751835302_d5a03f55e8_n.jpg",
+    "flickr_id": "3751835302",
+    "sha256": "ada7e01927967049bc0ec98df86024d09f0b7cbee54d307acdb57f59f2ae168f",
+    "dhash96": "62c4e462a0b052f2"
+  },
+  {
+    "source": "839318e272b4c15c",
+    "split": "train",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/14747962886_2bff6bb323_m.jpg",
+    "flickr_id": "14747962886",
+    "sha256": "839318e272b4c15c5832471facad3caa98abcf596c08cb39f1364b54c15cb2e1",
+    "dhash96": "7171787d2f2323e1"
+  },
+  {
+    "source": "066a3d48969a6bd5",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/1008566138_6927679c8a.jpg",
+    "flickr_id": "1008566138",
+    "sha256": "066a3d48969a6bd555c73a1413ac6821dc2210f5e15a41875db610865f45f90d",
+    "dhash96": "937f4fc9f9ece6e2"
+  },
+  {
+    "source": "40b03acaaa191a6d",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/21821266773_7113d34c35_m.jpg",
+    "flickr_id": "21821266773",
+    "sha256": "40b03acaaa191a6d2a39883e9d573d99647c7f303947b70a0ddd34e31352e129",
+    "dhash96": "e161f84c6f56f6d9"
+  },
+  {
+    "source": "8e362c40ec88950d",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/15745084272_36402f5ee6_n.jpg",
+    "flickr_id": "15745084272",
+    "sha256": "8e362c40ec88950dc265a3f68efdebb1e05612c71f8873e9940521ab6fc4adaa",
+    "dhash96": "312867e7677738ba"
+  },
+  {
+    "source": "c1a81a5ce7a1c84c",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4932735566_2327bf319a.jpg",
+    "flickr_id": "4932735566",
+    "sha256": "c1a81a5ce7a1c84c72b5051d296f84fd082fadf0babde7bb8bf46901d1ff9aad",
+    "dhash96": "cdccf87456d2c8cc"
+  },
+  {
+    "source": "d3f4a8d80a719a53",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/6627521877_6e43fb3c49_m.jpg",
+    "flickr_id": "6627521877",
+    "sha256": "d3f4a8d80a719a537477f0b2b9e972b1ad26b198bb1c9d4e0c278b28fd8af119",
+    "dhash96": "3496960f0d69c9cc"
+  },
+  {
+    "source": "e6c1dfe2728287a3",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/17148843706_df148301ac_n.jpg",
+    "flickr_id": "17148843706",
+    "sha256": "e6c1dfe2728287a3274e5336ee160d69be1cd165bada13cb855dac5b9080f1eb",
+    "dhash96": "0f0f676f67371ffc"
+  },
+  {
+    "source": "15471f92c37b8ab4",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/14266917699_91b207888e.jpg",
+    "flickr_id": "14266917699",
+    "sha256": "15471f92c37b8ab480bd2a0d6a3c7b2edaf322ccfd4b83d52b7fac49a0b0ba95",
+    "dhash96": "8000008298981004"
+  },
+  {
+    "source": "e9130de5b3301191",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/7510240282_87554c7418_n.jpg",
+    "flickr_id": "7510240282",
+    "sha256": "e9130de5b33011913a6fd55c1b6c33a78c50b0cd410f2bcc385ee458a8272371",
+    "dhash96": "91b494a6a4c8c1d0"
+  },
+  {
+    "source": "9546ad324936e109",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/20905163782_312e2c3bda_n.jpg",
+    "flickr_id": "20905163782",
+    "sha256": "9546ad324936e10983727e503be7509c7bb1f1ce81cc74eb4261d733c5084e95",
+    "dhash96": "38686bd3d7e3c3e6"
+  },
+  {
+    "source": "c02fd51f09d2aa3d",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/7820523050_76c8caa025.jpg",
+    "flickr_id": "7820523050",
+    "sha256": "c02fd51f09d2aa3d27aabc52e320eca6d3d665d68f8fca99f2113208dded5448",
+    "dhash96": "7a32636773794844"
+  },
+  {
+    "source": "05ef4db0d95bf862",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/8480886751_71d88bfdc0_n.jpg",
+    "flickr_id": "8480886751",
+    "sha256": "05ef4db0d95bf862f9575b06e852a228e4af87efa9fcb3803c6ffcd33ff1a5af",
+    "dhash96": "6a7bb8ac0c99e00a"
+  },
+  {
+    "source": "0ecebd591abcaed9",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4872892690_52dc25b0b4.jpg",
+    "flickr_id": "4872892690",
+    "sha256": "0ecebd591abcaed936e41f355a42884c822d38c5f485867852f1250358ab8231",
+    "dhash96": "6868e0d16d81d8ca"
+  },
+  {
+    "source": "54d842484e18de76",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/40411019_526f3fc8d9_m.jpg",
+    "flickr_id": "40411019",
+    "sha256": "54d842484e18de76dddf5c75536c0d4b0c1d84deb21f91e94d3ffcb5964c6118",
+    "dhash96": "448adac08f0f0f0f"
+  },
+  {
+    "source": "cdd8885299aabad0",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/19442589512_e733cfea0f.jpg",
+    "flickr_id": "19442589512",
+    "sha256": "cdd8885299aabad03ecf0560d0d4256b88d33e30241edee6972f57bf2ad9fc99",
+    "dhash96": "dab06466763e3623"
+  },
+  {
+    "source": "962be3615c8eaf34",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4895124535_11a2bb704c_m.jpg",
+    "flickr_id": "4895124535",
+    "sha256": "962be3615c8eaf3431186968fe29a2a7dd278b0afe1bb37c0dc311e8b47cc819",
+    "dhash96": "6301016332333396"
+  },
+  {
+    "source": "55b79db4b3c54a1d",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4804434999_bf2187e96a_n.jpg",
+    "flickr_id": "4804434999",
+    "sha256": "55b79db4b3c54a1d83d004a05ab9697958ddf4aaf61e5b57c720c3a449c4fff3",
+    "dhash96": "2f8fceccc80c1ec7"
+  },
+  {
+    "source": "a9488f16cf0b49f0",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9535500195_543d0b729b.jpg",
+    "flickr_id": "9535500195",
+    "sha256": "a9488f16cf0b49f095c8f4551216aa50f4a24a37391ddb0f8015c40a7831bac3",
+    "dhash96": "cc0eceee1972f233"
+  },
+  {
+    "source": "93410b88d6d94400",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/3154932076_eff5c38231_n.jpg",
+    "flickr_id": "3154932076",
+    "sha256": "93410b88d6d94400eb99bdb37660b5444964d311b30eb136fded578bef4381fc",
+    "dhash96": "8e070ba50d0d131e"
+  },
+  {
+    "source": "71b198a72e7a5bbe",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4746643626_02b2d056a2_n.jpg",
+    "flickr_id": "4746643626",
+    "sha256": "71b198a72e7a5bbe2f4ba9e26fb7a9058666873358228f4974faf8da9c63dc5e",
+    "dhash96": "0c6cf8b8b0736361"
+  },
+  {
+    "source": "185e3a66152089ce",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4933822272_79af205b94.jpg",
+    "flickr_id": "4933822272",
+    "sha256": "185e3a66152089ce09a4c4e3a8435f98784501877dfcbbc1bae2a923f329f0ce",
+    "dhash96": "00013933d393e3f1"
+  },
+  {
+    "source": "27bfdc0e1ad981f9",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/10386522775_4f8c616999_m.jpg",
+    "flickr_id": "10386522775",
+    "sha256": "27bfdc0e1ad981f97c6dc91c664f98f57c685acd8ed634a21445b998364a4760",
+    "dhash96": "3838785cfc96cc5c"
+  },
+  {
+    "source": "bc6f1afb8e011f49",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/6141199476_9b6d383fd9.jpg",
+    "flickr_id": "6141199476",
+    "sha256": "bc6f1afb8e011f4916cd1401742eb3a4fdbb5cae1ae714429a0561dca2154ec8",
+    "dhash96": "40e6e200c2c2e63a"
+  },
+  {
+    "source": "954c313a21fe64ca",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9555827829_74e6f60f1d_m.jpg",
+    "flickr_id": "9555827829",
+    "sha256": "954c313a21fe64ca6101de3af2bd954891d0bed2686d226f570761d82168c5af",
+    "dhash96": "c94bda9838281c9c"
+  },
+  {
+    "source": "44b5a458edb7b68e",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/1240625276_fb3bd0c7b1.jpg",
+    "flickr_id": "1240625276",
+    "sha256": "44b5a458edb7b68ebf704e8098e4a153ea721c5234786d2f5a479c16dab6b47a",
+    "dhash96": "c8ccce0e0e0a1d1d"
+  },
+  {
+    "source": "eb191fa2234c57b4",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9240129413_f240ce7866_n.jpg",
+    "flickr_id": "9240129413",
+    "sha256": "eb191fa2234c57b47591f5e313ab8e17b4d3862aab27cdde11f928d48de6382d",
+    "dhash96": "cece73f3c869b2d2"
+  },
+  {
+    "source": "c557cb087462eeac",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/14928117202_139d2142cc_n.jpg",
+    "flickr_id": "14928117202",
+    "sha256": "c557cb087462eeac954d72fda7c7b48e3062627b1c2052e7a5eff2acf3b9a6e6",
+    "dhash96": "60b88c143c383969"
+  },
+  {
+    "source": "2d0396ab5be4e147",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/14244410747_22691ece4a_n.jpg",
+    "flickr_id": "14244410747",
+    "sha256": "2d0396ab5be4e147bc81cece2ddaad835ae127e6c440cd5d893b6e9dcb018c2e",
+    "dhash96": "c0d0f24ccc383818"
+  },
+  {
+    "source": "4ed4f07ea9c50b51",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4271193206_666ef60aa0_m.jpg",
+    "flickr_id": "4271193206",
+    "sha256": "4ed4f07ea9c50b517458416acc7acb85a21e13ccdb38ab882f5748a35c0aa0f5",
+    "dhash96": "e6e6eefef6c6c1e6"
+  },
+  {
+    "source": "a40e05771e1abee1",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/13648603305_1268eda8b7_n.jpg",
+    "flickr_id": "13648603305",
+    "sha256": "a40e05771e1abee1ed7062bee7245797bf540f467f8d8403de8597db07c5b9ec",
+    "dhash96": "030b1db375e5a3e7"
+  },
+  {
+    "source": "a41b37bf7bfd4e64",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9448615838_04078d09bf_n.jpg",
+    "flickr_id": "9448615838",
+    "sha256": "a41b37bf7bfd4e6490bf7e626945975dee56619c9afec0190b2adde40d20890b",
+    "dhash96": "0320330363733a7c"
+  },
+  {
+    "source": "3bc1cf57839f7bec",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/23645265812_24352ff6bf.jpg",
+    "flickr_id": "23645265812",
+    "sha256": "3bc1cf57839f7bec06f37504cc8d3ee9cc229c8303778072fadec2f6cd5ded5c",
+    "dhash96": "202c8c8e8ecce460"
+  },
+  {
+    "source": "7e0c84b6faec68a8",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4235259239_21f2eb4f2e.jpg",
+    "flickr_id": "4235259239",
+    "sha256": "7e0c84b6faec68a83d6235d445d98092b2ae3d0614807b633eb5645a31f8ed5d",
+    "dhash96": "e4c4573e9179ee6e"
+  },
+  {
+    "source": "2bbad5f3297c09a8",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/20871601265_daa4be4291_n.jpg",
+    "flickr_id": "20871601265",
+    "sha256": "2bbad5f3297c09a828b8ddd597007179916c8fe7a762c99167f8a6a69a1b3c6b",
+    "dhash96": "6a690d2dcc4c4969"
+  },
+  {
+    "source": "189075b83f3514b3",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/6606749757_b98a4ba403.jpg",
+    "flickr_id": "6606749757",
+    "sha256": "189075b83f3514b34ec174e07b11c8c092acfeea74a8198e1a33780c642f26f1",
+    "dhash96": "0187c2c2260c3b33"
+  },
+  {
+    "source": "47789d049a6c6001",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4414081772_8a0e8a1327.jpg",
+    "flickr_id": "4414081772",
+    "sha256": "47789d049a6c6001ab85b4cd80825fe9f9961b9d55bd8140837729d3b7579538",
+    "dhash96": "d11e0f0f070f6878"
+  },
+  {
+    "source": "8d0b0b639db91ed6",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9216286876_289a4779f7.jpg",
+    "flickr_id": "9216286876",
+    "sha256": "8d0b0b639db91ed6f6feada35297f150646bc66fabd7c02b29be2d5786869075",
+    "dhash96": "41f1314323656879"
+  },
+  {
+    "source": "720afdfe8f1eae94",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4895718876_0246882882_n.jpg",
+    "flickr_id": "4895718876",
+    "sha256": "720afdfe8f1eae947f4731df12cfc28d5952c276f068deefec789d019f020e02",
+    "dhash96": "3c2c6fce8cdcd8fc"
+  },
+  {
+    "source": "ffdc103ec8f8f238",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4932736308_827012cff2.jpg",
+    "flickr_id": "4932736308",
+    "sha256": "ffdc103ec8f8f238f688b1519d53339f859536b05b119f109b37a6cf2f50dc5f",
+    "dhash96": "aa2aeaf832a0a489"
+  },
+  {
+    "source": "e29cfc9d22cc9a7a",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5970869550_d7d9fabebd_n.jpg",
+    "flickr_id": "5970869550",
+    "sha256": "e29cfc9d22cc9a7a5e25e8fdf7b654b2725a9a2b6b67ce0549ce8060ecbe232c",
+    "dhash96": "8cc8d9b1bbb10303"
+  },
+  {
+    "source": "6960088e7a72ee08",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9445830851_e9a126fd1d_n.jpg",
+    "flickr_id": "9445830851",
+    "sha256": "6960088e7a72ee08175048a6b040093629c5fd9f9506c6f52a44cae51bafecbc",
+    "dhash96": "ff7f6fa727c7c6e6"
+  },
+  {
+    "source": "349eabdf55c78645",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/20148493928_9f75a99783.jpg",
+    "flickr_id": "20148493928",
+    "sha256": "349eabdf55c78645dc5ddc6fe241d039898f769f19f1908c202e5d8e3a2e4c2d",
+    "dhash96": "d0c0c1ad85435151"
+  },
+  {
+    "source": "526eac96865851b9",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/8174935013_b16626b49b.jpg",
+    "flickr_id": "8174935013",
+    "sha256": "526eac96865851b9585233aecdd8fb0984f14a2ff1dd4fc16ab94295932aea58",
+    "dhash96": "f8fcf1dc97a76379"
+  },
+  {
+    "source": "1dd1d4953e7ac0e8",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/40410963_3ac280f23a_n.jpg",
+    "flickr_id": "40410963",
+    "sha256": "1dd1d4953e7ac0e82ad2bb760615684446d7fda371341fb81935aa6cb590a715",
+    "dhash96": "1f1b1f1f0f370f46"
+  },
+  {
+    "source": "f1c6d7f279baa83c",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4933228903_9ae82d0b9d.jpg",
+    "flickr_id": "4933228903",
+    "sha256": "f1c6d7f279baa83cc6336083c00212cc3f41121bb07dcccdc5de6556e01198e2",
+    "dhash96": "000d0921a1f9f939"
+  },
+  {
+    "source": "4e96d3709cdbbdbb",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/17433282043_441b0a07f4_n.jpg",
+    "flickr_id": "17433282043",
+    "sha256": "4e96d3709cdbbdbb80f088462d7d6c9e275e1d19eb728fe608acf2b5ee5e7221",
+    "dhash96": "e9abaa5e49a6c961"
+  },
+  {
+    "source": "7906796b235bca5f",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5923649444_a823e534e9.jpg",
+    "flickr_id": "5923649444",
+    "sha256": "7906796b235bca5fbf7b645e2e0f9be6991d9f447b2ee135455d45b5a34d7aaf",
+    "dhash96": "f0b3f3ebe1e3e1c5"
+  },
+  {
+    "source": "6435b8556821e3b8",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/19595718862_c68896370c_m.jpg",
+    "flickr_id": "19595718862",
+    "sha256": "6435b8556821e3b86fd6eae62f73660576b7b44970adb219849a9f6bd961478d",
+    "dhash96": "888c8ecce079382a"
+  },
+  {
+    "source": "5a295b9e5d4e6319",
+    "split": "train",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/184682320_73ccf74710.jpg",
+    "flickr_id": "184682320",
+    "sha256": "5a295b9e5d4e63193116f2a99c25a554d004d607ca633b4df0e91939c9ade670",
+    "dhash96": "c7cbc88161b996b2"
+  },
+  {
+    "source": "b5525b510f70cf54",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/17167151059_a53bfe0b02.jpg",
+    "flickr_id": "17167151059",
+    "sha256": "b5525b510f70cf54808b5adc869f6006f94bf45d742315124e5040aa8f093907",
+    "dhash96": "e68e9ccc8c8ce061"
+  },
+  {
+    "source": "aa535ae1ac82837d",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/2272006181_785f1be94f_n.jpg",
+    "flickr_id": "2272006181",
+    "sha256": "aa535ae1ac82837d784c25161faf5c2a1d14776b5acb794931e2e9a2f2693a30",
+    "dhash96": "51414307154d0343"
+  },
+  {
+    "source": "b5454933827e1b24",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3502974120_9f1eceaf8b_n.jpg",
+    "flickr_id": "3502974120",
+    "sha256": "b5454933827e1b24ea07d78e9f06ec729ba4e21b65b2b7095a4efa6674a2d556",
+    "dhash96": "39c9cd9df5641152"
+  },
+  {
+    "source": "c2bdd30f3c8be9a8",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13472387874_d844478dbb.jpg",
+    "flickr_id": "13472387874",
+    "sha256": "c2bdd30f3c8be9a88127d177f592fc87274d075452046de681ce9526426c56a0",
+    "dhash96": "4090c5014d555161"
+  },
+  {
+    "source": "a4de3302a188009a",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3447650747_8299786b80_n.jpg",
+    "flickr_id": "3447650747",
+    "sha256": "a4de3302a188009a6e4e6072471cb028a14bce4bdd6f61926f93f64ea8402ade",
+    "dhash96": "3198d6e3e311f4e4"
+  },
+  {
+    "source": "870eaf0fdbe7eb65",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/112428919_f0c5ad7d9d_n.jpg",
+    "flickr_id": "112428919",
+    "sha256": "870eaf0fdbe7eb65437b5c84731f9f86159bfb6d37a13c83e09d3ab1a16a67bb",
+    "dhash96": "6363d3d34d4ccce8"
+  },
+  {
+    "source": "5a57a93e4ea2fbe6",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/7166567320_0a2beb6d42.jpg",
+    "flickr_id": "7166567320",
+    "sha256": "5a57a93e4ea2fbe604e0e8064a6e34aef69ad7797fa3b3a4e1e292d954277826",
+    "dhash96": "d2e0715adb535838"
+  },
+  {
+    "source": "86224f6980ded495",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/2436998042_4906ea07af.jpg",
+    "flickr_id": "2436998042",
+    "sha256": "86224f6980ded4951c5795f32cd0006c5429af4bde0e37898f6819f5c8a33ae6",
+    "dhash96": "919590301c5c1858"
+  },
+  {
+    "source": "e5f895c57dcd31c5",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14094146241_0b9fa7b3e0.jpg",
+    "flickr_id": "14094146241",
+    "sha256": "e5f895c57dcd31c532d61f98fec27777059f3dd150e83c9d201f314aa1408178",
+    "dhash96": "981d1c36b6941e23"
+  },
+  {
+    "source": "bb1001d73abacb1e",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/5674707464_dc18de05b1.jpg",
+    "flickr_id": "5674707464",
+    "sha256": "bb1001d73abacb1e2dd916b216ae745450516e2b6620b53bcf9a7663d14f4bda",
+    "dhash96": "2078787ef77b6b97"
+  },
+  {
+    "source": "236f0b249095a3d2",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/738207467_fc59cfcd9b_z.jpg",
+    "flickr_id": "738207467",
+    "sha256": "236f0b249095a3d28da3ccacfb78e2678cdcbe1dd175d159accc02f8884f71f8",
+    "dhash96": "b14a0d9d333cd4d7"
+  },
+  {
+    "source": "70555853cf5cb09c",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8668973377_c69527db42_m.jpg",
+    "flickr_id": "8668973377",
+    "sha256": "70555853cf5cb09ce4f988ba5c8223285ded4b40fb6f258e905271d1b5d9dadc",
+    "dhash96": "8ccb696e27e79999"
+  },
+  {
+    "source": "45e1cbd438f8550e",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3502632842_791dd4be18_n.jpg",
+    "flickr_id": "3502632842",
+    "sha256": "45e1cbd438f8550e9043b7266410799546f2970f3536f17c59c68a86088c69b8",
+    "dhash96": "193c6c4b5e2c0ecf"
+  },
+  {
+    "source": "0993d12eaf7911af",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14027372499_30f934d24f_m.jpg",
+    "flickr_id": "14027372499",
+    "sha256": "0993d12eaf7911af7686ce0cd76918fe267e99d2312f31bdd9bed4b09de8e7ad",
+    "dhash96": "2c0cc76b4b61e162"
+  },
+  {
+    "source": "e2a1ebee1d8174fe",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/7166570828_7c26ca5766_n.jpg",
+    "flickr_id": "7166570828",
+    "sha256": "e2a1ebee1d8174fee548e08c2273d49f34dfebc0c20da58ad6b9746513100955",
+    "dhash96": "7e6f18d9d88e82a9"
+  },
+  {
+    "source": "f45dde8b2c40653c",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4587872443_a86c692cb8.jpg",
+    "flickr_id": "4587872443",
+    "sha256": "f45dde8b2c40653cb49943dec3719cb9c45cc3e5325287a39f12eddb78a30fd5",
+    "dhash96": "02e4c7c7df2b2323"
+  },
+  {
+    "source": "649bfaa096df159b",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/11746452_5bc1749a36.jpg",
+    "flickr_id": "11746452",
+    "sha256": "649bfaa096df159b2a0200f13bbdf96d983d623b9b18acf234f1df8269be3a3e",
+    "dhash96": "682f0fe59cf7d69c"
+  },
+  {
+    "source": "59b355f76b483eac",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14067761295_7cfe6a42e9.jpg",
+    "flickr_id": "14067761295",
+    "sha256": "59b355f76b483eac8e2441f1ae6f3e8c450d10fec4c876505b64605a8386865c",
+    "dhash96": "80e1e9290869d157"
+  },
+  {
+    "source": "f795fe5af4c204c0",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/12934201824_1c8b5171fb_m.jpg",
+    "flickr_id": "12934201824",
+    "sha256": "f795fe5af4c204c045dbb7e92fa1045333e9c974575189bbdbfa421be45e0d54",
+    "dhash96": "04003460c2c27098"
+  },
+  {
+    "source": "748a846b9ca172d0",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4263272885_1a49ea5209.jpg",
+    "flickr_id": "4263272885",
+    "sha256": "748a846b9ca172d04478debf9c985b9ba02abf5b6f8e9154572c7aef6b973248",
+    "dhash96": "8d8d14b471f1f7c5"
+  },
+  {
+    "source": "cf885a77fb8319b6",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4516198427_0e5099cd8e.jpg",
+    "flickr_id": "4516198427",
+    "sha256": "cf885a77fb8319b63de13ad8e6f2011aa0605328651c62788da35e885f6ee2f1",
+    "dhash96": "e2687cb2b21b0f0f"
+  },
+  {
+    "source": "b4a4d1292bce43e7",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/6934951920_d43ff8b78d.jpg",
+    "flickr_id": "6934951920",
+    "sha256": "b4a4d1292bce43e7677a218fd49c053ed69fd3ce33b150b4ab10d5897840c12e",
+    "dhash96": "d9eccebb956ae267"
+  },
+  {
+    "source": "1045160c21da5358",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4521496161_2b41d4182e.jpg",
+    "flickr_id": "4521496161",
+    "sha256": "1045160c21da53582658e4114c7f12bfb1cc4e97233ceb7441154d9cc0b59bef",
+    "dhash96": "b23a4a6159d9d9fc"
+  },
+  {
+    "source": "49b1a03d30c71d97",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3396033831_bb88d93630.jpg",
+    "flickr_id": "3396033831",
+    "sha256": "49b1a03d30c71d97d8000776082d8e776e6e02548b15df6aa584970818eb02ec",
+    "dhash96": "e8606666e6f0b5f0"
+  },
+  {
+    "source": "06f563eb6d4fb8fe",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/10791227_7168491604.jpg",
+    "flickr_id": "10791227",
+    "sha256": "06f563eb6d4fb8fe40b2b23ce2e5ce1f1d7f7aedee045253df4ddf9bb858e74f",
+    "dhash96": "3c664070f6c6d2fb"
+  },
+  {
+    "source": "3920ce49ffe5cefa",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8717900362_2aa508e9e5.jpg",
+    "flickr_id": "8717900362",
+    "sha256": "3920ce49ffe5cefa81181f342f6a992b8d621c1e5ff1b79365da48ed4aa1ce68",
+    "dhash96": "89a54462c2e48600"
+  },
+  {
+    "source": "d6ca00b5c08da07d",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8523133474_d2c0845b54.jpg",
+    "flickr_id": "8523133474",
+    "sha256": "d6ca00b5c08da07dc889b4a9c5b23d0ad45b36135f6e16b9d36766a7e6324ef5",
+    "dhash96": "18181832569c9cd8"
+  },
+  {
+    "source": "a4f5a10bb840789d",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13510068773_c925c5517c.jpg",
+    "flickr_id": "13510068773",
+    "sha256": "a4f5a10bb840789d21442f5091db4ecf9163e1a92fe7b46a01ba49f0b5857cb9",
+    "dhash96": "c02040f0f81e85e0"
+  },
+  {
+    "source": "c4946bbe1a4b2e03",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/7136973281_b2a935ce20.jpg",
+    "flickr_id": "7136973281",
+    "sha256": "c4946bbe1a4b2e03826da34fc11752479e903088001c92263f7eef4c237a7d51",
+    "dhash96": "19c7c46a3522e273"
+  },
+  {
+    "source": "36e4d33c80559f3d",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4442928974_9672d630b2_n.jpg",
+    "flickr_id": "4442928974",
+    "sha256": "36e4d33c80559f3d10832a4d4a1c3b608af2280830a2c4185a202b4f1747b68b",
+    "dhash96": "d87c7a68e3e4ebf3"
+  },
+  {
+    "source": "bc3f834435e7bcc3",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/7064813645_f7f48fb527.jpg",
+    "flickr_id": "7064813645",
+    "sha256": "bc3f834435e7bcc3fba32012162de836ce7e706a26c047e8229a96fad4edbba0",
+    "dhash96": "0b0bc0c526263317"
+  },
+  {
+    "source": "6d0c3bf18963a791",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14957470_6a8c272a87_m.jpg",
+    "flickr_id": "14957470",
+    "sha256": "6d0c3bf18963a791223e504f045d3c6049edec47dbd5b039b21c0a86005afcdf",
+    "dhash96": "0f0b533311948c9c"
+  },
+  {
+    "source": "198e0c1d2f4a16d9",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/7177682195_c29265748d_n.jpg",
+    "flickr_id": "7177682195",
+    "sha256": "198e0c1d2f4a16d92982cd13a81bfd14138faf5815e2f1aa2a7b4a9cfb839db0",
+    "dhash96": "a111c8c89c1f6d75"
+  },
+  {
+    "source": "953bbf053380d06f",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/6931489544_2f35025f7b_m.jpg",
+    "flickr_id": "6931489544",
+    "sha256": "953bbf053380d06f5027f0bc58f18738af5e3def36cffccac1b8ed001a6cff4c",
+    "dhash96": "3e0e01919b9ab911"
+  },
+  {
+    "source": "42d2de02f7516cce",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/5653364300_bc557236c7_n.jpg",
+    "flickr_id": "5653364300",
+    "sha256": "42d2de02f7516cce1a996f8bfaf2879505ca8d7232c0d674823235d80206e957",
+    "dhash96": "2b7c494c94391c1e"
+  },
+  {
+    "source": "63d7e6bd5c03ff03",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/2834890466_1cf220fba1.jpg",
+    "flickr_id": "2834890466",
+    "sha256": "63d7e6bd5c03ff03229bbb695e8767133ec113d0ac85fd9f45b0fdfa9eebbc81",
+    "dhash96": "0480b336366e7a78"
+  },
+  {
+    "source": "b80b7f9365b184ef",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8710148289_6fc196a0f8_n.jpg",
+    "flickr_id": "8710148289",
+    "sha256": "b80b7f9365b184ef063dfdc7bed4a20f55bc20532505bf14a10e6e237f76bd3b",
+    "dhash96": "f6bb5d99893d3939"
+  },
+  {
+    "source": "b94b9c640f2f38bf",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/16937554595_3e1de22f9c.jpg",
+    "flickr_id": "16937554595",
+    "sha256": "b94b9c640f2f38bfc318f02b4ab7c7abe38fa0e280a7a9794e040ec1593bd132",
+    "dhash96": "4e6c2d73d27a6606"
+  },
+  {
+    "source": "5669e6b12fb61098",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4955884820_7e4ce4d7e5_m.jpg",
+    "flickr_id": "4955884820",
+    "sha256": "5669e6b12fb6109872f283286ab03124ca4112d3b69daff1d843b21317446020",
+    "dhash96": "33126ee363ecb6b3"
+  },
+  {
+    "source": "c86a2d2c3a5a3df3",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/16930105456_8b826dc4a8_n.jpg",
+    "flickr_id": "16930105456",
+    "sha256": "c86a2d2c3a5a3df3413aece51aec24248bbc7b22690261d6ac559dd9a34ece39",
+    "dhash96": "9294ad154d4b4b4b"
+  },
+  {
+    "source": "718ecd6b01080b67",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/6994351792_343e18cbf6_n.jpg",
+    "flickr_id": "6994351792",
+    "sha256": "718ecd6b01080b67b073e99bf5ac07787a6c55fe7ea8736ef6c2790d2fb0dabc",
+    "dhash96": "da29b0ccc3595854"
+  },
+  {
+    "source": "87a093c3c8c2afc3",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14044685976_0064faed21.jpg",
+    "flickr_id": "14044685976",
+    "sha256": "87a093c3c8c2afc3d2f54c98e233da39ea75dd172c608c344526bc4db02d9596",
+    "dhash96": "c7477576dfc9d9c6"
+  },
+  {
+    "source": "28eae721b84f66ca",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14097745904_436c4ba1b4_n.jpg",
+    "flickr_id": "14097745904",
+    "sha256": "28eae721b84f66ca364a452a697cecfbeffa2aceb2fb6fd10cb4a7486a495157",
+    "dhash96": "bea72c5c8adae8ca"
+  },
+  {
+    "source": "15ee1f83ab6b4dc6",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/2785458179_9130812eef_m.jpg",
+    "flickr_id": "2785458179",
+    "sha256": "15ee1f83ab6b4dc676913e6c60b2f6364cf2538b2c87506681bec7a7675f46ab",
+    "dhash96": "f1f2e0ecccd4f4d4"
+  },
+  {
+    "source": "21acb0ea69c866eb",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/7055500907_dcf2bb50e0.jpg",
+    "flickr_id": "7055500907",
+    "sha256": "21acb0ea69c866ebb876fced7ef74eafa745433f6e384e06dcd9e57ab3860ba2",
+    "dhash96": "627291b0b8d2909c"
+  },
+  {
+    "source": "a91982440b59e3e1",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/17199496791_3caaf5e278_m.jpg",
+    "flickr_id": "17199496791",
+    "sha256": "a91982440b59e3e163eb91e167524684b86e65d4d005bcebec9a0238ab2ac3a8",
+    "dhash96": "8bd7de98a8bca6c7"
+  },
+  {
+    "source": "87cb5e589ab61fd8",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/5635348214_a4e2b19ffe.jpg",
+    "flickr_id": "5635348214",
+    "sha256": "87cb5e589ab61fd850e78ca1c1416b4aca849effea006e1479382ed55d0edb0b",
+    "dhash96": "20b1a5e5a7a74c48"
+  },
+  {
+    "source": "959af0fa07a07430",
+    "split": "train",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/6227136437_6117068599_m.jpg",
+    "flickr_id": "6227136437",
+    "sha256": "959af0fa07a0743066f6b86431910b14e8ee939f58473c5e6e6cf40ae63cc863",
+    "dhash96": "8e1f6327860d0d27"
+  },
+  {
+    "source": "dc28c4a738fbbd80",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4851353993_2cbbbd1040_n.jpg",
+    "flickr_id": "4851353993",
+    "sha256": "dc28c4a738fbbd803e2e63eb7972fdd9a8782734084cee9f451f04b618efa87b",
+    "dhash96": "38b8f8cccce8f0c7"
+  },
+  {
+    "source": "87a9c4c94ef1514b",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/14402451388_56545a374a_n.jpg",
+    "flickr_id": "14402451388",
+    "sha256": "87a9c4c94ef1514bb4672529a8014e2f78934a8d0df78d25e11638b1b91b6ce5",
+    "dhash96": "a8b27169606161e3"
+  },
+  {
+    "source": "5772d1e4acf5426f",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/5632774792_0fa33d17eb_n.jpg",
+    "flickr_id": "5632774792",
+    "sha256": "5772d1e4acf5426f9964d1ad61f4d974072763025855a2bc343405859a7bc485",
+    "dhash96": "c0f0e0e03630f1ea"
+  },
+  {
+    "source": "ed2679ffa9d9fa14",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4923279674_e7f8e70794_n.jpg",
+    "flickr_id": "4923279674",
+    "sha256": "ed2679ffa9d9fa14ac215abf407894fc5b421f69bf1622ab5cf863af92219f14",
+    "dhash96": "eae8ec8e968ef8f8"
+  },
+  {
+    "source": "8d9e0847dd750dbd",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/8932490012_cc08e690ba_n.jpg",
+    "flickr_id": "8932490012",
+    "sha256": "8d9e0847dd750dbd11ffbc98695cb88d9785d1438ce3f0114aa842c7acbead5d",
+    "dhash96": "8c9c9e9b80c0a02c"
+  },
+  {
+    "source": "ee75b37c1c5fcafa",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/5602738326_97121e007d_n.jpg",
+    "flickr_id": "5602738326",
+    "sha256": "ee75b37c1c5fcafa2fa78824b99c5b0b4aab0c374c84d71e01a3c6416a136a04",
+    "dhash96": "b2f16931f1e971b2"
+  },
+  {
+    "source": "0643ec6690c67a83",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/13491959645_2cd9df44d6_n.jpg",
+    "flickr_id": "13491959645",
+    "sha256": "0643ec6690c67a834710644e6a5878b0b8f62f84a38f99fce8ad5f41a60584d9",
+    "dhash96": "c0c040303030c0c0"
+  },
+  {
+    "source": "81d4f2850511c142",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4727955343_0bb23ac4ae.jpg",
+    "flickr_id": "4727955343",
+    "sha256": "81d4f2850511c142fafe458ca3034d49aaa96781f66d4b672e4a0a1b9c4ba1c0",
+    "dhash96": "e4e4c5c3a9393bb9"
+  },
+  {
+    "source": "876f9a146ed3503b",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/10770585085_4742b9dac3_n.jpg",
+    "flickr_id": "10770585085",
+    "sha256": "876f9a146ed3503b205fc8cdb12b74e46bbdf9fb4157c6f7d460e81a42e43650",
+    "dhash96": "3b307b7a73b23a72"
+  },
+  {
+    "source": "cba8b872842ff98b",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2498632196_e47a472d5a.jpg",
+    "flickr_id": "2498632196",
+    "sha256": "cba8b872842ff98bdb58fcc58ea2b46f133edf02b8d4387fc932d72ab4f1a264",
+    "dhash96": "c4e4f8c8ccece898"
+  },
+  {
+    "source": "6f955de71aa7f00e",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/14816364517_2423021484_m.jpg",
+    "flickr_id": "14816364517",
+    "sha256": "6f955de71aa7f00e7f6ec289bc0198c86468aafc363e9d482c5c83839e1cb3b7",
+    "dhash96": "76c8c8f0e9606042"
+  },
+  {
+    "source": "379faa60358b52d3",
+    "split": "validation",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/12701063955_4840594ea6_n.jpg",
+    "flickr_id": "12701063955",
+    "sha256": "379faa60358b52d32e47cb9480d23d7ce68ada98cb797b1f1cbb8caa14830c39",
+    "dhash96": "e391311105d9d3df"
+  },
+  {
+    "source": "6aadf8bda2639756",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/14335561523_f847f2f4f1.jpg",
+    "flickr_id": "14335561523",
+    "sha256": "6aadf8bda2639756062a95db1d853d6acfbaccf9b3b3d94e75d050d0178d5991",
+    "dhash96": "e00c0c0c0c0d8d58"
+  },
+  {
+    "source": "d8de97e7df488036",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/19599413676_fc9ee2640e.jpg",
+    "flickr_id": "19599413676",
+    "sha256": "d8de97e7df4880365f007652ce74d8ca88d958186c6919b3b72e02d5daff262e",
+    "dhash96": "c3e130da1c1e96f0"
+  },
+  {
+    "source": "ffff7f6342e49210",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/6954604340_d3223ed296_m.jpg",
+    "flickr_id": "6954604340",
+    "sha256": "ffff7f6342e49210856ae1770756d3a3937892a6b6c13073275b94052ffe8c20",
+    "dhash96": "f0e464b0b4909094"
+  },
+  {
+    "source": "f30e6f2349302e19",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/5643666851_dc3f42399d_m.jpg",
+    "flickr_id": "5643666851",
+    "sha256": "f30e6f2349302e19b627dd06c542786255b91d99d2eeb940351a545e3d1a1aa9",
+    "dhash96": "fff6fefef6f4f0f2"
+  },
+  {
+    "source": "9080bd7e673cc30b",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/9533964635_f38e6fa3c3.jpg",
+    "flickr_id": "9533964635",
+    "sha256": "9080bd7e673cc30b39aeec9604f088a7b857d464f59e74cab6595e3e9490e19d",
+    "dhash96": "8d9cfaf0e9a3e2c2"
+  },
+  {
+    "source": "9f9a20e78f9b8de4",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/4510350093_3700064215.jpg",
+    "flickr_id": "4510350093",
+    "sha256": "9f9a20e78f9b8de485e8662672fd32a5e56bf922e20f26c47090a52de71f62a5",
+    "dhash96": "89c1e02030e1c9c9"
+  },
+  {
+    "source": "ac341f3cc5343a88",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/4574102507_70039c8b28.jpg",
+    "flickr_id": "4574102507",
+    "sha256": "ac341f3cc5343a88d20728864bf76019fbbc4592ed8aa3f2e3d9f76eb8dd7882",
+    "dhash96": "020e2e9c9edf4f3d"
+  },
+  {
+    "source": "784d74446b7eca70",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/17388674711_6dca8a2e8b_n.jpg",
+    "flickr_id": "17388674711",
+    "sha256": "784d74446b7eca70b1cf9a858e6dc337a275678c2147a380eb8605f91c6b1ef9",
+    "dhash96": "c3e1e0b0a4a4b6b3"
+  },
+  {
+    "source": "611a430b8ac0a912",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/21657726011_2c94e341bc_n.jpg",
+    "flickr_id": "21657726011",
+    "sha256": "611a430b8ac0a912f5409369dd148aafa2733472a5fb05aad19f34462518ba06",
+    "dhash96": "78ec5e4e1f5a1614"
+  },
+  {
+    "source": "72e86cabb4d77d9d",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/141652526_2be95f21c3_n.jpg",
+    "flickr_id": "141652526",
+    "sha256": "72e86cabb4d77d9d44db1aa287af754e492ee8a76cb14b4d36956bbb09eb043f",
+    "dhash96": "1020a0909295f0b0"
+  },
+  {
+    "source": "bc3546a60d16a372",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/12094442595_297494dba4_m.jpg",
+    "flickr_id": "12094442595",
+    "sha256": "bc3546a60d16a372e3fd3ef8a2909409e599633cd02e876abd8c2aaa1fb63e2f",
+    "dhash96": "d0c0d09892d0f0f0"
+  },
+  {
+    "source": "c2bb7b01b2a081e8",
+    "split": "validation",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/19440910519_cb1162470e.jpg",
+    "flickr_id": "19440910519",
+    "sha256": "c2bb7b01b2a081e831e4806448ea349c936a3a3c7973657d4a4b6ab9eee89210",
+    "dhash96": "185dfdfaf1101031"
+  },
+  {
+    "source": "1b62d1dd49b5ee32",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/18563353954_b761d97155_m.jpg",
+    "flickr_id": "18563353954",
+    "sha256": "1b62d1dd49b5ee3252af43060ef1033867843168eec0666969d20e62f0f6112b",
+    "dhash96": "22546063633f773f"
+  },
+  {
+    "source": "3de865f13b5840cd",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3145692843_d46ba4703c.jpg",
+    "flickr_id": "3145692843",
+    "sha256": "3de865f13b5840cd99435b27adf76dfb5ef68afbaf1e2040b3ac20812dfb71a7",
+    "dhash96": "7e731b5f5b3f3d3d"
+  },
+  {
+    "source": "7527fb6521f59c72",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/6209630964_e8de48fe04_m.jpg",
+    "flickr_id": "6209630964",
+    "sha256": "7527fb6521f59c728d697162ccd26d61386357618404f2e6dc50c0d73971fca2",
+    "dhash96": "720ca6b29c8ff0f3"
+  },
+  {
+    "source": "fbcb131770aa2aa5",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/8742493689_fb852f0228_n.jpg",
+    "flickr_id": "8742493689",
+    "sha256": "fbcb131770aa2aa530b3592396f38faf681e1073793c8d1db79cb569fa46e9c5",
+    "dhash96": "c4cccc98f1f0b1b3"
+  },
+  {
+    "source": "5a09f629f6b69ddc",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5089363428_2c5a1272ea.jpg",
+    "flickr_id": "5089363428",
+    "sha256": "5a09f629f6b69ddc5717f337e3b2934af5b3f2977909e2e85ed66727b7b27a19",
+    "dhash96": "0f06e8e0b0c8e0f0"
+  },
+  {
+    "source": "bc980e385462dfb8",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3268459296_a7346c6b2c.jpg",
+    "flickr_id": "3268459296",
+    "sha256": "bc980e385462dfb814671af9508c12faaced3812807bde272d260a82e66c5093",
+    "dhash96": "c6d31b938989d183"
+  },
+  {
+    "source": "ca30b07c5c577f3e",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4588034197_e300b0872a_n.jpg",
+    "flickr_id": "4588034197",
+    "sha256": "ca30b07c5c577f3ed643a16199e1cef1672776da554e29d57c1027ff952d8223",
+    "dhash96": "3a1e3e3c2d312505"
+  },
+  {
+    "source": "27f2cd0afc91a1df",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/9369421752_db1ab2a6a4_m.jpg",
+    "flickr_id": "9369421752",
+    "sha256": "27f2cd0afc91a1df865835261fd0d505511dff8ff85b56596ac97ff03842a8df",
+    "dhash96": "d8de9eddcfcf3e3f"
+  },
+  {
+    "source": "f36934c65b10c5b7",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3742168238_d961937e68_n.jpg",
+    "flickr_id": "3742168238",
+    "sha256": "f36934c65b10c5b767e8461db899a3df1f52ef26032b6619eec8b2d01b772654",
+    "dhash96": "5c3161eec67c38b8"
+  },
+  {
+    "source": "362344f132dc5e12",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/9433167170_fa056d3175.jpg",
+    "flickr_id": "9433167170",
+    "sha256": "362344f132dc5e120508837c203b629f1ba42e25b349ec24c0ec25dadea1f4b0",
+    "dhash96": "930e476e70415163"
+  },
+  {
+    "source": "d279a67a82d9875b",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/16545641666_2781e542a0_m.jpg",
+    "flickr_id": "16545641666",
+    "sha256": "d279a67a82d9875be22b407c91028a45c10eb92b57949f998dba779576ae4ac5",
+    "dhash96": "9c870f1f2f0b0317"
+  },
+  {
+    "source": "54979463f87f98c9",
+    "split": "validation",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/6783408274_974796e92f.jpg",
+    "flickr_id": "6783408274",
+    "sha256": "54979463f87f98c9dbd5a73cad932e1d86046621a280b84c5637f3306811dcbd",
+    "dhash96": "fee787a7a7e3e7f7"
+  },
+  {
+    "source": "cbb95d1d6e81e4b7",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/7510285306_ba8f80c382_n.jpg",
+    "flickr_id": "7510285306",
+    "sha256": "cbb95d1d6e81e4b71b80c2e0e0837f6fc1c62c45287fdea73ebf706d9d0e7ca8",
+    "dhash96": "7104d684a5545193"
+  },
+  {
+    "source": "0b1a1c1978d3809b",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/864957037_c75373d1c5.jpg",
+    "flickr_id": "864957037",
+    "sha256": "0b1a1c1978d3809b5bee72b40118c80f43373ee03a52ffe43abb142968460341",
+    "dhash96": "b06ec6a631717335"
+  },
+  {
+    "source": "9c6fd840f54af31d",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4814106562_7c3564d2d9_n.jpg",
+    "flickr_id": "4814106562",
+    "sha256": "9c6fd840f54af31d182b70b49ca046300f2836e0ae24c4bc7aa408d9732fdf88",
+    "dhash96": "888ceee7617163f3"
+  },
+  {
+    "source": "530b92a536940eac",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/3798841385_38142ea3c6_n.jpg",
+    "flickr_id": "3798841385",
+    "sha256": "530b92a536940eacb622768b014202582b0b44a735a2b7ecc0d68dad5e4029e7",
+    "dhash96": "477670e6632386c6"
+  },
+  {
+    "source": "54beef2b5a80abdd",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4160805260_cf758daeae_n.jpg",
+    "flickr_id": "4160805260",
+    "sha256": "54beef2b5a80abddae905fffaa9926db442f918caacb8732a0b1f7b4b58d17cc",
+    "dhash96": "11a0a446b4d88d1d"
+  },
+  {
+    "source": "8a8f685506bdec9d",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/14955545254_324cd4ee75.jpg",
+    "flickr_id": "14955545254",
+    "sha256": "8a8f685506bdec9d4ef5b9abe70bf3cbd1dbd2c17232280f7fac83f6d2398b4f",
+    "dhash96": "88504e0e8ecee07c"
+  },
+  {
+    "source": "1d30b3f28183385f",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5967284308_85714d8cf7_m.jpg",
+    "flickr_id": "5967284308",
+    "sha256": "1d30b3f28183385f5002ffcdf1c45285c38d2433edb52bdb8dd0630543d6729f",
+    "dhash96": "2c3c98bc9c9c3c39"
+  },
+  {
+    "source": "35a02f1da5626c63",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5967283168_90dd4daf28_n.jpg",
+    "flickr_id": "5967283168",
+    "sha256": "35a02f1da5626c636932e349788e3f73890a11945bc1f9d98e6f466118acbadb",
+    "dhash96": "b0fa7040c0212366"
+  },
+  {
+    "source": "ba1d95d9eff86d7c",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4895719476_bd3b6bd6fd_n.jpg",
+    "flickr_id": "4895719476",
+    "sha256": "ba1d95d9eff86d7c0951d371bc97af873e20b3426d080909d3c93a370c8b17d8",
+    "dhash96": "7afd67e7e7e3e373"
+  },
+  {
+    "source": "01e1cda70e6bbebb",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/10386702973_e74a34c806_n.jpg",
+    "flickr_id": "10386702973",
+    "sha256": "01e1cda70e6bbebb81f0930f41ed12af1ece39b9a16c6a24fe015da520f6247d",
+    "dhash96": "db6736e7c4c4e0e1"
+  },
+  {
+    "source": "314266d9949eff93",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5979111025_3bcae48ae6_n.jpg",
+    "flickr_id": "5979111025",
+    "sha256": "314266d9949eff93b91b75269ed88d492fa28190512c6a479a30299a17e3c650",
+    "dhash96": "d1f1cecec6ecb82f"
+  },
+  {
+    "source": "9e1dc051dc6d5ed3",
+    "split": "validation",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9485002920_59af6f4cac.jpg",
+    "flickr_id": "9485002920",
+    "sha256": "9e1dc051dc6d5ed31ad1180860aa41889b9dec68534e87c31398300cb1ed875f",
+    "dhash96": "00cad870308323e3"
+  },
+  {
+    "source": "2d04c447625bc27e",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/7205698252_b972087cc2.jpg",
+    "flickr_id": "7205698252",
+    "sha256": "2d04c447625bc27e855df23e390536e7487095575be847f8fd046d6654322b83",
+    "dhash96": "90000290cccca829"
+  },
+  {
+    "source": "b2c2d27a0ed7d238",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/2399982682_16929d1f6d_n.jpg",
+    "flickr_id": "2399982682",
+    "sha256": "b2c2d27a0ed7d2380cc2abe8599216494b2d34d31af58a21ffeb0767296624f9",
+    "dhash96": "d0e0b09c1c5676fd"
+  },
+  {
+    "source": "a9f39d0050d47d08",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/16169741783_deeab1a679_m.jpg",
+    "flickr_id": "16169741783",
+    "sha256": "a9f39d0050d47d082b178f12253310cfcdf54770047bc215b4ff43b644af1d7d",
+    "dhash96": "e3c3cf6f2f2ffbfc"
+  },
+  {
+    "source": "8553afad85f23ac9",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/155097272_70feb13184.jpg",
+    "flickr_id": "155097272",
+    "sha256": "8553afad85f23ac9985682adc0ba5d0d9d93a8f8d0b3c382e27dc0814306f032",
+    "dhash96": "e8628d19219f1e03"
+  },
+  {
+    "source": "fcbee972d4400084",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8601596054_33e40c2a7a.jpg",
+    "flickr_id": "8601596054",
+    "sha256": "fcbee972d44000841d1c92b3b93ca634406f3e65764987cf3f1f863c1bcfbc46",
+    "dhash96": "570cacb222666033"
+  },
+  {
+    "source": "c1ac8385693514bd",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8659691170_09db83d023.jpg",
+    "flickr_id": "8659691170",
+    "sha256": "c1ac8385693514bd051cae89856d56d7c01796dacb5dc97925149fdb4725b0e6",
+    "dhash96": "171eecf870f07070"
+  },
+  {
+    "source": "5b880bfd493a36a3",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/3449794006_8c289840aa.jpg",
+    "flickr_id": "3449794006",
+    "sha256": "5b880bfd493a36a3def5840c2347d5f584e31f69aa342d122983d1a8019b7903",
+    "dhash96": "cccccc383c356533"
+  },
+  {
+    "source": "0e72eff38cdcc0c9",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/16751015081_af2ef77c9a_n.jpg",
+    "flickr_id": "16751015081",
+    "sha256": "0e72eff38cdcc0c9b95e39a8c0d88bf8c7d0a09720b81d88313f01f927b52be2",
+    "dhash96": "08181c9cc5470f07"
+  },
+  {
+    "source": "4260ddc7d1c18d90",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/5730908127_da871df0f8.jpg",
+    "flickr_id": "5730908127",
+    "sha256": "4260ddc7d1c18d90c12266aab24ae45ff1cc75bb4d86a8e79be2e567bb9a871e",
+    "dhash96": "1830d3c3c3f3515c"
+  },
+  {
+    "source": "cf763607565b62c2",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13471563274_471fc1db33_m.jpg",
+    "flickr_id": "13471563274",
+    "sha256": "cf763607565b62c2989021a65098bbe0d1aa71bf302cd991523c95174ef558ce",
+    "dhash96": "7f5ff84cda662468"
+  },
+  {
+    "source": "7ecc9d0cc7d62c0c",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/7266196114_c2a736a15a_m.jpg",
+    "flickr_id": "7266196114",
+    "sha256": "7ecc9d0cc7d62c0c15e644c4a30fd341d8c28231a0ac47f5ba8f0a3367150983",
+    "dhash96": "cdd4ec64c4aca8d0"
+  },
+  {
+    "source": "c3f0c5b6ec7e4068",
+    "split": "validation",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14087326141_1906d5a373_n.jpg",
+    "flickr_id": "14087326141",
+    "sha256": "c3f0c5b6ec7e4068260215bb269ecbf96e470b745fd2b6eecf77e6cdd9d020b1",
+    "dhash96": "8d89a7d8d4d236b2"
+  },
+  {
+    "source": "851b3f10b477eebe",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/9350942387_5b1d043c26_n.jpg",
+    "flickr_id": "9350942387",
+    "sha256": "851b3f10b477eebee631526910e4e37499952e8fc71c7f2652d6e5198a24e706",
+    "dhash96": "2ce0a4e2fcc1c8d8"
+  },
+  {
+    "source": "e77f34cafa7fb40b",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/11124324295_503f3a0804.jpg",
+    "flickr_id": "11124324295",
+    "sha256": "e77f34cafa7fb40b07eda7481f03455d61dc43383fa1c81c8e2db26a76d031fe",
+    "dhash96": "75cec99b8565f949"
+  },
+  {
+    "source": "a1ecafa57dc8bd36",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/18400014056_2e4c601ed5.jpg",
+    "flickr_id": "18400014056",
+    "sha256": "a1ecafa57dc8bd36e12f572eb142f1464fbdfc574796419ec5a9edf57a3e3f8b",
+    "dhash96": "d3b23a1686869cb8"
+  },
+  {
+    "source": "07d471c568b567df",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/14591326135_930703dbed_m.jpg",
+    "flickr_id": "14591326135",
+    "sha256": "07d471c568b567df1e679587926e4e9a1fd15c63adbc3c1d6fea0790123b497a",
+    "dhash96": "158480f0c8889193"
+  },
+  {
+    "source": "b5cc323f0b8422dd",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/5110109540_beed4ed162_m.jpg",
+    "flickr_id": "5110109540",
+    "sha256": "b5cc323f0b8422dd8285f91206ee7815ea6b596a9bc431887668acf7ec47585d",
+    "dhash96": "c0c0889af6e6e6ec"
+  },
+  {
+    "source": "f833ff47592fa5c2",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/5087720485_c0914fb623.jpg",
+    "flickr_id": "5087720485",
+    "sha256": "f833ff47592fa5c28197e01e5b826cb8f1d5d9f0a23f9afce09ecec0664ac384",
+    "dhash96": "f8f8f0e8ccc8980c"
+  },
+  {
+    "source": "2e7c25de670f161b",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/5626784099_b36dd3fb11_n.jpg",
+    "flickr_id": "5626784099",
+    "sha256": "2e7c25de670f161bb11a84a2424e5431e1fcccad431b79d88676b51e216f19bc",
+    "dhash96": "606070dcdccce071"
+  },
+  {
+    "source": "a0631af63c815eed",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/506493250_e9ca42fe3d.jpg",
+    "flickr_id": "506493250",
+    "sha256": "a0631af63c815eeda1b66e95d999eb088b6753050299fc7bcb7aa99f0249411a",
+    "dhash96": "0000a1cac240ccdc"
+  },
+  {
+    "source": "5bd247f3739f64fd",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/16360180712_b72695928c_n.jpg",
+    "flickr_id": "16360180712",
+    "sha256": "5bd247f3739f64fd0603021faaaf809354f1b1013530bf577514a0b7a38e4351",
+    "dhash96": "486830f168f0a3a2"
+  },
+  {
+    "source": "2a4e8f21878e12e1",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4511693548_20f9bd2b9c_m.jpg",
+    "flickr_id": "4511693548",
+    "sha256": "2a4e8f21878e12e1b905ace570d820352055e7ec62264bdda9893c04bbd10b5e",
+    "dhash96": "58f0ecccc4c8e060"
+  },
+  {
+    "source": "30a3e916cf855cec",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/16492248512_61a57dfec1_m.jpg",
+    "flickr_id": "16492248512",
+    "sha256": "30a3e916cf855cec1cb0da9b85e33689c1086798c922fd28ccb2672ea9cf3ac8",
+    "dhash96": "00c6c9d1f8f85899"
+  },
+  {
+    "source": "a827cd1e06ff92be",
+    "split": "test",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/9611923744_013b29e4da_n.jpg",
+    "flickr_id": "9611923744",
+    "sha256": "a827cd1e06ff92be21c381c6ce31c1482049e88a4876e3e98e1b432dfab17adb",
+    "dhash96": "9c78f87068617958"
+  },
+  {
+    "source": "c042012f0a076de5",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3297108443_0393d04dfc_m.jpg",
+    "flickr_id": "3297108443",
+    "sha256": "c042012f0a076de5723586e21f1f79e29a956cef93ea33418bc6a5e174eb8e52",
+    "dhash96": "00647c7464e470f0"
+  },
+  {
+    "source": "11be51a72d1084be",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2542908888_25a1c78ff0.jpg",
+    "flickr_id": "2542908888",
+    "sha256": "11be51a72d1084becb40bf078ed3cbc68c430f9357149588f44f0194eaebf844",
+    "dhash96": "fc3c676362666464"
+  },
+  {
+    "source": "3126d2102c0a1b97",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2480853696_aacdbb5324.jpg",
+    "flickr_id": "2480853696",
+    "sha256": "3126d2102c0a1b97fbefdc7f79e4cde2516cfc2b4c25e581969a3d6352078be0",
+    "dhash96": "070f1a9c1c1e1e90"
+  },
+  {
+    "source": "b13e57d8ff3b41b3",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8475758_4c861ab268_m.jpg",
+    "flickr_id": "8475758",
+    "sha256": "b13e57d8ff3b41b386dbb75e9933397b4c629bb7a3421397b5de762849dd4b34",
+    "dhash96": "bec64c7fda781c1c"
+  },
+  {
+    "source": "acc353a36515f5be",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/6495802659_98b57e0cca_m.jpg",
+    "flickr_id": "6495802659",
+    "sha256": "acc353a36515f5bea104b2ff92515a08acbed2dc4c9d155ef44099de5efc1bd4",
+    "dhash96": "e3e0b2b3726b97da"
+  },
+  {
+    "source": "93a5cdf8f7b4eb50",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/14003401241_543535b385.jpg",
+    "flickr_id": "14003401241",
+    "sha256": "93a5cdf8f7b4eb507eae12a5c8f6b0e3ed65dfc06f52a8e3994740355e2371cf",
+    "dhash96": "09180e03e2fb5939"
+  },
+  {
+    "source": "c4f38fc042152e52",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/14278605962_d3cce5522f.jpg",
+    "flickr_id": "14278605962",
+    "sha256": "c4f38fc042152e525bf6cd5d692e027811daa13f4bdfa0ef28c5dff7307e2433",
+    "dhash96": "6f4bce0616256166"
+  },
+  {
+    "source": "4510f88b26345c58",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3844111216_742ea491a0.jpg",
+    "flickr_id": "3844111216",
+    "sha256": "4510f88b26345c586032d321c8000b13fd3c65a0e25187987016abdc463bfbb6",
+    "dhash96": "c0c0b9cbc6e6e2f4"
+  },
+  {
+    "source": "e73215b2ea0712dc",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/14070463051_86ab57ab36.jpg",
+    "flickr_id": "14070463051",
+    "sha256": "e73215b2ea0712dc0cd6ebb49932832f33725e066d42a47046b98aaa40a6cfa0",
+    "dhash96": "1e7e2e3e3126d7c4"
+  },
+  {
+    "source": "efe095661265feef",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2479491210_98e41c4e7d_m.jpg",
+    "flickr_id": "2479491210",
+    "sha256": "efe095661265feefd91db53597fd0cc7aa49d20381d172ce3ec3374b057d59e5",
+    "dhash96": "3070607090d0d0f0"
+  },
+  {
+    "source": "f8e13e1724088a92",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/13386618495_3df1f1330d.jpg",
+    "flickr_id": "13386618495",
+    "sha256": "f8e13e1724088a92d95bec9060256d202fb0fbfb0ef7e029631a1b12aca46afe",
+    "dhash96": "d0d292e1e8686cd8"
+  },
+  {
+    "source": "2ef0d1391a4fec4b",
+    "split": "test",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/4610125337_50798408b8_m.jpg",
+    "flickr_id": "4610125337",
+    "sha256": "2ef0d1391a4fec4b9601a466363c2a666557ee5b697c9a2fe12e71b19e989c01",
+    "dhash96": "e9687064e8ecfcf0"
+  },
+  {
+    "source": "19cd09ff48d866a6",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/14687731322_5613f76353.jpg",
+    "flickr_id": "14687731322",
+    "sha256": "19cd09ff48d866a617ccf7f75f8a76026d24e6a3a074f2466a52a1d7d4ab52d5",
+    "dhash96": "2773f1e8b4f96a62"
+  },
+  {
+    "source": "7b1b5a68d9418684",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/14166797345_d2ab9da518.jpg",
+    "flickr_id": "14166797345",
+    "sha256": "7b1b5a68d941868473626db62e8e7adf3d4a21a0d6982ce9a96ba11b66a3d21c",
+    "dhash96": "0212182e262c686c"
+  },
+  {
+    "source": "2eb6719a09075706",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/6803363808_9f9ce98186_m.jpg",
+    "flickr_id": "6803363808",
+    "sha256": "2eb6719a0907570673b71f3b620053eb5d9c163dca7e550337114559486cc823",
+    "dhash96": "9d0c0c3c78f1a3a3"
+  },
+  {
+    "source": "03d3e85fb6722f7d",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/145862135_ab710de93c_n.jpg",
+    "flickr_id": "145862135",
+    "sha256": "03d3e85fb6722f7ddfab154ae88ec509758883facfc0e3b788aef7a20b7146c4",
+    "dhash96": "a8a5ad5dcdb133b1"
+  },
+  {
+    "source": "b09da61daac58a8d",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/8949720453_66e8304c30.jpg",
+    "flickr_id": "8949720453",
+    "sha256": "b09da61daac58a8da03fdeb38207d6b7c11a434b9d5970a1e09e0c26af7c8f0a",
+    "dhash96": "c1c80c2c3c351a0e"
+  },
+  {
+    "source": "a7c8edb3fe2636d6",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/2059172936_032ffc12aa.jpg",
+    "flickr_id": "2059172936",
+    "sha256": "a7c8edb3fe2636d62f69ba7aebd5dedc71f12141a816c5609743c7dfa7f867a7",
+    "dhash96": "179b1d8cc448c127"
+  },
+  {
+    "source": "7a0db6c1b0c0eee4",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4279989256_9a48c0d194_n.jpg",
+    "flickr_id": "4279989256",
+    "sha256": "7a0db6c1b0c0eee49450048bd8834167e1922bf2376237a8c80b81d88ef26447",
+    "dhash96": "400602081811090c"
+  },
+  {
+    "source": "e268e1e724e7ddd3",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/16666836810_216f50e9c3_m.jpg",
+    "flickr_id": "16666836810",
+    "sha256": "e268e1e724e7ddd37c7e3bcaf6cbbef2af66e1f527b0a7c3f7b861a0a72292c6",
+    "dhash96": "2161634949293979"
+  },
+  {
+    "source": "8b1ef5d5172d5dd0",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/3664842094_5fd60ee26b.jpg",
+    "flickr_id": "3664842094",
+    "sha256": "8b1ef5d5172d5dd0a6e840d5807c843c5b8dd537a8bdc85f37cbbcbebde574f3",
+    "dhash96": "f1f2f28e8fe86090"
+  },
+  {
+    "source": "de0dffb8f41d8a5f",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/21413573151_e681c6a97a.jpg",
+    "flickr_id": "21413573151",
+    "sha256": "de0dffb8f41d8a5faebe68792acccc4e57ba6723543acd28a9bffb4d4b8c89c3",
+    "dhash96": "c75a303671b091b0"
+  },
+  {
+    "source": "40a36d01b21601a8",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4608559939_3487bf3b62_n.jpg",
+    "flickr_id": "4608559939",
+    "sha256": "40a36d01b21601a85e3ebc9746063c1068d64bae57bf97ffce36c815e1be1ba2",
+    "dhash96": "3878ecccd0e0e060"
+  },
+  {
+    "source": "14297c67dfdd111f",
+    "split": "test",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/8692051081_dffa8709e7_m.jpg",
+    "flickr_id": "8692051081",
+    "sha256": "14297c67dfdd111fb6fbc4d3dcc304435b75f6e29ffcece98e4dc77d67afa2da",
+    "dhash96": "0ad296dc9c9cc087"
+  },
+  {
+    "source": "e94cbab50bbec30e",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/15493195788_60530f2398_m.jpg",
+    "flickr_id": "15493195788",
+    "sha256": "e94cbab50bbec30efce7825e34fb3063cd19fbb237916c44a0bc596c1306bd60",
+    "dhash96": "f0f0f0f0a880f0a0"
+  },
+  {
+    "source": "f0977999fbc6770f",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5979111555_61b400c070_n.jpg",
+    "flickr_id": "5979111555",
+    "sha256": "f0977999fbc6770f7b3c3cc0bbe574e4374706a99541c66af02cd75d23587731",
+    "dhash96": "0f0f392d2d330727"
+  },
+  {
+    "source": "3750daa46eb76cf0",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5994586159_1dd99d66b4_n.jpg",
+    "flickr_id": "5994586159",
+    "sha256": "3750daa46eb76cf0c6d60f8248e70a864c9fc64b94dfe4b59292f17a8b1f1aea",
+    "dhash96": "f1e07070181a33b1"
+  },
+  {
+    "source": "9ef8c16e89839dbb",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/20753711039_0b11d24b50_n.jpg",
+    "flickr_id": "20753711039",
+    "sha256": "9ef8c16e89839dbb0734f916553eece2a4e0151c55b45313e0c0939c3c2f4ae8",
+    "dhash96": "c8cbd7af65613129"
+  },
+  {
+    "source": "e8ecb52ce590bd3c",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/14646282112_447cc7d1f9.jpg",
+    "flickr_id": "14646282112",
+    "sha256": "e8ecb52ce590bd3c32d31843c81e37f2e692a58b492ff85155274dabe2a76f6c",
+    "dhash96": "f0f0f0e4e7c74e0c"
+  },
+  {
+    "source": "36c560b6e3e71a74",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/15191613243_82ee8e0fe8.jpg",
+    "flickr_id": "15191613243",
+    "sha256": "36c560b6e3e71a742fc0cf0542d0afb61b136a2ef9f481297f0a17501e0eb4be",
+    "dhash96": "e2ccccdcc6948496"
+  },
+  {
+    "source": "1cfadd768799b4c7",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/15839183375_49bf4f75e8_m.jpg",
+    "flickr_id": "15839183375",
+    "sha256": "1cfadd768799b4c7491c5b5a142c93071708a11f24895c74d86c3862e0059ea5",
+    "dhash96": "58108c050d0f86c6"
+  },
+  {
+    "source": "6e8de00286aed416",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/193874852_fb633d8d00_n.jpg",
+    "flickr_id": "193874852",
+    "sha256": "6e8de00286aed4161ca32f869bc352ba770d39288b342eff4e931dd65f29ed70",
+    "dhash96": "bcf070faf4e545c5"
+  },
+  {
+    "source": "7cb83e752606b814",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/10862313945_e8ed9202d9_m.jpg",
+    "flickr_id": "10862313945",
+    "sha256": "7cb83e752606b814cfe83016744a11455cadb41c1708679f1443908155ec90ef",
+    "dhash96": "0e1707868c8c0c0c"
+  },
+  {
+    "source": "25f4c40cf4be39d6",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4933822422_4f54fc7cc8.jpg",
+    "flickr_id": "4933822422",
+    "sha256": "25f4c40cf4be39d66cbce5042fa5e785caec0a07c9f88f2675a5b6070bd6c7ea",
+    "dhash96": "8112b416d6e6e7e7"
+  },
+  {
+    "source": "f3fbfc4659a45e9f",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/20156280765_a6baea3176.jpg",
+    "flickr_id": "20156280765",
+    "sha256": "f3fbfc4659a45e9ffbda351c0045258c8ccb3f18ec0e12dad9cc5c9696516bb5",
+    "dhash96": "e0c00606c4e1a9f9"
+  },
+  {
+    "source": "9b43de58918e569d",
+    "split": "test",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/6140661443_bb48344226.jpg",
+    "flickr_id": "6140661443",
+    "sha256": "9b43de58918e569d170115b0c1b79b00a00a5399263f150780a1d12fc61b7bab",
+    "dhash96": "03c261a9495ac673"
+  },
+  {
+    "source": "d7ced31f81790d7f",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8484905084_6a18c62b13_m.jpg",
+    "flickr_id": "8484905084",
+    "sha256": "d7ced31f81790d7f528fc57c00de5a87bed7fa4abba9f86a73c8be8934709db6",
+    "dhash96": "40c0c080d0d0a0c0"
+  },
+  {
+    "source": "07e18513f915dbee",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14674071872_2df55466d5_m.jpg",
+    "flickr_id": "14674071872",
+    "sha256": "07e18513f915dbee3ef8d634780ddf2052b5137adc3b59ddc71cfad817e52a02",
+    "dhash96": "c82323834f0f0e8c"
+  },
+  {
+    "source": "555bdad68a4e69ea",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/2426849837_baefd9a518_n.jpg",
+    "flickr_id": "2426849837",
+    "sha256": "555bdad68a4e69eae6e571a6f1b789d008c704e911a36111b774f718448d57a2",
+    "dhash96": "858716329b8ac3c3"
+  },
+  {
+    "source": "39d4c6f54392842e",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/4520577328_a94c11e806_n.jpg",
+    "flickr_id": "4520577328",
+    "sha256": "39d4c6f54392842ec642461a8ab52798e3cae54cd036bb65cdf0ae6196741954",
+    "dhash96": "a56563b2bc98bc84"
+  },
+  {
+    "source": "4350a5d6af5dc3af",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13562266594_69b807f90c.jpg",
+    "flickr_id": "13562266594",
+    "sha256": "4350a5d6af5dc3afde286b2fa4a42856ec0c2bd2f659de77de09654fc13a3046",
+    "dhash96": "da4c566dd455aa8a"
+  },
+  {
+    "source": "cd4d575e934bab6f",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/10094729603_eeca3f2cb6.jpg",
+    "flickr_id": "10094729603",
+    "sha256": "cd4d575e934bab6f070c81166f408d33ff22a499111d0dc93a8cbed98f7c4721",
+    "dhash96": "985e7fe5e4cd8636"
+  },
+  {
+    "source": "e4620d6cb5c1971c",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/113291410_1bdc718ed8_n.jpg",
+    "flickr_id": "113291410",
+    "sha256": "e4620d6cb5c1971c83bc94816b9b79ca12ac72af0a557cd4829587fa5cbf9367",
+    "dhash96": "493c3ea1b3db9a9c"
+  },
+  {
+    "source": "75f42e7f0c556366",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14067778605_0285b7cc3a.jpg",
+    "flickr_id": "14067778605",
+    "sha256": "75f42e7f0c5563661729723ed325ddd34a013eceafe04df387a60fd121c8eece",
+    "dhash96": "f1676f575db4ac39"
+  },
+  {
+    "source": "765cead5f2daa77d",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8668974855_8389ecbdca_m.jpg",
+    "flickr_id": "8668974855",
+    "sha256": "765cead5f2daa77d4ffeda1bd9c280d38765b4b518d9b9f44ed68f5745710084",
+    "dhash96": "69cd145345353d2f"
+  },
+  {
+    "source": "f6ae5e36f287adb6",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/503770507_f397245a6a.jpg",
+    "flickr_id": "503770507",
+    "sha256": "f6ae5e36f287adb6ecca7ab9042a47271c00157eafeca38c2cdf4b0bd6c68da7",
+    "dhash96": "58c8f1b1c45b1d1a"
+  },
+  {
+    "source": "69243a8a268941cc",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/107693873_86021ac4ea_n.jpg",
+    "flickr_id": "107693873",
+    "sha256": "69243a8a268941ccbf9394d2f71a7d7bec3e7cb3889137670ad851f803bc82e0",
+    "dhash96": "38756ccccee8ca2d"
+  },
+  {
+    "source": "6d49347b8a9a6e19",
+    "split": "test",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8713398614_88202e452e_n.jpg",
+    "flickr_id": "8713398614",
+    "sha256": "6d49347b8a9a6e1936a1576490c219756d7d810eb7012c5a8b3ecbfeb31a9b63",
+    "dhash96": "fef16aaae2d29898"
+  },
+  {
+    "source": "01e35c21d2b4c542",
+    "split": "shift",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/14219214466_3ca6104eae_m.jpg",
+    "flickr_id": "14219214466",
+    "sha256": "01e35c21d2b4c542a58b5658a82a71dd6b003c5223530b2c8ce562e76903c243",
+    "dhash96": "4c0c0f0e0e09c8c8"
+  },
+  {
+    "source": "3039ea658fcfe25b",
+    "split": "shift",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/14613443462_d4ed356201.jpg",
+    "flickr_id": "14613443462",
+    "sha256": "3039ea658fcfe25b8dff16c25183595d787b9ebfd70583765bbab006c5a7710c",
+    "dhash96": "0df8f0eee6e0e038"
+  },
+  {
+    "source": "65f599c0e42d043a",
+    "split": "shift",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/4268817944_cdbdb226ae.jpg",
+    "flickr_id": "4268817944",
+    "sha256": "65f599c0e42d043acb5840a9aa506a85eb47e906bf56905cd747d4208c455ff3",
+    "dhash96": "76f0f886cc3cb898"
+  },
+  {
+    "source": "f90d9b3f0da3a020",
+    "split": "shift",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/2635314490_e12d3b0f36_m.jpg",
+    "flickr_id": "2635314490",
+    "sha256": "f90d9b3f0da3a0203285374ed12b368463807a61e9b623ca937bbffae5bd6d1d",
+    "dhash96": "ffe7ab478787c6e1"
+  },
+  {
+    "source": "2cb160c6a93a9e73",
+    "split": "shift",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/8882282142_9be2524d38_m.jpg",
+    "flickr_id": "8882282142",
+    "sha256": "2cb160c6a93a9e7302424cc7a4e7a720a66733ff2b9b2882c8ff394a3eaf1f98",
+    "dhash96": "5878e8c0c1e0c0c0"
+  },
+  {
+    "source": "c458451d809e33d2",
+    "split": "shift",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/6299910262_336309ffa5_n.jpg",
+    "flickr_id": "6299910262",
+    "sha256": "c458451d809e33d26d12b9a107799888dde18f3289fa78da6a9432271f922431",
+    "dhash96": "0602c2e622010307"
+  },
+  {
+    "source": "8caae4d693ede5a8",
+    "split": "shift",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/437859108_173fb33c98.jpg",
+    "flickr_id": "437859108",
+    "sha256": "8caae4d693ede5a8bbae538f006f5a6bb8956df3b79fb98c0a1924aa8c5a1872",
+    "dhash96": "d53c1ccfc6cedbb9"
+  },
+  {
+    "source": "bc3002d93d9049a4",
+    "split": "shift",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/7199968650_72afc16d31_m.jpg",
+    "flickr_id": "7199968650",
+    "sha256": "bc3002d93d9049a4890cde7ccfe8856b5a537ff673a8502045f76997c3d5f634",
+    "dhash96": "38fcf4e4fc7a3a58"
+  },
+  {
+    "source": "94321ba3c8cd3dd9",
+    "split": "shift",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/9120905231_329598304e.jpg",
+    "flickr_id": "9120905231",
+    "sha256": "94321ba3c8cd3dd936a0cdb31e6f6e76eb6254fbfc9421d2f7e4118ae54742f9",
+    "dhash96": "16523799acaccccb"
+  },
+  {
+    "source": "1c7703c58e691066",
+    "split": "shift",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/5512287917_9f5d3f0f98_n.jpg",
+    "flickr_id": "5512287917",
+    "sha256": "1c7703c58e6910668616cefb46121ec64f8f2664d0f5296b9e756ef3f893ce0b",
+    "dhash96": "868f646874707470"
+  },
+  {
+    "source": "c38d7224bbc03387",
+    "split": "shift",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/3463313493_9497aa47e5_n.jpg",
+    "flickr_id": "3463313493",
+    "sha256": "c38d7224bbc03387a5167fd3df6b05c5ee6119a2fdb448c56599efb2f9ab5c84",
+    "dhash96": "2333fee8e02539b6"
+  },
+  {
+    "source": "5cbb8289faf74919",
+    "split": "shift",
+    "category": "daisy",
+    "archive_member": "flower_photos/daisy/8719756744_34a5a83976_n.jpg",
+    "flickr_id": "8719756744",
+    "sha256": "5cbb8289faf74919ab60afd98b9d669ec29a60c7c7b5518fae6c454e4168f02b",
+    "dhash96": "b731606063a3a3d1"
+  },
+  {
+    "source": "1a4cb6fbf0514a3d",
+    "split": "shift",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/129019877_8eea2978ca_m.jpg",
+    "flickr_id": "129019877",
+    "sha256": "1a4cb6fbf0514a3ddedd97f478b16104793cc2fb124152dfda2cb86de08c5b9f",
+    "dhash96": "292da4a3e529bd17"
+  },
+  {
+    "source": "ab9fd8688bfe05de",
+    "split": "shift",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2472641499_cbe617a93d.jpg",
+    "flickr_id": "2472641499",
+    "sha256": "ab9fd8688bfe05de33b7da5e9e0f35b9fd7d4f95be431ec3e62a2c644f3d06d4",
+    "dhash96": "0000408080842431"
+  },
+  {
+    "source": "7387511284d5b762",
+    "split": "shift",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8691437509_9ac8441db7_n.jpg",
+    "flickr_id": "8691437509",
+    "sha256": "7387511284d5b76266c171e7e481755cd785096d8c6b4109bb75ce7e1cf358ff",
+    "dhash96": "66cf07070f3ef9f3"
+  },
+  {
+    "source": "9141d1d21092476b",
+    "split": "shift",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/13290033_ebd7c7abba_n.jpg",
+    "flickr_id": "13290033",
+    "sha256": "9141d1d21092476bdf67858270ec295760e1e393a3320cab487b12cc0d7b852d",
+    "dhash96": "f0f9f4e474797a51"
+  },
+  {
+    "source": "83ce0d113670b272",
+    "split": "shift",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/7218569994_de7045c0c0.jpg",
+    "flickr_id": "7218569994",
+    "sha256": "83ce0d113670b272cf1e4adc365a1ecb15df6f4d058cd11f32b1e65cc2f6ac6b",
+    "dhash96": "f4f0c006e2e3e0e9"
+  },
+  {
+    "source": "ad532e83abed7fe8",
+    "split": "shift",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/854593001_c57939125f_n.jpg",
+    "flickr_id": "854593001",
+    "sha256": "ad532e83abed7fe8211a3075e0f0376fce0672b08696655ae9077b45197a5a57",
+    "dhash96": "771f1b391b1b7ffb"
+  },
+  {
+    "source": "7e0760900b4845f1",
+    "split": "shift",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/459633569_5ddf6bc116_m.jpg",
+    "flickr_id": "459633569",
+    "sha256": "7e0760900b4845f12e9d3c95c35118fc7782c195e1d2d112e8f93320271d04ef",
+    "dhash96": "0020303020206070"
+  },
+  {
+    "source": "8b63f99119e58661",
+    "split": "shift",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8717161615_4c1e403083.jpg",
+    "flickr_id": "8717161615",
+    "sha256": "8b63f99119e586614949448a7c56754e3dc2b54726a06509f77b55d04fab57d9",
+    "dhash96": "870bc1e9a3a67399"
+  },
+  {
+    "source": "a3abc4403ea2be90",
+    "split": "shift",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/8989067485_aab399460b_n.jpg",
+    "flickr_id": "8989067485",
+    "sha256": "a3abc4403ea2be90527934484c41abe5c931b9b87edd245b3ccc73f02722e91a",
+    "dhash96": "f7f3e1ccce8ece8c"
+  },
+  {
+    "source": "5563c6b79e18edba",
+    "split": "shift",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3580443099_9a6902ebd8_n.jpg",
+    "flickr_id": "3580443099",
+    "sha256": "5563c6b79e18edba83856f1b0e1bb79bd805dbdfe15ecf63dc30b8b97fc63860",
+    "dhash96": "c6f2e8e0d0d18ac9"
+  },
+  {
+    "source": "5bc8fbb639150b2a",
+    "split": "shift",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/3496258301_ca5f168306.jpg",
+    "flickr_id": "3496258301",
+    "sha256": "5bc8fbb639150b2a259c9c1bee14dc38b5728220fafd6fa76bf0fdfd94a1dbb4",
+    "dhash96": "80c0c6c6c091b1a1"
+  },
+  {
+    "source": "7194231a99d49ad8",
+    "split": "shift",
+    "category": "dandelion",
+    "archive_member": "flower_photos/dandelion/2780702427_312333ef33.jpg",
+    "flickr_id": "2780702427",
+    "sha256": "7194231a99d49ad8d3594729b39c9a1f45385ba69c28ffac6e45b3f5615793cc",
+    "dhash96": "e0f0981c3c1880c0"
+  },
+  {
+    "source": "fa760436334c46d0",
+    "split": "shift",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/2183357362_4b4da4b6b5.jpg",
+    "flickr_id": "2183357362",
+    "sha256": "fa760436334c46d0cae942f1308d50bdf1ac64b7c7813e6e59bac221e8b221cf",
+    "dhash96": "3337b67ab295840c"
+  },
+  {
+    "source": "eda468327cae1efd",
+    "split": "shift",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/7186509956_c37c02fb43_n.jpg",
+    "flickr_id": "7186509956",
+    "sha256": "eda468327cae1efd86946b434f1de0438ee95df6452a93e77ee5f4ada907cb01",
+    "dhash96": "c4c498484ac6eec6"
+  },
+  {
+    "source": "3a43d32da6040cc6",
+    "split": "shift",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5537794501_a0767743fd_n.jpg",
+    "flickr_id": "5537794501",
+    "sha256": "3a43d32da6040cc68a3eb474c4a8765a271b1a0ecf9d730b4397c5ef082c9946",
+    "dhash96": "cc6d7c3ca6aefc66"
+  },
+  {
+    "source": "a69b67ab9947d73b",
+    "split": "shift",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/1645761726_2b1be95472.jpg",
+    "flickr_id": "1645761726",
+    "sha256": "a69b67ab9947d73bcc8a4bd7802f68a8e0ff3899ab1ef7b929f5546fc613c2b4",
+    "dhash96": "73f0d064637270f0"
+  },
+  {
+    "source": "85d633efe5cfaa36",
+    "split": "shift",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/14172324538_2147808483_n.jpg",
+    "flickr_id": "14172324538",
+    "sha256": "85d633efe5cfaa36b9ef6110f10305a14d1851742817ca6fa6504acfc1067d5c",
+    "dhash96": "20e0c0cacecec787"
+  },
+  {
+    "source": "fe2ad38f1a63c358",
+    "split": "shift",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/2332478138_28f1d586e4_n.jpg",
+    "flickr_id": "2332478138",
+    "sha256": "fe2ad38f1a63c358f435bc1b71edf3680078a2916580c959a9d40496b9c4ba7e",
+    "dhash96": "5a5b48481d99193c"
+  },
+  {
+    "source": "1afd3e40a999b679",
+    "split": "shift",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/110472418_87b6a3aa98_m.jpg",
+    "flickr_id": "110472418",
+    "sha256": "1afd3e40a999b6795fc64feebb566e1de984590f43b4365d4d6a8cbb35e1bf91",
+    "dhash96": "3132b22624004141"
+  },
+  {
+    "source": "6ae3e326a64d51c7",
+    "split": "shift",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/4356781875_92c5cd93c0.jpg",
+    "flickr_id": "4356781875",
+    "sha256": "6ae3e326a64d51c74092ac6f71e0301250730585a727f7ea396824f72fb864ab",
+    "dhash96": "a949383892b8f9f8"
+  },
+  {
+    "source": "e53d913721fff278",
+    "split": "shift",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/5487945052_bcb8e9fc8b_m.jpg",
+    "flickr_id": "5487945052",
+    "sha256": "e53d913721fff2784c330b3cea3ad6833cae02e1a066453e768661475c712bcb",
+    "dhash96": "3c0ccdccc97b372b"
+  },
+  {
+    "source": "a3d8ee6b971bec64",
+    "split": "shift",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/2949945463_366bc63079_n.jpg",
+    "flickr_id": "2949945463",
+    "sha256": "a3d8ee6b971bec64bb6fcd61a4cd0a414c750af2326605a9f26774de759d4299",
+    "dhash96": "e06048d1918c1903"
+  },
+  {
+    "source": "54c84a31c59c98d6",
+    "split": "shift",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/20409866779_ac473f55e0_m.jpg",
+    "flickr_id": "20409866779",
+    "sha256": "54c84a31c59c98d69d7001575c3d32dac7c2db15ce2466fd8a723fd057fae1b3",
+    "dhash96": "9c1f5a154f4b13af"
+  },
+  {
+    "source": "0a6ce2d12809e894",
+    "split": "shift",
+    "category": "roses",
+    "archive_member": "flower_photos/roses/12202373204_34fb07205b.jpg",
+    "flickr_id": "12202373204",
+    "sha256": "0a6ce2d12809e89483e1d0dd5296e151714f78892f217e3c7d4e8cceab8bf2aa",
+    "dhash96": "1f9eb667a7f6f8f8"
+  },
+  {
+    "source": "26e848058360504b",
+    "split": "shift",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/14925397761_46ecfa24e0.jpg",
+    "flickr_id": "14925397761",
+    "sha256": "26e848058360504b09e6e17bd83d77c2ff0d9c29145e0dd5e822f9491c59d359",
+    "dhash96": "7070484c497955d6"
+  },
+  {
+    "source": "6b6acca423092850",
+    "split": "shift",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/22686342422_c0b9e2f38e.jpg",
+    "flickr_id": "22686342422",
+    "sha256": "6b6acca4230928506a8e90e1616a20f4cb6e243d5f4cf4eb4751d96dab54c9f3",
+    "dhash96": "17f4e9cccdedefe7"
+  },
+  {
+    "source": "12ca795d03e1e10a",
+    "split": "shift",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9558628596_722c29ec60_m.jpg",
+    "flickr_id": "9558628596",
+    "sha256": "12ca795d03e1e10a01edb9f47b1a57ba199a504d86a077d62530a88cb4591f41",
+    "dhash96": "008c1c1e1c824340"
+  },
+  {
+    "source": "0deea4cc4e20eabd",
+    "split": "shift",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/15122112402_cafa41934f.jpg",
+    "flickr_id": "15122112402",
+    "sha256": "0deea4cc4e20eabdb22d2348a7ade8d5c3761c793f83176f270066f382b6cae4",
+    "dhash96": "cd24262a9e2d0da7"
+  },
+  {
+    "source": "aa60e3340041f088",
+    "split": "shift",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5032376020_2ed312306c.jpg",
+    "flickr_id": "5032376020",
+    "sha256": "aa60e3340041f0888a486b643f990c04b693fe6333a19dc59f59a567d20d92d8",
+    "dhash96": "e4d4d4d45e1b0f0e"
+  },
+  {
+    "source": "f6a562b10febab19",
+    "split": "shift",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/5970300143_36b42437de_n.jpg",
+    "flickr_id": "5970300143",
+    "sha256": "f6a562b10febab1966eb185c350868967ab7fe210f78a5801cd3d2939257edf9",
+    "dhash96": "828e292b794946c6"
+  },
+  {
+    "source": "9f2d29951ad6c7e6",
+    "split": "shift",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/4080112931_cb20b3d51a_n.jpg",
+    "flickr_id": "4080112931",
+    "sha256": "9f2d29951ad6c7e69a12f063d4f960750ed526bf4d9763835e05a5183b30aab5",
+    "dhash96": "612167c3040f079f"
+  },
+  {
+    "source": "04e06765dc2d31fb",
+    "split": "shift",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/9610098411_f1613c8e14.jpg",
+    "flickr_id": "9610098411",
+    "sha256": "04e06765dc2d31fb67e1cb21bf25c810c872603d8d938a55b505ae4b8999fc7f",
+    "dhash96": "e7e111dbc694dcd8"
+  },
+  {
+    "source": "bc81d90a5d890c6f",
+    "split": "shift",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/24459750_eb49f6e4cb_m.jpg",
+    "flickr_id": "24459750",
+    "sha256": "bc81d90a5d890c6fb07b0e66127c89030d1332a6eabc45079aa991c77ee09ffc",
+    "dhash96": "17173a281f0c0d03"
+  },
+  {
+    "source": "3c286e2dff8899fc",
+    "split": "shift",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/20621698991_dcb323911d.jpg",
+    "flickr_id": "20621698991",
+    "sha256": "3c286e2dff8899fc2f1be250b6eee390e11f5efdf19f2fa8ff85975aa6b88921",
+    "dhash96": "1ed1e1e173727274"
+  },
+  {
+    "source": "15aaec07c026ea39",
+    "split": "shift",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/3196753837_411b03682d_n.jpg",
+    "flickr_id": "3196753837",
+    "sha256": "15aaec07c026ea399fbf93ea8d2ecaf23ee24fef5e533785225e45779c27d4c5",
+    "dhash96": "f4f02465c88884ec"
+  },
+  {
+    "source": "a4f5431e4183d3f3",
+    "split": "shift",
+    "category": "sunflowers",
+    "archive_member": "flower_photos/sunflowers/14698136411_23bdcff7bf_n.jpg",
+    "flickr_id": "14698136411",
+    "sha256": "a4f5431e4183d3f3fdf3071743d297a684226d2ee1a253d3cb9e35e13fc9d270",
+    "dhash96": "5844c7f1d8d9f4e6"
+  },
+  {
+    "source": "144c97119f97ccdd",
+    "split": "shift",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8628453641_6f87755815_m.jpg",
+    "flickr_id": "8628453641",
+    "sha256": "144c97119f97ccdd3165968a29eef56a2cb8eed1bba4c47b41b66bfe056034a2",
+    "dhash96": "7b7373b8988859ca"
+  },
+  {
+    "source": "8ecf7fbbf6a1ea60",
+    "split": "shift",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/2238626027_058c404b94.jpg",
+    "flickr_id": "2238626027",
+    "sha256": "8ecf7fbbf6a1ea60bf2e01d35617a3ae525a943c4408f276433a31ce0133111d",
+    "dhash96": "0c1cb828c81c1437"
+  },
+  {
+    "source": "7348976e36880d71",
+    "split": "shift",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/490541142_c37e2b4191_n.jpg",
+    "flickr_id": "490541142",
+    "sha256": "7348976e36880d7173f507861ac125d3f94f148196e46461f3cbefdc40dfd925",
+    "dhash96": "5b4d6c68e9999c2d"
+  },
+  {
+    "source": "9e30648040e79d7f",
+    "split": "shift",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/8622237974_b362574785_n.jpg",
+    "flickr_id": "8622237974",
+    "sha256": "9e30648040e79d7fde807fcb8b40c1748bc2fabdf43b29c9e015c000e5f70914",
+    "dhash96": "e4f4961ab096d652"
+  },
+  {
+    "source": "6a94be9c9c07b00a",
+    "split": "shift",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/9446982168_06c4d71da3_n.jpg",
+    "flickr_id": "9446982168",
+    "sha256": "6a94be9c9c07b00a660e5e980c63cb6633b897e762768bb7c5b384d22cef897d",
+    "dhash96": "73f8ece4d0d13215"
+  },
+  {
+    "source": "16767242e309e615",
+    "split": "shift",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/14090546015_504c8becd1.jpg",
+    "flickr_id": "14090546015",
+    "sha256": "16767242e309e6153022807e2a3155c0da454b1a277bf1c383aa859638acf238",
+    "dhash96": "8058597939386ce5"
+  },
+  {
+    "source": "75684558f1cdc4f0",
+    "split": "shift",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/9947374414_fdf1d0861c_n.jpg",
+    "flickr_id": "9947374414",
+    "sha256": "75684558f1cdc4f03c19705a3adcc683d7083027792966716c307cf48a7cb5c9",
+    "dhash96": "554bc6c604680010"
+  },
+  {
+    "source": "0e1cd42c13c55c10",
+    "split": "shift",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/5682463466_d3e641cb8b.jpg",
+    "flickr_id": "5682463466",
+    "sha256": "0e1cd42c13c55c109b6437b487326b8c2e986340e59c93297fa4a5ad706a806f",
+    "dhash96": "3513b60363b1c7da"
+  },
+  {
+    "source": "1cfef699f46741b9",
+    "split": "shift",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/467702445_b8676f60fb_n.jpg",
+    "flickr_id": "467702445",
+    "sha256": "1cfef699f46741b9059f6cd8acff6a090d3b42f1d21ba2d035d6ed8dd9c84678",
+    "dhash96": "8080aec5db93dd62"
+  },
+  {
+    "source": "ac9507c8e3d0d969",
+    "split": "shift",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/7205145492_baec4dbb94.jpg",
+    "flickr_id": "7205145492",
+    "sha256": "ac9507c8e3d0d969ce19d684fb64f8593e747d62f4b2d8773d71ce7b4c46de1c",
+    "dhash96": "8a89e472f1506dd2"
+  },
+  {
+    "source": "ee27dea8480a9897",
+    "split": "shift",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/6948277038_89d7ff42e2_m.jpg",
+    "flickr_id": "6948277038",
+    "sha256": "ee27dea8480a9897363728bc245db4950bdf342cc4a85f0d481e49baa77b65e5",
+    "dhash96": "64ccc1e8a2b0d8c8"
+  },
+  {
+    "source": "e4d0ccd88eab12bd",
+    "split": "shift",
+    "category": "tulips",
+    "archive_member": "flower_photos/tulips/13910028149_6c9d5485ef.jpg",
+    "flickr_id": "13910028149",
+    "sha256": "e4d0ccd88eab12bd55e60a1b2f3b07b03b2b3ae0618d6682b889ec83250c3b78",
+    "dhash96": "333be6c11b713131"
+  }
+]

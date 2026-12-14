@@ -1,0 +1,50 @@
+{
+  "partition": "validation",
+  "target_unknown_far": 0.05,
+  "selected_variant": "baseline",
+  "seed": 42,
+  "manifest_sha256": "c630e751c55147f323ef987c5c5cc85e2f0249f0ff8c55424decfff6cea00905",
+  "checkpoint_sha256": "1e224e542fbd17ed91fab0318b111798dab2be30c4eb34b448e4588e55e6df88",
+  "checkpoint": "outputs\\lfw-study\\baseline\\seed-42\\findkin_embedding.pt",
+  "models": {
+    "trained_cnn": {
+      "threshold": 0.9821513891220093,
+      "validation_unknown_far": 0.05,
+      "validation_correct_accept_rate": 0.0375
+    },
+    "untrained_cnn": {
+      "threshold": 0.9999582767486573,
+      "validation_unknown_far": 0.0,
+      "validation_correct_accept_rate": 0.0
+    },
+    "corner_rgb": {
+      "threshold": 0.9983479380607606,
+      "validation_unknown_far": 0.0,
+      "validation_correct_accept_rate": 0.0
+    },
+    "reference_fp32": {
+      "threshold": 0.9821513891220093,
+      "validation_unknown_far": 0.05,
+      "validation_correct_accept_rate": 0.0375
+    },
+    "smaller_embedding": {
+      "threshold": 0.9857328534126282,
+      "validation_unknown_far": 0.03,
+      "validation_correct_accept_rate": 0.025
+    },
+    "smaller_input": {
+      "threshold": 0.9773657321929932,
+      "validation_unknown_far": 0.04,
+      "validation_correct_accept_rate": 0.0375
+    },
+    "linear_int8": {
+      "threshold": 0.9814634323120117,
+      "validation_unknown_far": 0.05,
+      "validation_correct_accept_rate": 0.0375
+    }
+  },
+  "calibrator": [
+    1.0888596773910926,
+    19.830578942303916
+  ]
+}

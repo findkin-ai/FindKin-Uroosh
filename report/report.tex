@@ -1,0 +1,126 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\graphicspath{{results/audit-2026-12-13/}{../results/audit-2026-12-13/}}
+\title{FindKin: What a Synthetic Retrieval Benchmark Can Establish}
+\author{AI341 Deep Neural Networks, GIKI}
+\begin{document}
+\maketitle
+\begin{abstract}
+We audited and tested a custom CNN image-retrieval prototype on synthetic
+identities. The original zero score came from querying an unenrolled
+population. On a corrected protocol, a trained CNN, an untrained CNN and a
+background-only baseline all obtained perfect clean Rank-1 across three small
+synthetic populations. Darkening the query exposed a substantial failure mode.
+The experiment establishes basic retrieval functionality and the limitations of
+the synthetic benchmark.
+\end{abstract}
+
+\section{Task and architecture}
+FindKin ranks gallery images for a visual query. Its educational interface
+shows cosine scores and a sample cutoff. We evaluated a three-block CNN with
+\(3\times3\) convolutions and 32, 64 and 128 channels, batch normalization and
+ReLU. The first two blocks use max pooling. Adaptive average pooling gives
+128 channel averages, which a linear layer projects to a 128-dimensional
+embedding. The model normalizes this vector to unit length. For embeddings
+\(u,v\), \(s(u,v)=u^\top v\) equals cosine similarity.
+The average pooling makes the model compact and limits access to spatial
+layout. Batch normalization affects the stored feature statistics, so gallery
+and probe embeddings are extracted in evaluation mode.
+
+We trained a separate classification head on training identities using
+cross-entropy, Adam at \(10^{-3}\), and batches of 32. The same settings applied
+to each three-epoch pilot. The retrieval checkpoint contains the CNN and
+projection. A distance-learning loss could emphasize pair or triplet
+relationships, but a useful comparison requires a benchmark where the
+current baselines have room to improve. The three-epoch loss trend provides
+a training sanity check. The clean test ceiling prevents choosing a better
+schedule, training duration or regularizer from this evidence.
+
+\section{Dataset and evaluation}
+Each seed generates 24 labels with 12 views each, assigned to 17 training,
+four validation and three test identities. Alternating views of each
+validation or test identity enter the gallery, with the other views used as
+queries. Each test has 18 gallery images and 18 queries. We first verify that
+partition identities and gallery/query source indices are disjoint where
+required. No real person dataset was used.
+
+On the seed-42 population, all 288 images were byte-distinct. The generator
+reuses an identity-specific RGB value as background and derives the face
+fill from it. Geometry is shared, with small center shifts and independent
+pixel noise. Pose, visibility and scene are tags in the metadata. Their
+names do not describe an image intervention. Same-identity median pixel MAE
+was 0.0341, compared with 0.3243 across identities. Corner RGB alone separated
+the seed-42 classes and serves as a shortcut baseline.
+
+\section{Results}
+The historical CLI returned Rank-1 of zero because none of the 36 test
+queries had an enrolled identity in its 252-image train-plus-validation
+gallery. All 36 exceeded the 0.5 demo cutoff. Evaluating the historical
+checkpoint on 18 enrolled queries gave 18/18 Rank-1, with training identity
+membership unrecorded. The new runs record training IDs and keep all test
+identities out of training.
+
+\begin{table}[ht]
+\centering
+\caption{Rank-1 hits per 18 test queries and mean CPU forward latency.}
+\begin{tabular}{lrrrrr}
+\toprule
+Seed & Trained & Untrained & RGB & Dimmed & ms \\
+\midrule
+42   & 18 & 18 & 18 & 6  & 3.49 \\
+123  & 18 & 18 & 18 & 12 & 2.92 \\
+2026 & 18 & 18 & 18 & 6  & 3.37 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Trained Rank-5, Rank-10 and mean average precision were 1.0 for all clean runs.
+Rank-1 and query AP are more informative in this small gallery than large
+values of \(K\). Clean pair ROC AUC and average precision rounded to 1.0.
+The model contains 110,208 parameters. CPU times use a batch of one at
+128 pixels, four threads and 20 timed forwards after warmup. Timing excludes
+preprocessing and gallery ranking.
+
+Centering the background or converting both gallery and query images to
+grayscale preserved Rank-1. These controls retain some identity information.
+For one strength each, query-only blur, occlusion and additive noise also
+preserved the clean rank. Reducing only the query brightness to 55\%
+lowered Rank-1 in all three seeds. Further controls should vary rendered
+identity geometry independently of foreground and background colors,
+and vary illuminance on one side of a pair. That would support a later
+comparison of training objectives.
+
+\begin{figure*}[ht]
+\centering
+\includegraphics[width=.92\textwidth]{pilot.png}
+\caption{Cross-entropy and held-out synthetic Rank-1 for three pilots. Centering
+and grayscale act on both sides. Blur, low brightness, noise and occlusion
+act on queries only.}
+\end{figure*}
+
+\section{Threshold and calibration}
+On each validation partition we selected a pair threshold by maximizing
+true-positive rate minus false-positive rate. The fixed thresholds yielded
+0/216 test impostor accepts per seed and 25/108, 2/108 and 0/108 genuine
+rejects. Pairs share samples. Pair-level thresholds require separate
+verification before use with the maximum score across a gallery.
+At the GUI's fixed 0.5 setting all three saved demo galleries still accepted
+36/36 unknown queries per seed. A reliable unknown-query operating point remains unresolved.
+
+The legacy ECE helper had gaps and excluded 0. Three predictions at 0.73
+with all incorrect outcomes returned zero under that implementation.
+The corrected helper returns 0.73. The available clean query outcomes provide
+too little variety to validate probability calibration. We report similarity
+rather than candidate match probability. The locked real-data shift and
+real-world identity performance remain unevaluated.
+
+\section*{Reproduction and AI assistance}
+The README records the commands and environment. The three seeds' configurations,
+checkpoints, histories and metrics are in \texttt{results/audit-2026-12-13}.
+Historical outputs are preserved separately. AI assisted with code changes,
+diagnostics, pilot execution, testing and report drafting. The student approved
+the pilot and should review the implementation and interpretation before
+submission.
+\end{document}

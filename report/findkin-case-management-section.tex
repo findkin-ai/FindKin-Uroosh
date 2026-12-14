@@ -1,0 +1,27 @@
+\section{Supplementary case-management prototype}
+The local case workspace accepts fictional found and missing reports and
+issues a private tracking receipt. SQLAlchemy persists reports, token
+digests, and activity in SQLite. Reporter tracking discloses status and
+reviewer-approved notices. Private contact and sanitized photos require
+reviewer access. The protected operator key and the explicit localhost
+fictional reviewer mode use separate databases.
+
+Structured case checks run at submission, at startup, and periodically.
+The rules compare opposite-kind reports using location, dates, approximate
+age, and descriptions. Unresolved related pairs create a durable reviewer
+alert once per pair. Reviewers see the last check, pending count and unread
+history, can inspect both reports together, and can privately load their
+attachments. Only an authorized positive review creates reporter notices.
+Each approved pair produces at most one notice and one simulated SMS entry
+per report. The simulated outbox records a classroom exercise with no
+external delivery. Photos are never submitted to these rules or enrolled in
+the frozen CNN gallery.
+
+Isolated tests exercised direct and periodic discovery, restart persistence,
+review authorization, duplicate prevention, an unrelated report, and
+cascading deletion. Browser checks covered unread indicators, explicit
+reviewer approval, the simulated SMS outbox, manual comparison and mobile
+layout. The seeded fictional scenario presents found and missing reports
+submitted four days apart. Case workflows and administrative resolution do
+not confirm identity or reunification. The identity-retrieval experiments
+and their measured outcomes remain separate.

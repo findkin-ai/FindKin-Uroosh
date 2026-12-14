@@ -1,0 +1,166 @@
+{
+  "assignment_pdf_sha256": "1641d2e23584f47527b7deb25cdb696ebbefafbdb91ad42bfa98d17c5d6c6ba4",
+  "assignment_pdf_pages": 3,
+  "model_count": 15,
+  "roles_scored": "original validation",
+  "checkpoint_configs_and_metrics": {
+    "baseline": {
+      "change": {},
+      "runs": [
+        {
+          "seed": 42,
+          "rank1": 0.1375,
+          "map": 0.1622149172439311,
+          "config": "outputs/lfw-study/baseline/seed-42/config.json",
+          "sha256": "1e224e542fbd17ed91fab0318b111798dab2be30c4eb34b448e4588e55e6df88"
+        },
+        {
+          "seed": 123,
+          "rank1": 0.15,
+          "map": 0.17209669884882792,
+          "config": "outputs/lfw-study/baseline/seed-123/config.json",
+          "sha256": "49d4c87fa08936b0b2b4665fb3d60222276c2b7b5eba8dfbaec8d31e03d8859f"
+        },
+        {
+          "seed": 2026,
+          "rank1": 0.075,
+          "map": 0.14605039509577988,
+          "config": "outputs/lfw-study/baseline/seed-2026/config.json",
+          "sha256": "a462f84e869cb275364f866439371b595ec210b7eba808028e7319e7082b6fa3"
+        }
+      ],
+      "rank1_mean": 0.12083333333333333,
+      "rank1_sd": 0.04018187817080398,
+      "map_mean": 0.16012067039617964,
+      "map_sd": 0.013148835963441735
+    },
+    "input48": {
+      "change": {
+        "image_size": 48
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "rank1": 0.1375,
+          "map": 0.16558119187004763,
+          "config": "outputs/lfw-study/input48/seed-42/config.json",
+          "sha256": "18e6874897b80abd8d43d4f8ea3fe915c008d2b6880ba0e8c38c65e537a995fd"
+        },
+        {
+          "seed": 123,
+          "rank1": 0.1,
+          "map": 0.16169066570054413,
+          "config": "outputs/lfw-study/input48/seed-123/config.json",
+          "sha256": "e0b889792a00c8d82a293270993b49817292010e5315fa233dd14d131d9f1b81"
+        },
+        {
+          "seed": 2026,
+          "rank1": 0.0875,
+          "map": 0.1540429674962969,
+          "config": "outputs/lfw-study/input48/seed-2026/config.json",
+          "sha256": "d307a09cecd0bd07703f835c949f9ea87c069e2b217ace6bd0aa05d8fecb3545"
+        }
+      ],
+      "rank1_mean": 0.10833333333333334,
+      "rank1_sd": 0.026020824993326665,
+      "map_mean": 0.1604382750222962,
+      "map_sd": 0.005870180340754073
+    },
+    "embedding64": {
+      "change": {
+        "embedding_dim": 64
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "rank1": 0.1,
+          "map": 0.1475537182541494,
+          "config": "outputs/lfw-study/embedding64/seed-42/config.json",
+          "sha256": "1362203366051b356fa704414bb79f29d8ba3864df00581c6d53786a41bdeec2"
+        },
+        {
+          "seed": 123,
+          "rank1": 0.1,
+          "map": 0.14861766994974374,
+          "config": "outputs/lfw-study/embedding64/seed-123/config.json",
+          "sha256": "9736026f88b103975dac730b3a891df20857e56f0366d6bb61fe7770f8d51bb0"
+        },
+        {
+          "seed": 2026,
+          "rank1": 0.1625,
+          "map": 0.16524051482463692,
+          "config": "outputs/lfw-study/embedding64/seed-2026/config.json",
+          "sha256": "01f88d043ae837d7c254355364466fab7574c2ab6ef9ba66bc66b9c87d964530"
+        }
+      ],
+      "rank1_mean": 0.12083333333333333,
+      "rank1_sd": 0.03608439182435161,
+      "map_mean": 0.15380396767617668,
+      "map_sd": 0.009918616653135405
+    },
+    "horizontal_flip": {
+      "change": {
+        "horizontal_flip": true
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "rank1": 0.125,
+          "map": 0.15872517782345946,
+          "config": "outputs/lfw-study/horizontal_flip/seed-42/config.json",
+          "sha256": "a3c28b4ce478bd946cedfc6f4a9e96960b274987828817491128704fd48383c7"
+        },
+        {
+          "seed": 123,
+          "rank1": 0.15,
+          "map": 0.1701311808091479,
+          "config": "outputs/lfw-study/horizontal_flip/seed-123/config.json",
+          "sha256": "f6737c59a4dcec79e47f3490a6a01432d6b189a2b07eb747814dc775cdcff76d"
+        },
+        {
+          "seed": 2026,
+          "rank1": 0.075,
+          "map": 0.14745255287892092,
+          "config": "outputs/lfw-study/horizontal_flip/seed-2026/config.json",
+          "sha256": "9aa8632967d0bd88486f740bab0111ce62e63065857b79a1741c401662b89efb"
+        }
+      ],
+      "rank1_mean": 0.11666666666666667,
+      "rank1_sd": 0.038188130791298666,
+      "map_mean": 0.15876963717050943,
+      "map_sd": 0.01133937933374543
+    },
+    "label_smoothing": {
+      "change": {
+        "label_smoothing": 0.1
+      },
+      "runs": [
+        {
+          "seed": 42,
+          "rank1": 0.1375,
+          "map": 0.16440738706074165,
+          "config": "outputs/lfw-study/label_smoothing/seed-42/config.json",
+          "sha256": "3e0c3b903b580ec9488b430db12b1a9f30abae565796c8a99cfc8c28424cf24b"
+        },
+        {
+          "seed": 123,
+          "rank1": 0.15,
+          "map": 0.17167890096584518,
+          "config": "outputs/lfw-study/label_smoothing/seed-123/config.json",
+          "sha256": "ebacec2dadb4cda91f8e8420fe6203758cebbd803898e618076aa0daa1f67f39"
+        },
+        {
+          "seed": 2026,
+          "rank1": 0.0625,
+          "map": 0.14382221148327629,
+          "config": "outputs/lfw-study/label_smoothing/seed-2026/config.json",
+          "sha256": "91fec7cf262ee3633fa9a9fc8fb683bdd89841d456282293b6ed14c44296938d"
+        }
+      ],
+      "rank1_mean": 0.11666666666666667,
+      "rank1_sd": 0.04732423621500228,
+      "map_mean": 0.15996949983662104,
+      "map_sd": 0.014448872602821848
+    }
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "source": "original training and validation roles only",
+  "historical_history": [
+    {
+      "epoch": 1,
+      "loss": 5.101591544681125,
+      "accuracy": 0.018055555555555554,
+      "val_rank1": 0.1,
+      "val_map": 0.12549740287272354
+    },
+    {
+      "epoch": 2,
+      "loss": 4.646910550859239,
+      "accuracy": 0.027777777777777776,
+      "val_rank1": 0.1,
+      "val_map": 0.13653333087915137
+    },
+    {
+      "epoch": 3,
+      "loss": 4.4147136052449545,
+      "accuracy": 0.05694444444444444,
+      "val_rank1": 0.1375,
+      "val_map": 0.1622149172439311
+    }
+  ],
+  "validation_ce": "Unavailable because validation identities are absent from the original classifier head",
+  "batch": {
+    "shape": [
+      32,
+      3,
+      64,
+      64
+    ],
+    "min": 0.0,
+    "max": 1.0,
+    "channel_mean": [
+      0.3980311155319214,
+      0.3538035750389099,
+      0.30957621335983276
+    ],
+    "channel_sd": [
+      0.29253947734832764,
+      0.26521703600883484,
+      0.25727754831314087
+    ]
+  },
+  "original_checkpoint_l2_parameter_deltas": {
+    "backbone.0.weight": 0.2531780004501343,
+    "backbone.0.bias": 0.046185314655303955,
+    "backbone.1.weight": 0.04253175109624863,
+    "backbone.1.bias": 0.05843479186296463,
+    "backbone.4.weight": 1.0279868841171265,
+    "backbone.4.bias": 0.05187518149614334,
+    "backbone.5.weight": 0.0939328595995903,
+    "backbone.5.bias": 0.09172027558088303,
+    "backbone.8.weight": 2.2466723918914795,
+    "backbone.8.bias": 0.061949849128723145,
+    "backbone.9.weight": 0.06530817598104477,
+    "backbone.9.bias": 0.06118644028902054,
+    "backbone.13.weight": 0.7460379004478455,
+    "backbone.13.bias": 0.037579942494630814
+  },
+  "reproduced_first_step_loss": 5.112283706665039,
+  "reproduced_first_step_gradient_l2": {
+    "backbone.0.weight": 1.1157511472702026,
+    "backbone.0.bias": 3.666051270556636e-05,
+    "backbone.1.weight": 0.07318752259016037,
+    "backbone.1.bias": 0.05106915533542633,
+    "backbone.4.weight": 1.8289141654968262,
+    "backbone.4.bias": 1.127835957959178e-06,
+    "backbone.5.weight": 0.05453043058514595,
+    "backbone.5.bias": 0.034951429814100266,
+    "backbone.8.weight": 2.279954671859741,
+    "backbone.8.bias": 3.696700048294588e-07,
+    "backbone.9.weight": 0.17178204655647278,
+    "backbone.9.bias": 0.2171601802110672,
+    "backbone.13.weight": 3.119328260421753,
+    "backbone.13.bias": 0.6915922164916992
+  },
+  "reproduced_first_step_conv_weight_delta": 0.029393719509243965,
+  "original_cutoff": {
+    "threshold": 0.9821513891220093,
+    "validation_unknown_far": 0.05,
+    "validation_correct_accept_rate": 0.0375
+  },
+  "validation_embeddings": {
+    "trained": {
+      "rank": {
+        "recall_at_1": 0.1375,
+        "recall_at_5": 0.375,
+        "recall_at_10": 0.4375,
+        "rank1_accuracy": 0.1375,
+        "mean_average_precision": 0.1622149172439311
+      },
+      "embedding_l2_norm": {
+        "min": 0.9999998807907104,
+        "p05": 0.9999999403953552,
+        "median": 1.0,
+        "p95": 1.0,
+        "max": 1.0000001192092896
+      },
+      "embedding_dimension_sd": {
+        "min": 0.021780438721179962,
+        "p05": 0.02416465561836958,
+        "median": 0.04792306385934353,
+        "p95": 0.07796830385923385,
+        "max": 0.0916367694735527
+      },
+      "mean_embedding_resultant_length": 0.8212887644767761,
+      "genuine_cosine": {
+        "min": 0.11380251497030258,
+        "p05": 0.4521120488643646,
+        "median": 0.7634354829788208,
+        "p95": 0.9555159032344818,
+        "max": 0.9869610071182251
+      },
+      "impostor_cosine": {
+        "min": -0.0030732988379895687,
+        "p05": 0.3329596921801567,
+        "median": 0.6983047127723694,
+        "p95": 0.9163835436105727,
+        "max": 0.9866682291030884
+      },
+      "top_correct_cosine": {
+        "min": 0.9069089889526367,
+        "p05": 0.9163715839385986,
+        "median": 0.9583991169929504,
+        "p95": 0.9859896302223206,
+        "max": 0.9869610071182251
+      },
+      "top_wrong_known_cosine": {
+        "min": 0.8940786123275757,
+        "p05": 0.9075390338897705,
+        "median": 0.9522043466567993,
+        "p95": 0.9791754126548767,
+        "max": 0.9866682291030884
+      },
+      "top_unknown_cosine": {
+        "min": 0.8258100152015686,
+        "p05": 0.8739882975816726,
+        "median": 0.948088526725769,
+        "p95": 0.9816090106964112,
+        "max": 0.9927399754524231
+      },
+      "pair_auc": 0.6040985576923076,
+      "pair_ap": 0.058776918818022814
+    },
+    "untrained_after_gradient_probe": {
+      "rank": {
+        "recall_at_1": 0.075,
+        "recall_at_5": 0.225,
+        "recall_at_10": 0.3875,
+        "rank1_accuracy": 0.075,
+        "mean_average_precision": 0.11695744426308718
+      },
+      "embedding_l2_norm": {
+        "min": 0.9999998807907104,
+        "p05": 0.9999999403953552,
+        "median": 1.0,
+        "p95": 1.0,
+        "max": 1.0000001192092896
+      },
+      "embedding_dimension_sd": {
+        "min": 0.0007777783321216702,
+        "p05": 0.0010890548408497124,
+        "median": 0.0026122629642486572,
+        "p95": 0.005643880390562114,
+        "max": 0.00789814256131649
+      },
+      "mean_embedding_resultant_length": 0.9993217587471008,
+      "genuine_cosine": {
+        "min": 0.9895243048667908,
+        "p05": 0.9953600496053696,
+        "median": 0.9992611408233643,
+        "p95": 0.9998479157686233,
+        "max": 0.9999279975891113
+      },
+      "impostor_cosine": {
+        "min": 0.9860261678695679,
+        "p05": 0.9952665776014328,
+        "median": 0.9990982413291931,
+        "p95": 0.9998231142759323,
+        "max": 0.9999584555625916
+      },
+      "top_correct_cosine": {
+        "min": 0.9997303485870361,
+        "p05": 0.9997394382953644,
+        "median": 0.9998587965965271,
+        "p95": 0.9999243915081024,
+        "max": 0.9999279975891113
+      },
+      "top_wrong_known_cosine": {
+        "min": 0.9997262358665466,
+        "p05": 0.9998049050569534,
+        "median": 0.9998863935470581,
+        "p95": 0.999950498342514,
+        "max": 0.9999584555625916
+      },
+      "top_unknown_cosine": {
+        "min": 0.9988121390342712,
+        "p05": 0.9997207671403885,
+        "median": 0.9998904168605804,
+        "p95": 0.9999449104070663,
+        "max": 0.9999575018882751
+      },
+      "pair_auc": 0.5565349559294872,
+      "pair_ap": 0.03258997487591435
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "protocol": "fei-capture-condition-comparison-v1",
+  "class_order": [
+    "13",
+    "14"
+  ],
+  "manifest_sha256": "decc1df1b63740ff00ee6800ca818fe51b08094a24ad7f7554cb9d9eac474a54",
+  "folds": 5,
+  "fold_seed": 42,
+  "subjects_per_fold": {
+    "train": 40,
+    "held_out": 10
+  },
+  "cross_validation_is_exploratory": true,
+  "score_decision": "Choose slot 14 only if its score exceeds 0.5",
+  "sklearn": {
+    "classifier": "train-fold StandardScaler + LogisticRegression",
+    "C": 1.0,
+    "max_iter": 2000,
+    "histogram_bins": 16
+  },
+  "cnn": {
+    "model": "LightingCNN(\n  (layers): Sequential(\n    (0): Conv2d(1, 8, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n    (1): ReLU()\n    (2): AvgPool2d(kernel_size=2, stride=2, padding=0)\n    (3): Conv2d(8, 16, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n    (4): ReLU()\n    (5): AvgPool2d(kernel_size=2, stride=2, padding=0)\n    (6): Conv2d(16, 16, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n    (7): ReLU()\n    (8): AdaptiveAvgPool2d(output_size=(2, 2))\n    (9): Flatten(start_dim=1, end_dim=-1)\n    (10): Linear(in_features=64, out_features=1, bias=True)\n  )\n)",
+    "input_wh": [
+      48,
+      36
+    ],
+    "input": "Pillow L, bilinear, /255",
+    "optimizer": "AdamW",
+    "loss": "BCEWithLogitsLoss",
+    "fold_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "epochs": 24,
+    "batch": 16,
+    "learning_rate": 0.002,
+    "weight_decay": 0.0001
+  },
+  "latency": {
+    "scope": "batch-one model score from prepared feature or tensor, excludes image decoding and feature extraction",
+    "warmup": 30,
+    "calls_per_fold": 250,
+    "units": "microseconds",
+    "torch_threads": 2,
+    "torch_interop_threads": 1,
+    "torch_deterministic": true,
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "os": "Windows-11-10.0.26300-SP0"
+  },
+  "environment": {
+    "python": "3.13.7",
+    "torch": "2.14.1+cpu",
+    "pillow": "11.3.0",
+    "numpy": "2.2.0",
+    "scikit_learn": "1.8.0",
+    "joblib": "1.5.2",
+    "matplotlib": "3.10.9"
+  },
+  "code_sha256": {
+    "fei_lighting_experiment.py": "a644a4c36cd66238735a2faec18f87d910caab9786c6dea4052e9bba3bca0d75",
+    "fei_lighting_figures.py": "65b5b04be4275cc0ae9132ecb182f7b1a0172e4ce5a2a49ce569bf267b1aa695",
+    "fei_capture_condition.py": "82edbf5163788505c2ab0aeb6e08983856d1189bc3a8bb51f9b5451ee7993780"
+  }
+}

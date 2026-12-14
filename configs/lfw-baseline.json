@@ -1,0 +1,13 @@
+{
+  "dataset": "lfw",
+  "lfw_root": "data/raw/lfw/lfw_funneled",
+  "lfw_manifest": "data/manifests/lfw-pilot.json",
+  "seed": 42,
+  "epochs": 3,
+  "device": "cpu",
+  "batch_size": 32,
+  "image_size": 64,
+  "embedding_dim": 128,
+  "learning_rate": 0.001,
+  "logit_scale": 16
+}

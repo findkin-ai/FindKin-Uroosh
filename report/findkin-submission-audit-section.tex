@@ -1,0 +1,33 @@
+\section{Submission audit and paired comparisons}
+The generic trainer previously ignored the configured spatial
+pooling size. The generic CLI now honors the matching checkpoint
+configuration, and reproduced 42.5\% development Rank-1, mAP
+0.40235 and 4/100 unknown accepts. A synthetic regression test
+trains a two-bin encoder and evaluates the resulting checkpoint
+through that CLI. The frozen retrieval weights, threshold and
+archived evaluation implementation digests were verified.
+The original and expanded open manifests passed identity and
+image-digest separation checks. No historical test was rerun.
+
+We computed 10,000 paired cluster-bootstrap draws from saved
+quality predictions. Flowers crops were grouped by original
+image and FEI lighting slots by subject. On ordinary Flowers,
+statistics exceeded MobileNetV3-Small in macro F1 by 11.32
+percentage points (95\% interval 6.22 to 16.78). On shifted
+Flowers the Texture CNN exceeded statistics by 25.05 points
+(17.68 to 32.34), but its 3.18-point advantage over MobileNet
+had an interval of $-4.40$ to 10.72. The same Texture CNN lost
+13.54 points ($-18.57$ to $-9.13$) between matched ordinary
+and shifted variants of the same source images.
+
+In the supplementary FEI capture-condition study, 50 subjects
+provided one image in each of two acquisition slots. Five
+subject-disjoint folds gave 76\% accuracy for the 3,633-parameter
+CNN and 74\% for a luminance-histogram logistic classifier.
+The paired difference interval was $-4$ to 9 percentage points.
+The histogram detected 33/50 darker-slot images compared with
+29/50 for the CNN, which recovered more examples of the other
+slot. The scope is an exploratory, shared-camera study. The
+intervals condition on the saved predictions and do not account
+for training-seed variation or multiple comparisons. Neither
+quality study established a warning threshold for case uploads.

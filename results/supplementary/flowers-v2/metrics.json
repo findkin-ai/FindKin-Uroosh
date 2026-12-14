@@ -1,0 +1,1185 @@
+{
+  "models": {
+    "Statistical baseline": {
+      "test": {
+        "accuracy": 0.9666666666666667,
+        "macro": {
+          "precision": 0.9669076751946607,
+          "recall": 0.9666666666666666,
+          "f1-score": 0.9666574048346763,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.9482758620689655,
+            "recall": 0.9166666666666666,
+            "f1-score": 0.9322033898305084,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.9193548387096774,
+            "recall": 0.95,
+            "f1-score": 0.9344262295081968,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            55,
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            60,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            57,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            60
+          ]
+        ]
+      },
+      "latency_model_only": {
+        "median_ms": 0.18045,
+        "p95_ms": 0.39309499999999997
+      },
+      "shift_matched": {
+        "accuracy": 0.9583333333333334,
+        "macro": {
+          "precision": 0.9583121349161484,
+          "recall": 0.9583333333333333,
+          "f1-score": 0.958223023766167,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.9482758620689655,
+            "recall": 0.9166666666666666,
+            "f1-score": 0.9322033898305084,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.9833333333333333,
+            "recall": 0.9833333333333333,
+            "f1-score": 0.9833333333333333,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.9344262295081968,
+            "recall": 0.95,
+            "f1-score": 0.9421487603305785,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.9672131147540983,
+            "recall": 0.9833333333333333,
+            "f1-score": 0.9752066115702479,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            55,
+            0,
+            4,
+            1
+          ],
+          [
+            1,
+            59,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            57,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            59
+          ]
+        ]
+      },
+      "shift": {
+        "accuracy": 0.3958333333333333,
+        "macro": {
+          "precision": 0.5634669996083039,
+          "recall": 0.3958333333333333,
+          "f1-score": 0.3444612848949594,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.29891304347826086,
+            "recall": 0.9166666666666666,
+            "f1-score": 0.45081967213114754,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 1.0,
+            "recall": 0.26666666666666666,
+            "f1-score": 0.42105263157894735,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.6216216216216216,
+            "recall": 0.38333333333333336,
+            "f1-score": 0.4742268041237113,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.3333333333333333,
+            "recall": 0.016666666666666666,
+            "f1-score": 0.031746031746031744,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            55,
+            0,
+            4,
+            1
+          ],
+          [
+            37,
+            16,
+            6,
+            1
+          ],
+          [
+            37,
+            0,
+            23,
+            0
+          ],
+          [
+            55,
+            0,
+            4,
+            1
+          ]
+        ]
+      },
+      "file": "statistics.joblib",
+      "sha256": "7c045c08fe8e7422180ac00194bc961b7af6a5808acdb4235299b910dac969ac",
+      "bytes": 1721,
+      "parameters": 28,
+      "resolution": 128,
+      "pretrained": false
+    },
+    "Custom CNN": {
+      "test": {
+        "accuracy": 0.5291666666666667,
+        "macro": {
+          "precision": 0.4057448405852661,
+          "recall": 0.5291666666666667,
+          "f1-score": 0.45777605479098016,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.3918918918918919,
+            "recall": 0.48333333333333334,
+            "f1-score": 0.43283582089552236,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.425531914893617,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.5194805194805194,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.8055555555555556,
+            "recall": 0.9666666666666667,
+            "f1-score": 0.8787878787878788,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            29,
+            27,
+            4,
+            0
+          ],
+          [
+            14,
+            40,
+            6,
+            0
+          ],
+          [
+            0,
+            2,
+            58,
+            0
+          ],
+          [
+            31,
+            25,
+            4,
+            0
+          ]
+        ]
+      },
+      "latency_model_only": {
+        "median_ms": 0.48355,
+        "p95_ms": 0.57639
+      },
+      "shift_matched": {
+        "accuracy": 0.5666666666666667,
+        "macro": {
+          "precision": 0.44090533847000546,
+          "recall": 0.5666666666666667,
+          "f1-score": 0.4942487870168981,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.41304347826086957,
+            "recall": 0.6333333333333333,
+            "f1-score": 0.5,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.4810126582278481,
+            "recall": 0.6333333333333333,
+            "f1-score": 0.5467625899280576,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.8695652173913043,
+            "recall": 1.0,
+            "f1-score": 0.9302325581395349,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            38,
+            21,
+            1,
+            0
+          ],
+          [
+            16,
+            38,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            60,
+            0
+          ],
+          [
+            38,
+            20,
+            2,
+            0
+          ]
+        ]
+      },
+      "shift": {
+        "accuracy": 0.3875,
+        "macro": {
+          "precision": 0.36333050127442656,
+          "recall": 0.3875,
+          "f1-score": 0.346433745412401,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.35514018691588783,
+            "recall": 0.6333333333333333,
+            "f1-score": 0.4550898203592814,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.28,
+            "recall": 0.4666666666666667,
+            "f1-score": 0.35,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.8181818181818182,
+            "recall": 0.45,
+            "f1-score": 0.5806451612903226,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            38,
+            21,
+            1,
+            0
+          ],
+          [
+            29,
+            28,
+            3,
+            0
+          ],
+          [
+            4,
+            29,
+            27,
+            0
+          ],
+          [
+            36,
+            22,
+            2,
+            0
+          ]
+        ]
+      },
+      "file": "model-2.pt",
+      "sha256": "a709692879ec7500ca19c52af9ff1210d1ea909567bc76319c990f660a734d28",
+      "bytes": 44877,
+      "parameters": 10412,
+      "resolution": 96,
+      "pretrained": false
+    },
+    "Texture CNN": {
+      "test": {
+        "accuracy": 0.7166666666666667,
+        "macro": {
+          "precision": 0.7130435093298635,
+          "recall": 0.7166666666666667,
+          "f1-score": 0.6921437637937471,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.7037037037037037,
+            "recall": 0.31666666666666665,
+            "f1-score": 0.4367816091954023,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.7887323943661971,
+            "recall": 0.9333333333333333,
+            "f1-score": 0.8549618320610687,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.7945205479452054,
+            "recall": 0.9666666666666667,
+            "f1-score": 0.8721804511278195,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.5652173913043478,
+            "recall": 0.65,
+            "f1-score": 0.6046511627906976,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            19,
+            6,
+            5,
+            30
+          ],
+          [
+            0,
+            56,
+            4,
+            0
+          ],
+          [
+            0,
+            2,
+            58,
+            0
+          ],
+          [
+            8,
+            7,
+            6,
+            39
+          ]
+        ]
+      },
+      "latency_model_only": {
+        "median_ms": 1.0977000000000001,
+        "p95_ms": 1.51707
+      },
+      "shift_matched": {
+        "accuracy": 0.7458333333333333,
+        "macro": {
+          "precision": 0.7405832357818749,
+          "recall": 0.7458333333333333,
+          "f1-score": 0.7303993613467562,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.6764705882352942,
+            "recall": 0.38333333333333336,
+            "f1-score": 0.48936170212765956,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.8507462686567164,
+            "recall": 0.95,
+            "f1-score": 0.8976377952755905,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.8656716417910447,
+            "recall": 0.9666666666666667,
+            "f1-score": 0.9133858267716536,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.5694444444444444,
+            "recall": 0.6833333333333333,
+            "f1-score": 0.6212121212121212,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            23,
+            3,
+            3,
+            31
+          ],
+          [
+            1,
+            57,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            58,
+            0
+          ],
+          [
+            10,
+            5,
+            4,
+            41
+          ]
+        ]
+      },
+      "shift": {
+        "accuracy": 0.5916666666666667,
+        "macro": {
+          "precision": 0.6121586134453781,
+          "recall": 0.5916666666666667,
+          "f1-score": 0.5949509854682269,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.45098039215686275,
+            "recall": 0.38333333333333336,
+            "f1-score": 0.4144144144144144,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.8214285714285714,
+            "recall": 0.7666666666666667,
+            "f1-score": 0.7931034482758621,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.7291666666666666,
+            "recall": 0.5833333333333334,
+            "f1-score": 0.6481481481481481,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.4470588235294118,
+            "recall": 0.6333333333333333,
+            "f1-score": 0.5241379310344828,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            23,
+            3,
+            3,
+            31
+          ],
+          [
+            1,
+            46,
+            6,
+            7
+          ],
+          [
+            13,
+            3,
+            35,
+            9
+          ],
+          [
+            14,
+            4,
+            4,
+            38
+          ]
+        ]
+      },
+      "file": "model-3.pt",
+      "sha256": "9efa7b52860c5ad64264e302acec98750d7405e311a30c2e972c20a40afdbdcc",
+      "bytes": 52382,
+      "parameters": 11188,
+      "resolution": 96,
+      "pretrained": false
+    },
+    "ResNet18": {
+      "test": {
+        "accuracy": 0.8083333333333333,
+        "macro": {
+          "precision": 0.8204924844630725,
+          "recall": 0.8083333333333333,
+          "f1-score": 0.8105247119280214,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.6891891891891891,
+            "recall": 0.85,
+            "f1-score": 0.7611940298507462,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.8545454545454545,
+            "recall": 0.7833333333333333,
+            "f1-score": 0.8173913043478261,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.9215686274509803,
+            "recall": 0.7833333333333333,
+            "f1-score": 0.8468468468468469,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.8166666666666667,
+            "recall": 0.8166666666666667,
+            "f1-score": 0.8166666666666667,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            51,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            47,
+            1,
+            7
+          ],
+          [
+            11,
+            2,
+            47,
+            0
+          ],
+          [
+            7,
+            4,
+            0,
+            49
+          ]
+        ]
+      },
+      "latency_model_only": {
+        "median_ms": 6.450100000000001,
+        "p95_ms": 8.615275
+      },
+      "shift_matched": {
+        "accuracy": 0.8041666666666667,
+        "macro": {
+          "precision": 0.8074362511660798,
+          "recall": 0.8041666666666667,
+          "f1-score": 0.804216915764161,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.7272727272727273,
+            "recall": 0.8,
+            "f1-score": 0.7619047619047619,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.84375,
+            "recall": 0.9,
+            "f1-score": 0.8709677419354839,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.8867924528301887,
+            "recall": 0.7833333333333333,
+            "f1-score": 0.831858407079646,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.7719298245614035,
+            "recall": 0.7333333333333333,
+            "f1-score": 0.7521367521367521,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            48,
+            2,
+            3,
+            7
+          ],
+          [
+            1,
+            54,
+            2,
+            3
+          ],
+          [
+            9,
+            1,
+            47,
+            3
+          ],
+          [
+            8,
+            7,
+            1,
+            44
+          ]
+        ]
+      },
+      "shift": {
+        "accuracy": 0.5708333333333333,
+        "macro": {
+          "precision": 0.6226034493301723,
+          "recall": 0.5708333333333334,
+          "f1-score": 0.5659303241092104,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.46601941747572817,
+            "recall": 0.8,
+            "f1-score": 0.588957055214724,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.7441860465116279,
+            "recall": 0.5333333333333333,
+            "f1-score": 0.6213592233009708,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.7333333333333333,
+            "recall": 0.36666666666666664,
+            "f1-score": 0.4888888888888889,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.546875,
+            "recall": 0.5833333333333334,
+            "f1-score": 0.5645161290322581,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            48,
+            2,
+            3,
+            7
+          ],
+          [
+            8,
+            32,
+            3,
+            17
+          ],
+          [
+            30,
+            3,
+            22,
+            5
+          ],
+          [
+            17,
+            6,
+            2,
+            35
+          ]
+        ]
+      },
+      "file": "model-4.pt",
+      "sha256": "b0f550ecbde99485652b287f68e3b5e9597df7eb472d1fda224357022d35c29d",
+      "bytes": 44791243,
+      "parameters": 11178564,
+      "resolution": 96,
+      "pretrained": true
+    },
+    "EfficientNet-B0": {
+      "test": {
+        "accuracy": 0.85,
+        "macro": {
+          "precision": 0.8546573330323496,
+          "recall": 0.85,
+          "f1-score": 0.850666137583352,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.7794117647058824,
+            "recall": 0.8833333333333333,
+            "f1-score": 0.828125,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.8813559322033898,
+            "recall": 0.8666666666666667,
+            "f1-score": 0.8739495798319328,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.9245283018867925,
+            "recall": 0.8166666666666667,
+            "f1-score": 0.8672566371681416,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.8333333333333334,
+            "recall": 0.8333333333333334,
+            "f1-score": 0.8333333333333334,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            53,
+            1,
+            2,
+            4
+          ],
+          [
+            3,
+            52,
+            1,
+            4
+          ],
+          [
+            8,
+            1,
+            49,
+            2
+          ],
+          [
+            4,
+            5,
+            1,
+            50
+          ]
+        ]
+      },
+      "latency_model_only": {
+        "median_ms": 9.85565,
+        "p95_ms": 11.41231
+      },
+      "shift_matched": {
+        "accuracy": 0.8,
+        "macro": {
+          "precision": 0.8055613540688168,
+          "recall": 0.8,
+          "f1-score": 0.8003031550404025,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.7164179104477612,
+            "recall": 0.8,
+            "f1-score": 0.7559055118110236,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.803030303030303,
+            "recall": 0.8833333333333333,
+            "f1-score": 0.8412698412698413,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.8846153846153846,
+            "recall": 0.7666666666666667,
+            "f1-score": 0.8214285714285714,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.8181818181818182,
+            "recall": 0.75,
+            "f1-score": 0.782608695652174,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            48,
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            53,
+            1,
+            3
+          ],
+          [
+            10,
+            2,
+            46,
+            2
+          ],
+          [
+            6,
+            8,
+            1,
+            45
+          ]
+        ]
+      },
+      "shift": {
+        "accuracy": 0.55,
+        "macro": {
+          "precision": 0.6020689769965711,
+          "recall": 0.55,
+          "f1-score": 0.5379581631112127,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.42105263157894735,
+            "recall": 0.8,
+            "f1-score": 0.5517241379310345,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.6764705882352942,
+            "recall": 0.38333333333333336,
+            "f1-score": 0.48936170212765956,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.6333333333333333,
+            "recall": 0.31666666666666665,
+            "f1-score": 0.4222222222222222,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.6774193548387096,
+            "recall": 0.7,
+            "f1-score": 0.6885245901639344,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            48,
+            3,
+            4,
+            5
+          ],
+          [
+            19,
+            23,
+            6,
+            12
+          ],
+          [
+            36,
+            2,
+            19,
+            3
+          ],
+          [
+            11,
+            6,
+            1,
+            42
+          ]
+        ]
+      },
+      "file": "model-5.pt",
+      "sha256": "22a1ccf599343b9647a74810baac3fbe30d2f56118c38510947a29d6772cc7fd",
+      "bytes": 16340143,
+      "parameters": 4012672,
+      "resolution": 96,
+      "pretrained": true
+    },
+    "MobileNetV3-Small": {
+      "test": {
+        "accuracy": 0.8541666666666666,
+        "macro": {
+          "precision": 0.8555526930523762,
+          "recall": 0.8541666666666667,
+          "f1-score": 0.8534294557508977,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.8148148148148148,
+            "recall": 0.7333333333333333,
+            "f1-score": 0.7719298245614035,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.9824561403508771,
+            "recall": 0.9333333333333333,
+            "f1-score": 0.9572649572649573,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.7741935483870968,
+            "recall": 0.8,
+            "f1-score": 0.7868852459016393,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.8507462686567164,
+            "recall": 0.95,
+            "f1-score": 0.8976377952755905,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            44,
+            0,
+            13,
+            3
+          ],
+          [
+            1,
+            56,
+            0,
+            3
+          ],
+          [
+            8,
+            0,
+            48,
+            4
+          ],
+          [
+            1,
+            1,
+            1,
+            57
+          ]
+        ]
+      },
+      "latency_model_only": {
+        "median_ms": 4.73625,
+        "p95_ms": 7.0537149999999995
+      },
+      "shift_matched": {
+        "accuracy": 0.8333333333333334,
+        "macro": {
+          "precision": 0.8358239016503122,
+          "recall": 0.8333333333333333,
+          "f1-score": 0.8342191384411498,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.7457627118644068,
+            "recall": 0.7333333333333333,
+            "f1-score": 0.7394957983193278,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.9333333333333333,
+            "recall": 0.9333333333333333,
+            "f1-score": 0.9333333333333333,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.734375,
+            "recall": 0.7833333333333333,
+            "f1-score": 0.7580645161290323,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.9298245614035088,
+            "recall": 0.8833333333333333,
+            "f1-score": 0.905982905982906,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            44,
+            1,
+            15,
+            0
+          ],
+          [
+            0,
+            56,
+            1,
+            3
+          ],
+          [
+            12,
+            0,
+            47,
+            1
+          ],
+          [
+            3,
+            3,
+            1,
+            53
+          ]
+        ]
+      },
+      "shift": {
+        "accuracy": 0.5541666666666667,
+        "macro": {
+          "precision": 0.6535770952253254,
+          "recall": 0.5541666666666667,
+          "f1-score": 0.5631755876174851,
+          "support": 240.0
+        },
+        "classes": {
+          "Clean": {
+            "precision": 0.3893805309734513,
+            "recall": 0.7333333333333333,
+            "f1-score": 0.5086705202312138,
+            "support": 60.0
+          },
+          "Blur": {
+            "precision": 0.8888888888888888,
+            "recall": 0.4,
+            "f1-score": 0.5517241379310345,
+            "support": 60.0
+          },
+          "Low illumination": {
+            "precision": 0.5178571428571429,
+            "recall": 0.48333333333333334,
+            "f1-score": 0.5,
+            "support": 60.0
+          },
+          "JPEG compression": {
+            "precision": 0.8181818181818182,
+            "recall": 0.6,
+            "f1-score": 0.6923076923076923,
+            "support": 60.0
+          }
+        },
+        "confusion": [
+          [
+            44,
+            1,
+            15,
+            0
+          ],
+          [
+            22,
+            24,
+            6,
+            8
+          ],
+          [
+            31,
+            0,
+            29,
+            0
+          ],
+          [
+            16,
+            2,
+            6,
+            36
+          ]
+        ]
+      },
+      "file": "model-6.pt",
+      "sha256": "0011d849923b4edc83add71d8aacf4f82ac093c397158db57da85ab6d8dc8293",
+      "bytes": 3843547,
+      "parameters": 929316,
+      "resolution": 128,
+      "pretrained": true
+    }
+  },
+  "mobile_selection": "Higher resolution 128 px",
+  "labels": [
+    "Clean",
+    "Blur",
+    "Low illumination",
+    "JPEG compression"
+  ],
+  "evaluation_source_counts": {
+    "test": 60,
+    "shift": 60
+  }
+}

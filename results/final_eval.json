@@ -1,0 +1,20 @@
+{
+  "dataset": "Synthetic development proxy (no real CelebA shifted set)",
+  "shifted_test_evaluated_once": true,
+  "coverage": 1.0,
+  "macro_recall_accepted": 1.0,
+  "macro_f1_accepted": 1.0,
+  "false_match_rate": 0.0,
+  "ece": 0.0,
+  "parameters": 110208,
+  "latency_ms_per_sample": 7.936135004274547,
+  "threshold": 0.5,
+  "targets": {
+    "macro_recall_high_cost_0_90": true,
+    "macro_f1_shifted_0_75": true,
+    "parameters_lte_25m": true,
+    "latency_lte_100ms": true,
+    "ece_lte_0_10": true
+  },
+  "honest_disclosure": "Real CelebA shifted evaluation is unavailable until a local/authorized manifest exists; the synthetic fallback is development evidence only."
+}

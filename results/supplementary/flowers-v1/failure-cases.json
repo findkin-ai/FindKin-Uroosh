@@ -1,0 +1,125 @@
+{
+  "Statistical baseline": [
+    {
+      "source": "be639befd309",
+      "condition": "Clean",
+      "strength": "none",
+      "true": "Clean",
+      "predicted": "Low illumination",
+      "scores": [
+        0.0055354709983433045,
+        0.0003254342954392152,
+        0.9940470465078991,
+        9.204819831840037e-05
+      ]
+    },
+    {
+      "source": "ef9aa90d13d5",
+      "condition": "Low illumination",
+      "strength": 0.554,
+      "true": "Low illumination",
+      "predicted": "Clean",
+      "scores": [
+        0.7598987088362279,
+        0.0004180190083149326,
+        0.2338877193790412,
+        0.005795552776415998
+      ]
+    }
+  ],
+  "Custom CNN": [
+    {
+      "source": "38611c99d2b4",
+      "condition": "Clean",
+      "strength": "none",
+      "true": "Clean",
+      "predicted": "Low illumination",
+      "scores": [
+        0.005351309664547443,
+        0.027112692594528198,
+        0.9595088958740234,
+        0.008027156814932823
+      ]
+    },
+    {
+      "source": "38611c99d2b4",
+      "condition": "Blur",
+      "strength": 1.487,
+      "true": "Blur",
+      "predicted": "Low illumination",
+      "scores": [
+        0.0014876783825457096,
+        0.015854714438319206,
+        0.9801053404808044,
+        0.0025521700736135244
+      ]
+    },
+    {
+      "source": "38611c99d2b4",
+      "condition": "JPEG compression",
+      "strength": 16,
+      "true": "JPEG compression",
+      "predicted": "Low illumination",
+      "scores": [
+        0.004067516885697842,
+        0.026505498215556145,
+        0.9628835916519165,
+        0.006543362978845835
+      ]
+    }
+  ],
+  "MobileNetV3-Small": [
+    {
+      "source": "6c4293df0a6f",
+      "condition": "Clean",
+      "strength": "none",
+      "true": "Clean",
+      "predicted": "JPEG compression",
+      "scores": [
+        0.004322095308452845,
+        1.4206650121195707e-05,
+        2.2932625142857432e-05,
+        0.995640754699707
+      ]
+    },
+    {
+      "source": "61bf03a7c759",
+      "condition": "Blur",
+      "strength": 2.313,
+      "true": "Blur",
+      "predicted": "JPEG compression",
+      "scores": [
+        0.0002335350145585835,
+        0.06314785778522491,
+        7.316687697311863e-05,
+        0.9365454912185669
+      ]
+    },
+    {
+      "source": "ecb27a4b36ed",
+      "condition": "Low illumination",
+      "strength": 0.562,
+      "true": "Low illumination",
+      "predicted": "Clean",
+      "scores": [
+        0.9881767630577087,
+        1.0871264748857357e-05,
+        0.009432126767933369,
+        0.0023802854120731354
+      ]
+    },
+    {
+      "source": "c01ea00b6fcc",
+      "condition": "JPEG compression",
+      "strength": 19,
+      "true": "JPEG compression",
+      "predicted": "Blur",
+      "scores": [
+        0.0006722274702042341,
+        0.8541708588600159,
+        0.03444815054535866,
+        0.11070869117975235
+      ]
+    }
+  ]
+}
