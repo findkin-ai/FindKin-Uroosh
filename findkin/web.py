@@ -30,6 +30,7 @@ from findkin.models import FindKinEmbedding
 from findkin.demo_inference import load_gallery, prepare_face, rank_candidates
 from findkin.robustness import corruption
 from findkin.web_evidence import load_evidence
+from findkin.quality_web import router as quality_router
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -221,6 +222,7 @@ async def lifespan(application):
 
 app = FastAPI(title="FindKin local research API", lifespan=lifespan)
 app.include_router(case_router)
+app.include_router(quality_router)
 
 
 @app.middleware("http")

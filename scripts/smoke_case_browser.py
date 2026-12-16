@@ -117,7 +117,7 @@ def smoke(browser, scratch, screenshots):
         research_ready = response_json(base + "/api/health")["ready"]
         browser.call("Page.navigate", url=base)
         browser.wait("document.querySelector('h1') !== null")
-        browser.wait("performance.getEntriesByType('resource').some(e => e.name.includes('foothills'))")
+        browser.wait("document.querySelector('.hero .hero-primary') !== null")
         screenshot(browser, screenshots, "findkin-monitor-home.png")
         browser.click("I Found Someone")
         browser.wait("document.querySelector('[name=location]') !== null")

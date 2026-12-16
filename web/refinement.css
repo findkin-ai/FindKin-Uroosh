@@ -55,7 +55,6 @@ body { color: var(--ink); }
 .hero h1 { font: 550 clamp(2.6rem,4.1vw,4.55rem)/.99 Georgia,"Times New Roman",serif; color: #fffdf0; letter-spacing: -.042em; }
 .hero-copy > p:not(.hero-context) { color: #e0ede6; font-size: .98rem; }
 .hero-copy .hero-privacy { display: flex; align-items: center; gap: 6px; margin-top: 17px; color: #cfe8dd; font-size: .77rem !important; }
-.hero-visual { align-self: stretch; min-height: 300px; background: linear-gradient(90deg,#183a32aa,transparent 34%),url('./assets/foothills.webp') center 54% / cover no-repeat #335546; }
 .button { min-height: 44px; border-radius: 10px; }
 .button.hero-primary { background: #dbefc5; color: #183b30; }
 .button.hero-primary:hover { background: #eef7dc; }
@@ -129,7 +128,6 @@ th, .tabs { background: var(--surface-alt); color: var(--ink); border-color: var
   .hero { grid-template-columns: 1fr; border-radius: 16px; min-height: 0; }
   .hero-copy { padding: 24px 19px; }
   .hero h1 { font-size: clamp(2.2rem, 8vw, 3.4rem); }
-  .hero-visual { min-height: 130px; background-image: linear-gradient(180deg,#183a3255,transparent 60%),url('./assets/foothills.webp'); }
   .content { gap: 13px; }
   .home-steps { grid-template-columns: 1fr; gap: 7px; }
   .home-steps li { padding: 12px; display: grid; grid-template-columns: 36px minmax(0,1fr); gap: 2px 9px; }

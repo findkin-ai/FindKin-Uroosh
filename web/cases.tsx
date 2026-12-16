@@ -234,19 +234,21 @@ function ReportDirectoryCard({ record, operatorKey, view, onDelete }: {
 }) {
   const date = new Date(record.created_at).toLocaleDateString([], { dateStyle: 'medium', timeZone: 'UTC' })
   const detailLink = '#case/' + record.id + (view ? '?from=' + view : '')
-  return <li className="directory-card">
-    <div className="directory-thumbnail"><PrivatePreview report={record} operatorKey={operatorKey} label={record.kind} thumbnail /></div>
-    <div className="directory-summary">
-      <div className="directory-record-heading"><strong>{caseTitle(record)}</strong><StatusTag status={record.status} /></div>
-      <p className="review-case-id">{record.id}{view !== record.kind && ' · ' + (record.kind === 'found' ? 'Found' : 'Missing')}</p>
-      <p className="case-place"><MapPin size={15} aria-hidden="true" />{record.location}</p>
-      <p className="micro">Approximate age {record.age} · Submitted <time dateTime={record.created_at}>{date}</time></p>
-    </div>
-    <div className="actions directory-card-actions">
+  return <tr className="directory-card">
+    <td><div className="directory-identity">
+      <div className="directory-thumbnail"><PrivatePreview report={record} operatorKey={operatorKey} label={record.kind} thumbnail /></div>
+      <div><strong>{caseTitle(record)}</strong><p className="review-case-id">{record.id}</p></div>
+    </div></td>
+    <td data-label="Type">{record.kind === 'found' ? 'Found' : 'Missing'}</td>
+    <td data-label="Approx. age">{record.age}</td>
+    <td data-label="Location">{record.location}</td>
+    <td data-label="Submitted"><time dateTime={record.created_at}>{date}</time></td>
+    <td data-label="Status"><StatusTag status={record.status} /></td>
+    <td><div className="directory-card-actions">
       <a className="button secondary" href={detailLink} aria-label={'View details for ' + record.id}>View Details</a>
       <button type="button" className="button secondary" onClick={onDelete} aria-label={'Delete report ' + record.id}>Delete</button>
-    </div>
-  </li>
+    </div></td>
+  </tr>
 }
 
 function DeleteDirectoryReport({ operatorKey, record, close, saved }: {
@@ -324,8 +326,11 @@ function Directory({ operatorKey, view, onChange }: {
       {invalidDates ? <ErrorBox text="Choose an end date on or after the start date." /> :
         result.error ? <ErrorBox text={result.error} retry={result.retry} /> : !result.data ? <Pending>Loading private reports…</Pending> : <>
           <p className="micro" role="status">{result.data.matched} matching {result.data.matched === 1 ? 'report' : 'reports'}</p>
-          {result.data.items.length ? <ul className="case-list directory-list">{result.data.items.map(record =>
-            <ReportDirectoryCard key={record.id} record={record} operatorKey={operatorKey} view={view} onDelete={() => { setNotice(''); setDeleting(record) }} />)}</ul>
+          {result.data.items.length ? <div className="table-wrap directory-table-wrap"><table className="directory-table">
+            <caption className="sr-only">{view ? directoryTitles[view] : 'Case reports'}</caption>
+            <thead><tr>{['Report', 'Type', 'Approx. age', 'Location', 'Submitted', 'Status', 'Actions'].map(label => <th key={label} scope="col">{label}</th>)}</tr></thead>
+            <tbody className="directory-list">{result.data.items.map(record =>
+            <ReportDirectoryCard key={record.id} record={record} operatorKey={operatorKey} view={view} onDelete={() => { setNotice(''); setDeleting(record) }} />)}</tbody></table></div>
             : <div className="empty"><Search size={23} /><strong>{filtered ? 'No reports match these filters' : 'No reports here yet'}</strong>
               <p>{filtered ? 'Clear or adjust your filters to see more reports.' : view === 'resolved' ? 'Reports appear here when their status is set to Resolved.' : 'Submitted reports appear here automatically.'}</p></div>}
           {(page > 1 || result.data.matched > result.data.page_size) && <div className="actions">

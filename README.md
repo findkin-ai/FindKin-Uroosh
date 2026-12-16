@@ -50,6 +50,11 @@ case suite in an isolated workspace and keep your photographs and test databases
 private. See the [generated-fixture report](results/testing/framework-smoke.md)
 for observed outcomes and local timings.
 
+
+## Image-quality assessment
+
+Open **Assess Image Quality** for local frozen R6 inference or **Image Quality Results** for the saved Flowers experiments. Follow the [redesign and launch guide](docs/product-redesign.md) and the [research supplement](TARGET_DRIVEN_DNN_RESEARCH/README.md) for model provenance, reproducibility and limitations.
+
 ## Evidence and reproduction
 
 - [Public IEEE report](report/findkin-submission-audit.pdf), [analysis notebook](report/lfw-compliance-analysis.ipynb), [technical audit](docs/submission-technical-audit.md), and [model card](MODEL_CARD.md).

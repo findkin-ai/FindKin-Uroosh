@@ -119,8 +119,8 @@ def smoke(browser, base, scratch, screenshots):
     browser.call("Page.bringToFront")
     browser.call("Page.navigate", url=base)
     browser.wait("document.body.innerText.includes('Local model ready')")
-    browser.wait("document.querySelector('h1').textContent === 'Connecting Families Through Responsible AI'")
-    browser.wait("performance.getEntriesByType('resource').some(e => e.name.includes('foothills'))")
+    browser.wait("document.querySelector('h1').textContent === 'Case workspace'")
+    browser.wait("document.querySelector('.hero .hero-primary') !== null")
     if screenshots:
         browser.screenshot(screenshots / "findkin-refined-desktop.png")
 
@@ -224,7 +224,7 @@ def smoke(browser, base, scratch, screenshots):
 
     for width in (768, 390):
         browser.call("Emulation.setDeviceMetricsOverride", width=width, height=844, deviceScaleFactor=1, mobile=True)
-        browser.route("home", "Connecting Families Through Responsible AI")
+        browser.route("home", "Case workspace")
         browser.wait(f"document.documentElement.clientWidth === {width}")
         assert browser.js("document.documentElement.scrollWidth <= document.documentElement.clientWidth")
         browser.js("document.querySelector('.mobile-menu').focus()")
@@ -237,7 +237,7 @@ def smoke(browser, base, scratch, screenshots):
     key(browser, "Enter", 13)
     browser.wait("document.documentElement.dataset.theme === 'dark'")
     browser.call("Page.reload")
-    browser.wait("document.documentElement.dataset.theme === 'dark' && !!document.querySelector('.hero-visual')")
+    browser.wait("document.documentElement.dataset.theme === 'dark' && !!document.querySelector('.hero-copy')")
     if screenshots:
         browser.screenshot(screenshots / "findkin-refined-mobile-dark.png")
     browser.js("document.querySelector('[aria-label=\"Dark theme\"]').click()")

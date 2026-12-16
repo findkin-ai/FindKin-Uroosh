@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { Activity, Aperture, ArrowDownRight, ArrowRight, BarChart3, BookOpen, CircuitBoard, ClipboardList, Cpu, FlaskConical, Focus, GalleryHorizontalEnd, GitBranch, HeartHandshake, House, Info, Layers3, LockKeyhole, Menu, Moon, ScanFace, Search, ShieldAlert, Sun, UserPlus, UserRoundSearch, X } from 'lucide-react'
+import { Activity, Aperture, ArrowDownRight, ArrowRight, BarChart3, BookOpen, CircuitBoard, ClipboardList, Cpu, FlaskConical, Focus, GalleryHorizontalEnd, ImagePlus, GitBranch, House, Info, Layers3, LockKeyhole, Menu, Moon, ScanFace, Search, ShieldAlert, Sun, UserPlus, UserRoundSearch, X } from 'lucide-react'
 import { count, percent, type Evidence, type Health, type Model } from './api'
 import { ErrorBox, Heading, Metric, Note, Panel, Pending, useResource } from './components'
 import { Explanation, GalleryPage, IdentitySearch, RobustnessLab, type QueryState } from './workspace'
@@ -10,6 +10,10 @@ import { CaseReceipt, TrackReport } from './case-tracking'
 import type { Receipt } from './case-api'
 import './style.css'
 import './refinement.css'
+import './product.css'
+
+const QualityAssessment = lazy(() => import('./quality-research').then(module => ({ default: module.QualityAssessment })))
+const QualityResearch = lazy(() => import('./quality-research').then(module => ({ default: module.QualityResearch })))
 
 const pages = {
   home: { label: 'Home', icon: House },
@@ -25,6 +29,8 @@ const pages = {
   analytics: { label: 'Research Results', icon: BarChart3 },
   robustness: { label: 'Image Robustness Lab', icon: FlaskConical },
   model: { label: 'Model Details', icon: CircuitBoard },
+  'quality-assessment': { label: 'Assess Image Quality', icon: ImagePlus },
+  'quality-research': { label: 'Image Quality Results', icon: BarChart3 },
   about: { label: 'About FindKin', icon: Info },
 }
 type Page = keyof typeof pages
@@ -52,8 +58,7 @@ function Home({ health }: { health?: Health }) {
   return <>
     <section className="hero">
       <div className="hero-copy">
-        <p className="hero-context"><HeartHandshake size={18} /> FindKin</p>
-        <h1>Connecting Families Through Responsible AI</h1>
+        <h1>Case workspace</h1>
         <p>Create a fictional missing or found report, then review possible connections using location, dates and descriptions.</p>
         <div className="actions">
           <a className="button hero-primary" href="#report-found"><UserPlus size={19} /> I Found Someone <ArrowRight size={17} /></a>
@@ -61,7 +66,7 @@ function Home({ health }: { health?: Health }) {
         </div>
         <p className="hero-privacy"><LockKeyhole size={15} /> Reports and attachments stay in the private workspace on this device.</p>
       </div>
-      <div className="hero-visual" aria-hidden="true" />
+
     </section>
     <Note title="Educational prototype">Practice with fictional cases. A potential link is a lead for human review. This workspace does not contact responders or confirm identity or reunification.</Note>
     <section className="home-how" aria-labelledby="getting-started">
@@ -161,7 +166,9 @@ function About() {
 
 const groups: { label: string; items: Page[] }[] = [
   { label: 'Case workspace', items: ['home', 'report-found', 'report-missing', 'track', 'cases'] },
-  { label: 'Research', items: ['search', 'gallery', 'explain', 'analytics', 'robustness', 'model', 'about'] },
+  { label: 'Facial retrieval research', items: ['search', 'gallery', 'explain', 'analytics', 'robustness', 'model'] },
+  { label: 'Image quality research', items: ['quality-assessment', 'quality-research'] },
+  { label: 'Project', items: ['about'] },
 ]
 function App() {
   const [route, setRoute] = useState(window.location.hash)
@@ -247,6 +254,8 @@ function App() {
         {page === 'gallery' && <GalleryPage />}
         {page === 'explain' && <Explanation query={lastQuery} />}
         {page === 'analytics' && <Suspense fallback={<Pending />}><Analytics /></Suspense>}
+        {page === 'quality-assessment' && <Suspense fallback={<Pending />}><QualityAssessment /></Suspense>}
+        {page === 'quality-research' && <Suspense fallback={<Pending />}><QualityResearch /></Suspense>}
         {page === 'robustness' && <RobustnessLab />}
         {page === 'model' && <ModelInfo />}
         {page === 'about' && <About />}
