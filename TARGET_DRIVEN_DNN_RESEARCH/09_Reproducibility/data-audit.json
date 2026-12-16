@@ -1,0 +1,81 @@
+{
+  "archive_sha256": "4c54ace7911aaffe13a365c34f650e71dd5bf1be0a58b464e5a7183e3e595d9c",
+  "license_notice": "CC BY 2.0, archive flower_photos/LICENSE.txt",
+  "readable_originals": 3670,
+  "corrupt_originals": 0,
+  "historical_manifest_counts": {
+    "outputs/quality-study/flower-quality-v1/sources.json": 480,
+    "outputs/quality-study/flower-quality-followup-v2/sources.json": 420,
+    "experiments/advanced-image-quality/runs/cpu-pilot-2026-12-15/development-manifest.json": 1260,
+    "experiments/advanced-image-quality/runs/cpu-pilot-2026-12-15/sealed-final-manifest.json": 300
+  },
+  "historical_manifest_sha256": {
+    "outputs/quality-study/flower-quality-v1/sources.json": "4419727ca1451f3f024e0ec34532ba4ea75151ad87a225801a11349d3f16fbbe",
+    "outputs/quality-study/flower-quality-followup-v2/sources.json": "0cfe36d6fa6ddaed454c59bae899d09dea5251f0bd4ead2b07b8ba7eef988485",
+    "experiments/advanced-image-quality/runs/cpu-pilot-2026-12-15/development-manifest.json": "765126f3d2853ff32053cafc7046f0948add044f66c1c6d32bba9951d8e01944",
+    "experiments/advanced-image-quality/runs/cpu-pilot-2026-12-15/sealed-final-manifest.json": "1cae36618235b41980e7eb0f6225f589f25ef1513c1253eb0672ef9361369ab1"
+  },
+  "prior_originals": 2460,
+  "prior_linked_originals_excluded": 2478,
+  "prior_linked_groups_excluded": 2460,
+  "all_archive_groups": 3646,
+  "eligible_groups_by_species": {
+    "daisy": 136,
+    "dandelion": 402,
+    "roses": 145,
+    "sunflowers": 200,
+    "tulips": 303
+  },
+  "eligible_groups": 1186,
+  "partition_seed": 3412027,
+  "assigned_groups": {
+    "selection": 150,
+    "calibration": 150,
+    "final": 200,
+    "train": 600,
+    "reserve": 86
+  },
+  "species_by_role": {
+    "selection": {
+      "daisy": 30,
+      "dandelion": 30,
+      "roses": 30,
+      "sunflowers": 30,
+      "tulips": 30
+    },
+    "calibration": {
+      "daisy": 30,
+      "dandelion": 30,
+      "roses": 30,
+      "sunflowers": 30,
+      "tulips": 30
+    },
+    "final": {
+      "daisy": 40,
+      "dandelion": 40,
+      "roses": 40,
+      "sunflowers": 40,
+      "tulips": 40
+    },
+    "train": {
+      "dandelion": 261,
+      "tulips": 176,
+      "roses": 38,
+      "daisy": 35,
+      "sunflowers": 90
+    },
+    "reserve": {
+      "dandelion": 41,
+      "tulips": 27,
+      "roses": 7,
+      "sunflowers": 10,
+      "daisy": 1
+    }
+  },
+  "cross_role_group_overlap": 0,
+  "historical_overlap": 0,
+  "development_manifest_sha256": "e6652a4b631f73f4f02bb9541bec3af53bb12df1450972ab0367ace2f6658db5",
+  "locked_manifest_sha256": "d0130334cf2af4432764e9cdc258dc22546da7d18e8b876df2b805f44b95201c",
+  "evaluation_opened": false,
+  "group_rule": "transitive links via Flickr ID, exact encoded/canonical RGB SHA-256 or dHash <=4 at 96/128/192"
+}

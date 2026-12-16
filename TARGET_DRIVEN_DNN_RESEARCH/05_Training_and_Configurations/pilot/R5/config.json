@@ -1,0 +1,20 @@
+{
+  "id": "R5",
+  "arm": "Multi-scale spatial features",
+  "matched_parent": "R1",
+  "single_change": "replace single-scale head with pooled early/late features, retaining the same input and training recipe",
+  "seed": 42,
+  "epochs": 4,
+  "batch": 32,
+  "side": 128,
+  "optimizer": "AdamW",
+  "initial_lr": [
+    0.001
+  ],
+  "weight_decay": 0.0001,
+  "loss": "cross_entropy",
+  "selection_rule": "maximize min(subtle, strong) macro F1, then ordinary macro F1, earliest tie",
+  "runner_sha256": "4c215726bb0a80d8fe6d7a4e1e56ac717f30389376ff174b772a9ebcee554458",
+  "plan_sha256": "af533e932899f0e2f4fe4529ee74f7a21965141ee7f884c37caa0d1159b7755f",
+  "cohort_sha256": "621a0fa054e18922b74eb1324ea8f588f5027bea62860d6c8c4529601a8d8482"
+}

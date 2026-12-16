@@ -1,0 +1,51 @@
+[
+  {
+    "condition": "Blur",
+    "prediction": "Blur",
+    "source_group": "ed37c56877cc35c606050a7f95201aad9638001f4db9896d931e788454741005",
+    "archive_member": "flower_photos/daisy/5869147563_66fb88119d.jpg",
+    "positive_map": true
+  },
+  {
+    "condition": "Low light",
+    "prediction": "Low light",
+    "source_group": "ed37c56877cc35c606050a7f95201aad9638001f4db9896d931e788454741005",
+    "archive_member": "flower_photos/daisy/5869147563_66fb88119d.jpg",
+    "positive_map": true
+  },
+  {
+    "condition": "Low light",
+    "prediction": "Clean",
+    "source_group": "ce415cf4ddf33e39e91b175fa2406600b366d67c26d1abb0a60dfabaee8aa6ce",
+    "archive_member": "flower_photos/daisy/15784493690_b1858cdb2b_n.jpg",
+    "positive_map": true
+  },
+  {
+    "condition": "JPEG",
+    "prediction": "JPEG",
+    "source_group": "ed37c56877cc35c606050a7f95201aad9638001f4db9896d931e788454741005",
+    "archive_member": "flower_photos/daisy/5869147563_66fb88119d.jpg",
+    "positive_map": true
+  },
+  {
+    "condition": "JPEG",
+    "prediction": "Clean",
+    "source_group": "f0aea69408a5b938038af72293947967d2a5e9070b3d24c8f3e4639f69cf3c5d",
+    "archive_member": "flower_photos/daisy/2646438199_b309cffd65_n.jpg",
+    "positive_map": true
+  },
+  {
+    "condition": "Occlusion",
+    "prediction": "Occlusion",
+    "source_group": "ed37c56877cc35c606050a7f95201aad9638001f4db9896d931e788454741005",
+    "archive_member": "flower_photos/daisy/5869147563_66fb88119d.jpg",
+    "positive_map": true
+  },
+  {
+    "condition": "Occlusion",
+    "prediction": "Clean",
+    "source_group": "28ce32ee162a0b4aab84ce88ed719fc98d1d5e29288665a252a5a2c894d29868",
+    "archive_member": "flower_photos/dandelion/8717157979_05cbc10cc1.jpg",
+    "positive_map": true
+  }
+]

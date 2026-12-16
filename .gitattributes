@@ -11,3 +11,4 @@ findkin/retrieval.py -text
 findkin/robustness.py -text
 results/lfw/** -text
 results/supplementary/** -text
+TARGET_DRIVEN_DNN_RESEARCH/09_Reproducibility/final/freeze.json -text

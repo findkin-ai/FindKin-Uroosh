@@ -1,0 +1,3145 @@
+{
+  "version": "target-driven-final-1",
+  "selected_arm": "R6",
+  "selection_basis": "Frozen full-development ranking, model-selection groups only",
+  "comparator_policy": "R0 ordinary-only, R1 multi-severity, R5 multi-scale. All three existing checkpoints per arm. Comparison only with no reselection.",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "regimes": {
+    "ordinary": {
+      "blur": [
+        1.2,
+        2.4
+      ],
+      "light": [
+        0.45,
+        0.7
+      ],
+      "jpeg": [
+        24,
+        45
+      ],
+      "occlusion": [
+        0.12,
+        0.22
+      ]
+    },
+    "subtle": {
+      "blur": [
+        0.95,
+        1.1
+      ],
+      "light": [
+        0.71,
+        0.75
+      ],
+      "jpeg": [
+        46,
+        54
+      ],
+      "occlusion": [
+        0.095,
+        0.11
+      ]
+    },
+    "strong": {
+      "blur": [
+        3,
+        4.5
+      ],
+      "light": [
+        0.22,
+        0.38
+      ],
+      "jpeg": [
+        8,
+        18
+      ],
+      "occlusion": [
+        0.25,
+        0.38
+      ]
+    }
+  },
+  "labels": [
+    "Clean",
+    "Blur",
+    "Low light",
+    "JPEG",
+    "Occlusion"
+  ],
+  "canvas_px": 192,
+  "resize": "train_pilot.to_array; PIL bilinear after common canvas; no resize at 192",
+  "perturbation": "train_pilot.make_variants, source-keyed draws with shared clean controls and constant algorithm across severities",
+  "shared_clean_predictions": true,
+  "classifier": "five-way argmax, no reject or abstention threshold",
+  "calibration": {
+    "sources": 150,
+    "variant_count": 750,
+    "regime": "ordinary",
+    "method": "per-checkpoint positive scalar temperature minimizing multiclass NLL on calibration only",
+    "search": "bounded log T, T in [0.05,20]",
+    "ece": "10 equal-width bins on max class probability"
+  },
+  "targets": {
+    "macro_recall": {
+      "minimum": 0.9,
+      "scope": "each regime, seed mean"
+    },
+    "subtle_macro_f1": {
+      "minimum": 0.75,
+      "scope": "subtle, seed mean"
+    },
+    "strong_macro_f1": {
+      "minimum": 0.75,
+      "scope": "strong, seed mean"
+    },
+    "calibrated_ece": {
+      "maximum": 0.1,
+      "scope": "each regime, seed mean; raw also reported"
+    },
+    "parameters": {
+      "maximum": 25000000,
+      "scope": "each selected checkpoint"
+    },
+    "native_cpu_p95_ms": {
+      "maximum": 100,
+      "scope": "every seed; verified separately on native development selection JPEG bytes"
+    },
+    "ordinary_macro_f1": {
+      "minimum": 0.96,
+      "scope": "ordinary, seed mean"
+    }
+  },
+  "source_archive_sha256": "4c54ace7911aaffe13a365c34f650e71dd5bf1be0a58b464e5a7183e3e595d9c",
+  "final_manifest_sha256": "d0130334cf2af4432764e9cdc258dc22546da7d18e8b876df2b805f44b95201c",
+  "development_manifest_sha256": "e6652a4b631f73f4f02bb9541bec3af53bb12df1450972ab0367ace2f6658db5",
+  "full_protocol_sha256": "6971eb6f18f66f1e015ede20dc5ed9bbdf977001c3970a33e20a52ccd38f9ce0",
+  "development_ranking_sha256": "5aa950514d48d49e3ad2310905491e65fa9ff41c31f9d38c1ec20cc3492fa90e",
+  "study_plan_sha256": "af533e932899f0e2f4fe4529ee74f7a21965141ee7f884c37caa0d1159b7755f",
+  "evaluator_sha256": "01ef646fb5c00fc4300f1ec1846cece026887ae636eb3c0ee0066a65ed7d779d",
+  "generator_model_sha256": "4c215726bb0a80d8fe6d7a4e1e56ac717f30389376ff174b772a9ebcee554458",
+  "comparator_order": [
+    "R0-seed42",
+    "R0-seed123",
+    "R0-seed2026",
+    "R1-seed42",
+    "R1-seed123",
+    "R1-seed2026",
+    "R5-seed42",
+    "R5-seed123",
+    "R5-seed2026",
+    "R6-seed42",
+    "R6-seed123",
+    "R6-seed2026"
+  ],
+  "final_n_originals": 200,
+  "final_n_per_regime": 1000,
+  "visual_policy": "Grad-CAM uses development selection only. Final galleries use saved predictions and pixels from the single evaluation without new inference.",
+  "fits": [
+    {
+      "id": "R0-seed42",
+      "arm": "R0",
+      "seed": 42,
+      "selected_epoch": 15,
+      "side_px": 128,
+      "checkpoint_sha256": "bb7a756bcc42ea04eb65be73d793ed177e59d9648a1ad1d40b9a283df534adde",
+      "parameters": 40349,
+      "trainable_parameters": 40349,
+      "checkpoint_bytes": 177729,
+      "native_latency": {
+        "id": "R0-seed42",
+        "native_median_ms": 3.4867,
+        "native_p95_ms": 6.5127299999999995,
+        "trials": 100,
+        "warmups": 15,
+        "scope": "native encoded JPEG bytes in memory including decode, EXIF, RGB conversion, crop/resize, scaling, forward and argmax",
+        "checkpoint_sha256": "bb7a756bcc42ea04eb65be73d793ed177e59d9648a1ad1d40b9a283df534adde"
+      },
+      "canonical_latency": {
+        "median_ms": 6.225849999999999,
+        "p95_ms": 7.554859999999999,
+        "warmups": 15,
+        "measured": 100,
+        "transport": "lossless PNG of degraded 192px canvas",
+        "scope": "in-memory bytes through decode, EXIF orientation, model input resize, normalization, forward and argmax",
+        "resize_occurred": true,
+        "disk_io_included": false
+      },
+      "temperature": 1.1714220767817103,
+      "calibration_ordinary": {
+        "accuracy": 0.7893333333333333,
+        "balanced_accuracy": 0.7893333333333332,
+        "macro_precision": 0.7899976820565054,
+        "macro_recall": 0.7893333333333332,
+        "macro_f1": 0.7712988671754579,
+        "weighted_precision": 0.7899976820565056,
+        "weighted_recall": 0.7893333333333333,
+        "weighted_f1": 0.771298867175458,
+        "macro_specificity": 0.9473333333333335,
+        "confusion_matrix": [
+          [
+            116,
+            1,
+            8,
+            24,
+            1
+          ],
+          [
+            0,
+            149,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            149,
+            0,
+            0
+          ],
+          [
+            105,
+            1,
+            6,
+            37,
+            1
+          ],
+          [
+            3,
+            1,
+            1,
+            4,
+            141
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.5178571428571429,
+            "recall": 0.7733333333333333,
+            "f1": 0.6203208556149733,
+            "specificity": 0.82,
+            "support": 150
+          },
+          "Blur": {
+            "precision": 0.9738562091503268,
+            "recall": 0.9933333333333333,
+            "f1": 0.9834983498349835,
+            "specificity": 0.9933333333333333,
+            "support": 150
+          },
+          "Low light": {
+            "precision": 0.9030303030303031,
+            "recall": 0.9933333333333333,
+            "f1": 0.946031746031746,
+            "specificity": 0.9733333333333334,
+            "support": 150
+          },
+          "JPEG": {
+            "precision": 0.5692307692307692,
+            "recall": 0.24666666666666667,
+            "f1": 0.34418604651162793,
+            "specificity": 0.9533333333333334,
+            "support": 150
+          },
+          "Occlusion": {
+            "precision": 0.986013986013986,
+            "recall": 0.94,
+            "f1": 0.962457337883959,
+            "specificity": 0.9966666666666667,
+            "support": 150
+          }
+        },
+        "raw": {
+          "ece": 0.015757634458429825,
+          "brier": 0.2412970548361374,
+          "nll": 0.3833768426197192,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 6,
+              "confidence": 0.36095381572333207,
+              "accuracy": 0.16666666666666666
+            },
+            {
+              "bin": 4,
+              "count": 27,
+              "confidence": 0.46900163100188597,
+              "accuracy": 0.4444444444444444
+            },
+            {
+              "bin": 5,
+              "count": 230,
+              "confidence": 0.538613646684776,
+              "accuracy": 0.5391304347826087
+            },
+            {
+              "bin": 6,
+              "count": 48,
+              "confidence": 0.6348551299337013,
+              "accuracy": 0.5416666666666666
+            },
+            {
+              "bin": 7,
+              "count": 5,
+              "confidence": 0.7501416092960006,
+              "accuracy": 0.6
+            },
+            {
+              "bin": 8,
+              "count": 12,
+              "confidence": 0.8580234613885328,
+              "accuracy": 0.9166666666666666
+            },
+            {
+              "bin": 9,
+              "count": 422,
+              "confidence": 0.9927562201499873,
+              "accuracy": 0.9834123222748815
+            }
+          ]
+        },
+        "calibrated": {
+          "ece": 0.00932495759132134,
+          "brier": 0.24047363160450216,
+          "nll": 0.38078798115199836,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 7,
+              "confidence": 0.3586579161917825,
+              "accuracy": 0.2857142857142857
+            },
+            {
+              "bin": 4,
+              "count": 39,
+              "confidence": 0.4690650620328265,
+              "accuracy": 0.46153846153846156
+            },
+            {
+              "bin": 5,
+              "count": 239,
+              "confidence": 0.5362551042130752,
+              "accuracy": 0.5397489539748954
+            },
+            {
+              "bin": 6,
+              "count": 29,
+              "confidence": 0.6254419303515392,
+              "accuracy": 0.5172413793103449
+            },
+            {
+              "bin": 7,
+              "count": 7,
+              "confidence": 0.7596350450777727,
+              "accuracy": 0.8571428571428571
+            },
+            {
+              "bin": 8,
+              "count": 19,
+              "confidence": 0.859012091420242,
+              "accuracy": 0.8947368421052632
+            },
+            {
+              "bin": 9,
+              "count": 410,
+              "confidence": 0.9898912300978723,
+              "accuracy": 0.9878048780487805
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R0-seed123",
+      "arm": "R0",
+      "seed": 123,
+      "selected_epoch": 6,
+      "side_px": 128,
+      "checkpoint_sha256": "919fc714e523069dac26879d25e1da1664fed0b96243a95abeeb9e08a8fb880c",
+      "parameters": 40349,
+      "trainable_parameters": 40349,
+      "checkpoint_bytes": 177729,
+      "native_latency": {
+        "id": "R0-seed123",
+        "native_median_ms": 3.0526999999999997,
+        "native_p95_ms": 5.561634999999999,
+        "trials": 100,
+        "warmups": 15,
+        "scope": "native encoded JPEG bytes in memory including decode, EXIF, RGB conversion, crop/resize, scaling, forward and argmax",
+        "checkpoint_sha256": "919fc714e523069dac26879d25e1da1664fed0b96243a95abeeb9e08a8fb880c"
+      },
+      "canonical_latency": {
+        "median_ms": 6.270300000000001,
+        "p95_ms": 7.12114,
+        "warmups": 15,
+        "measured": 100,
+        "transport": "lossless PNG of degraded 192px canvas",
+        "scope": "in-memory bytes through decode, EXIF orientation, model input resize, normalization, forward and argmax",
+        "resize_occurred": true,
+        "disk_io_included": false
+      },
+      "temperature": 1.0461137656670287,
+      "calibration_ordinary": {
+        "accuracy": 0.756,
+        "balanced_accuracy": 0.756,
+        "macro_precision": 0.7601811563809572,
+        "macro_recall": 0.756,
+        "macro_f1": 0.7486227615034492,
+        "weighted_precision": 0.7601811563809573,
+        "weighted_recall": 0.756,
+        "weighted_f1": 0.7486227615034492,
+        "macro_specificity": 0.9390000000000001,
+        "confusion_matrix": [
+          [
+            100,
+            6,
+            1,
+            43,
+            0
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            9,
+            129,
+            5,
+            0
+          ],
+          [
+            98,
+            7,
+            1,
+            44,
+            0
+          ],
+          [
+            3,
+            3,
+            0,
+            0,
+            144
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.4807692307692308,
+            "recall": 0.6666666666666666,
+            "f1": 0.5586592178770949,
+            "specificity": 0.82,
+            "support": 150
+          },
+          "Blur": {
+            "precision": 0.8571428571428571,
+            "recall": 1.0,
+            "f1": 0.9230769230769231,
+            "specificity": 0.9583333333333334,
+            "support": 150
+          },
+          "Low light": {
+            "precision": 0.9847328244274809,
+            "recall": 0.86,
+            "f1": 0.9181494661921709,
+            "specificity": 0.9966666666666667,
+            "support": 150
+          },
+          "JPEG": {
+            "precision": 0.4782608695652174,
+            "recall": 0.29333333333333333,
+            "f1": 0.36363636363636365,
+            "specificity": 0.92,
+            "support": 150
+          },
+          "Occlusion": {
+            "precision": 1.0,
+            "recall": 0.96,
+            "f1": 0.9795918367346939,
+            "specificity": 1.0,
+            "support": 150
+          }
+        },
+        "raw": {
+          "ece": 0.026220780882017194,
+          "brier": 0.27914112895267196,
+          "nll": 0.48186611551896447,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 10,
+              "confidence": 0.36844662383897236,
+              "accuracy": 0.4
+            },
+            {
+              "bin": 4,
+              "count": 81,
+              "confidence": 0.4681778534133432,
+              "accuracy": 0.4444444444444444
+            },
+            {
+              "bin": 5,
+              "count": 220,
+              "confidence": 0.5387260985751854,
+              "accuracy": 0.5136363636363637
+            },
+            {
+              "bin": 6,
+              "count": 30,
+              "confidence": 0.6419438578242309,
+              "accuracy": 0.5666666666666667
+            },
+            {
+              "bin": 7,
+              "count": 15,
+              "confidence": 0.7601923421377978,
+              "accuracy": 0.9333333333333333
+            },
+            {
+              "bin": 8,
+              "count": 44,
+              "confidence": 0.8679884157458144,
+              "accuracy": 0.9545454545454546
+            },
+            {
+              "bin": 9,
+              "count": 350,
+              "confidence": 0.9835541822201055,
+              "accuracy": 0.9742857142857143
+            }
+          ]
+        },
+        "calibrated": {
+          "ece": 0.027764524279425218,
+          "brier": 0.27943129458646554,
+          "nll": 0.48155605729231843,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 11,
+              "confidence": 0.368714672307413,
+              "accuracy": 0.45454545454545453
+            },
+            {
+              "bin": 4,
+              "count": 96,
+              "confidence": 0.4698564607427674,
+              "accuracy": 0.46875
+            },
+            {
+              "bin": 5,
+              "count": 208,
+              "confidence": 0.5385806840496221,
+              "accuracy": 0.5
+            },
+            {
+              "bin": 6,
+              "count": 26,
+              "confidence": 0.6368311975168676,
+              "accuracy": 0.6153846153846154
+            },
+            {
+              "bin": 7,
+              "count": 16,
+              "confidence": 0.7463658125436692,
+              "accuracy": 0.9375
+            },
+            {
+              "bin": 8,
+              "count": 51,
+              "confidence": 0.861494742313409,
+              "accuracy": 0.9607843137254902
+            },
+            {
+              "bin": 9,
+              "count": 342,
+              "confidence": 0.9826570930250509,
+              "accuracy": 0.9736842105263158
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R0-seed2026",
+      "arm": "R0",
+      "seed": 2026,
+      "selected_epoch": 16,
+      "side_px": 128,
+      "checkpoint_sha256": "e0b9582aa2cc9d21f82891e65c97c218754a1e92ffd13b42b5d3d2c27f2645ce",
+      "parameters": 40349,
+      "trainable_parameters": 40349,
+      "checkpoint_bytes": 177729,
+      "native_latency": {
+        "id": "R0-seed2026",
+        "native_median_ms": 3.0134,
+        "native_p95_ms": 5.486,
+        "trials": 100,
+        "warmups": 15,
+        "scope": "native encoded JPEG bytes in memory including decode, EXIF, RGB conversion, crop/resize, scaling, forward and argmax",
+        "checkpoint_sha256": "e0b9582aa2cc9d21f82891e65c97c218754a1e92ffd13b42b5d3d2c27f2645ce"
+      },
+      "canonical_latency": {
+        "median_ms": 2.9738,
+        "p95_ms": 4.233974999999999,
+        "warmups": 15,
+        "measured": 100,
+        "transport": "lossless PNG of degraded 192px canvas",
+        "scope": "in-memory bytes through decode, EXIF orientation, model input resize, normalization, forward and argmax",
+        "resize_occurred": true,
+        "disk_io_included": false
+      },
+      "temperature": 0.9567487007003882,
+      "calibration_ordinary": {
+        "accuracy": 0.9426666666666667,
+        "balanced_accuracy": 0.9426666666666665,
+        "macro_precision": 0.9468172452547453,
+        "macro_recall": 0.9426666666666665,
+        "macro_f1": 0.9423440204186386,
+        "weighted_precision": 0.9468172452547453,
+        "weighted_recall": 0.9426666666666667,
+        "weighted_f1": 0.9423440204186386,
+        "macro_specificity": 0.9856666666666666,
+        "confusion_matrix": [
+          [
+            121,
+            2,
+            1,
+            26,
+            0
+          ],
+          [
+            0,
+            149,
+            1,
+            0,
+            0
+          ],
+          [
+            4,
+            2,
+            141,
+            3,
+            0
+          ],
+          [
+            2,
+            1,
+            0,
+            147,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            149
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.9453125,
+            "recall": 0.8066666666666666,
+            "f1": 0.8705035971223022,
+            "specificity": 0.9883333333333333,
+            "support": 150
+          },
+          "Blur": {
+            "precision": 0.9675324675324676,
+            "recall": 0.9933333333333333,
+            "f1": 0.9802631578947368,
+            "specificity": 0.9916666666666667,
+            "support": 150
+          },
+          "Low light": {
+            "precision": 0.986013986013986,
+            "recall": 0.94,
+            "f1": 0.962457337883959,
+            "specificity": 0.9966666666666667,
+            "support": 150
+          },
+          "JPEG": {
+            "precision": 0.8352272727272727,
+            "recall": 0.98,
+            "f1": 0.901840490797546,
+            "specificity": 0.9516666666666667,
+            "support": 150
+          },
+          "Occlusion": {
+            "precision": 1.0,
+            "recall": 0.9933333333333333,
+            "f1": 0.9966555183946488,
+            "specificity": 1.0,
+            "support": 150
+          }
+        },
+        "raw": {
+          "ece": 0.007664987033126195,
+          "brier": 0.0813118648277605,
+          "nll": 0.14780481627127068,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 2,
+              "confidence": 0.3746363813774922,
+              "accuracy": 0.5
+            },
+            {
+              "bin": 4,
+              "count": 7,
+              "confidence": 0.45522635357018454,
+              "accuracy": 0.42857142857142855
+            },
+            {
+              "bin": 5,
+              "count": 15,
+              "confidence": 0.5438971077905078,
+              "accuracy": 0.4
+            },
+            {
+              "bin": 6,
+              "count": 21,
+              "confidence": 0.6509496648022134,
+              "accuracy": 0.6190476190476191
+            },
+            {
+              "bin": 7,
+              "count": 39,
+              "confidence": 0.7604785909060545,
+              "accuracy": 0.7692307692307693
+            },
+            {
+              "bin": 8,
+              "count": 49,
+              "confidence": 0.8565519622683455,
+              "accuracy": 0.8775510204081632
+            },
+            {
+              "bin": 9,
+              "count": 617,
+              "confidence": 0.9884720580528537,
+              "accuracy": 0.9902755267423015
+            }
+          ]
+        },
+        "calibrated": {
+          "ece": 0.006733671471578914,
+          "brier": 0.08135108478140447,
+          "nll": 0.14760524728201035,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 2,
+              "confidence": 0.37914777898599156,
+              "accuracy": 0.5
+            },
+            {
+              "bin": 4,
+              "count": 7,
+              "confidence": 0.4612659390249215,
+              "accuracy": 0.42857142857142855
+            },
+            {
+              "bin": 5,
+              "count": 14,
+              "confidence": 0.5468499392228224,
+              "accuracy": 0.42857142857142855
+            },
+            {
+              "bin": 6,
+              "count": 21,
+              "confidence": 0.6550786263584618,
+              "accuracy": 0.6190476190476191
+            },
+            {
+              "bin": 7,
+              "count": 34,
+              "confidence": 0.7629345230595714,
+              "accuracy": 0.7647058823529411
+            },
+            {
+              "bin": 8,
+              "count": 46,
+              "confidence": 0.8521243628748745,
+              "accuracy": 0.8260869565217391
+            },
+            {
+              "bin": 9,
+              "count": 626,
+              "confidence": 0.9889629546683455,
+              "accuracy": 0.9904153354632588
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R1-seed42",
+      "arm": "R1",
+      "seed": 42,
+      "selected_epoch": 10,
+      "side_px": 128,
+      "checkpoint_sha256": "be9d5a8c6d021bf8e4159f1cdc7cff90d9d4a7d060d96557b5c6d856b2f1a4d3",
+      "parameters": 40349,
+      "trainable_parameters": 40349,
+      "checkpoint_bytes": 177729,
+      "native_latency": {
+        "id": "R1-seed42",
+        "native_median_ms": 3.1500500000000002,
+        "native_p95_ms": 5.540679999999999,
+        "trials": 100,
+        "warmups": 15,
+        "scope": "native encoded JPEG bytes in memory including decode, EXIF, RGB conversion, crop/resize, scaling, forward and argmax",
+        "checkpoint_sha256": "be9d5a8c6d021bf8e4159f1cdc7cff90d9d4a7d060d96557b5c6d856b2f1a4d3"
+      },
+      "canonical_latency": {
+        "median_ms": 6.3813,
+        "p95_ms": 8.37382,
+        "warmups": 15,
+        "measured": 100,
+        "transport": "lossless PNG of degraded 192px canvas",
+        "scope": "in-memory bytes through decode, EXIF orientation, model input resize, normalization, forward and argmax",
+        "resize_occurred": true,
+        "disk_io_included": false
+      },
+      "temperature": 0.6032313437718217,
+      "calibration_ordinary": {
+        "accuracy": 0.7773333333333333,
+        "balanced_accuracy": 0.7773333333333333,
+        "macro_precision": 0.7665704851599603,
+        "macro_recall": 0.7773333333333333,
+        "macro_f1": 0.7689289386654445,
+        "weighted_precision": 0.7665704851599603,
+        "weighted_recall": 0.7773333333333333,
+        "weighted_f1": 0.7689289386654445,
+        "macro_specificity": 0.9443333333333334,
+        "confusion_matrix": [
+          [
+            57,
+            3,
+            5,
+            82,
+            3
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            146,
+            2,
+            0
+          ],
+          [
+            50,
+            5,
+            7,
+            84,
+            4
+          ],
+          [
+            2,
+            0,
+            0,
+            2,
+            146
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.5229357798165137,
+            "recall": 0.38,
+            "f1": 0.44015444015444016,
+            "specificity": 0.9133333333333333,
+            "support": 150
+          },
+          "Blur": {
+            "precision": 0.9375,
+            "recall": 1.0,
+            "f1": 0.967741935483871,
+            "specificity": 0.9833333333333333,
+            "support": 150
+          },
+          "Low light": {
+            "precision": 0.9240506329113924,
+            "recall": 0.9733333333333334,
+            "f1": 0.948051948051948,
+            "specificity": 0.98,
+            "support": 150
+          },
+          "JPEG": {
+            "precision": 0.49411764705882355,
+            "recall": 0.56,
+            "f1": 0.525,
+            "specificity": 0.8566666666666667,
+            "support": 150
+          },
+          "Occlusion": {
+            "precision": 0.954248366013072,
+            "recall": 0.9733333333333334,
+            "f1": 0.9636963696369637,
+            "specificity": 0.9883333333333333,
+            "support": 150
+          }
+        },
+        "raw": {
+          "ece": 0.051645953954920686,
+          "brier": 0.26212752096059533,
+          "nll": 0.45374034654368217,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 4,
+              "confidence": 0.2714749298540793,
+              "accuracy": 0.25
+            },
+            {
+              "bin": 3,
+              "count": 32,
+              "confidence": 0.3655649571340212,
+              "accuracy": 0.375
+            },
+            {
+              "bin": 4,
+              "count": 126,
+              "confidence": 0.464269909950068,
+              "accuracy": 0.5317460317460317
+            },
+            {
+              "bin": 5,
+              "count": 153,
+              "confidence": 0.5329378152720422,
+              "accuracy": 0.5294117647058824
+            },
+            {
+              "bin": 6,
+              "count": 32,
+              "confidence": 0.6451697831136862,
+              "accuracy": 0.8125
+            },
+            {
+              "bin": 7,
+              "count": 34,
+              "confidence": 0.7569940697862919,
+              "accuracy": 0.9117647058823529
+            },
+            {
+              "bin": 8,
+              "count": 96,
+              "confidence": 0.8528581129942358,
+              "accuracy": 0.96875
+            },
+            {
+              "bin": 9,
+              "count": 273,
+              "confidence": 0.9686345143883974,
+              "accuracy": 0.9963369963369964
+            }
+          ]
+        },
+        "calibrated": {
+          "ece": 0.016699711260226652,
+          "brier": 0.25377839250893414,
+          "nll": 0.4156757613105338,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 2,
+              "confidence": 0.28536853813142793,
+              "accuracy": 0.0
+            },
+            {
+              "bin": 3,
+              "count": 12,
+              "confidence": 0.3530679778928401,
+              "accuracy": 0.3333333333333333
+            },
+            {
+              "bin": 4,
+              "count": 52,
+              "confidence": 0.46839536251350034,
+              "accuracy": 0.36538461538461536
+            },
+            {
+              "bin": 5,
+              "count": 189,
+              "confidence": 0.5431445256740604,
+              "accuracy": 0.5343915343915344
+            },
+            {
+              "bin": 6,
+              "count": 56,
+              "confidence": 0.6420257247286265,
+              "accuracy": 0.5892857142857143
+            },
+            {
+              "bin": 7,
+              "count": 18,
+              "confidence": 0.7554981299080155,
+              "accuracy": 0.7777777777777778
+            },
+            {
+              "bin": 8,
+              "count": 23,
+              "confidence": 0.8561987937336398,
+              "accuracy": 0.8260869565217391
+            },
+            {
+              "bin": 9,
+              "count": 398,
+              "confidence": 0.9857806283196957,
+              "accuracy": 0.9874371859296482
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R1-seed123",
+      "arm": "R1",
+      "seed": 123,
+      "selected_epoch": 9,
+      "side_px": 128,
+      "checkpoint_sha256": "5c9194142276cc03c4d3eb62122a2d5795096dc081415c9517044450f0e0b266",
+      "parameters": 40349,
+      "trainable_parameters": 40349,
+      "checkpoint_bytes": 177729,
+      "native_latency": {
+        "id": "R1-seed123",
+        "native_median_ms": 3.08885,
+        "native_p95_ms": 5.527805,
+        "trials": 100,
+        "warmups": 15,
+        "scope": "native encoded JPEG bytes in memory including decode, EXIF, RGB conversion, crop/resize, scaling, forward and argmax",
+        "checkpoint_sha256": "5c9194142276cc03c4d3eb62122a2d5795096dc081415c9517044450f0e0b266"
+      },
+      "canonical_latency": {
+        "median_ms": 3.1294,
+        "p95_ms": 3.6627799999999997,
+        "warmups": 15,
+        "measured": 100,
+        "transport": "lossless PNG of degraded 192px canvas",
+        "scope": "in-memory bytes through decode, EXIF orientation, model input resize, normalization, forward and argmax",
+        "resize_occurred": true,
+        "disk_io_included": false
+      },
+      "temperature": 0.7867017213466554,
+      "calibration_ordinary": {
+        "accuracy": 0.7786666666666666,
+        "balanced_accuracy": 0.7786666666666667,
+        "macro_precision": 0.7673776554571257,
+        "macro_recall": 0.7786666666666667,
+        "macro_f1": 0.7718399892552412,
+        "weighted_precision": 0.7673776554571257,
+        "weighted_recall": 0.7786666666666666,
+        "weighted_f1": 0.7718399892552412,
+        "macro_specificity": 0.9446666666666668,
+        "confusion_matrix": [
+          [
+            63,
+            5,
+            3,
+            77,
+            2
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            145,
+            1,
+            0
+          ],
+          [
+            63,
+            6,
+            3,
+            76,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            150
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.5,
+            "recall": 0.42,
+            "f1": 0.45652173913043476,
+            "specificity": 0.895,
+            "support": 150
+          },
+          "Blur": {
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "f1": 0.9523809523809523,
+            "specificity": 0.975,
+            "support": 150
+          },
+          "Low light": {
+            "precision": 0.9602649006622517,
+            "recall": 0.9666666666666667,
+            "f1": 0.9634551495016611,
+            "specificity": 0.99,
+            "support": 150
+          },
+          "JPEG": {
+            "precision": 0.4935064935064935,
+            "recall": 0.5066666666666667,
+            "f1": 0.5,
+            "specificity": 0.87,
+            "support": 150
+          },
+          "Occlusion": {
+            "precision": 0.974025974025974,
+            "recall": 1.0,
+            "f1": 0.9868421052631579,
+            "specificity": 0.9933333333333333,
+            "support": 150
+          }
+        },
+        "raw": {
+          "ece": 0.031467626565534326,
+          "brier": 0.24517625743690044,
+          "nll": 0.39542446392334324,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 9,
+              "confidence": 0.37393131253612305,
+              "accuracy": 0.4444444444444444
+            },
+            {
+              "bin": 4,
+              "count": 58,
+              "confidence": 0.47666609983707053,
+              "accuracy": 0.43103448275862066
+            },
+            {
+              "bin": 5,
+              "count": 206,
+              "confidence": 0.5407866837077427,
+              "accuracy": 0.5097087378640777
+            },
+            {
+              "bin": 6,
+              "count": 47,
+              "confidence": 0.6380063320267484,
+              "accuracy": 0.5957446808510638
+            },
+            {
+              "bin": 7,
+              "count": 22,
+              "confidence": 0.7610264763651636,
+              "accuracy": 0.8636363636363636
+            },
+            {
+              "bin": 8,
+              "count": 44,
+              "confidence": 0.8610690812769445,
+              "accuracy": 1.0
+            },
+            {
+              "bin": 9,
+              "count": 364,
+              "confidence": 0.9764814957318881,
+              "accuracy": 0.9862637362637363
+            }
+          ]
+        },
+        "calibrated": {
+          "ece": 0.02802695005668905,
+          "brier": 0.24519510016933854,
+          "nll": 0.38748782916727675,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 6,
+              "confidence": 0.38019734036904484,
+              "accuracy": 0.3333333333333333
+            },
+            {
+              "bin": 4,
+              "count": 28,
+              "confidence": 0.47364561044528664,
+              "accuracy": 0.39285714285714285
+            },
+            {
+              "bin": 5,
+              "count": 206,
+              "confidence": 0.5457088434955681,
+              "accuracy": 0.5
+            },
+            {
+              "bin": 6,
+              "count": 60,
+              "confidence": 0.6369973261531622,
+              "accuracy": 0.5166666666666667
+            },
+            {
+              "bin": 7,
+              "count": 21,
+              "confidence": 0.7448193415188695,
+              "accuracy": 0.7619047619047619
+            },
+            {
+              "bin": 8,
+              "count": 27,
+              "confidence": 0.8567667463155308,
+              "accuracy": 0.8888888888888888
+            },
+            {
+              "bin": 9,
+              "count": 402,
+              "confidence": 0.986032342286136,
+              "accuracy": 0.9875621890547264
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R1-seed2026",
+      "arm": "R1",
+      "seed": 2026,
+      "selected_epoch": 6,
+      "side_px": 128,
+      "checkpoint_sha256": "73cb861abd297927c1f96dbfce13d5735634c0ada2c869372bfae489f072d6ef",
+      "parameters": 40349,
+      "trainable_parameters": 40349,
+      "checkpoint_bytes": 177729,
+      "native_latency": {
+        "id": "R1-seed2026",
+        "native_median_ms": 3.16295,
+        "native_p95_ms": 5.789985000000001,
+        "trials": 100,
+        "warmups": 15,
+        "scope": "native encoded JPEG bytes in memory including decode, EXIF, RGB conversion, crop/resize, scaling, forward and argmax",
+        "checkpoint_sha256": "73cb861abd297927c1f96dbfce13d5735634c0ada2c869372bfae489f072d6ef"
+      },
+      "canonical_latency": {
+        "median_ms": 3.13575,
+        "p95_ms": 3.74748,
+        "warmups": 15,
+        "measured": 100,
+        "transport": "lossless PNG of degraded 192px canvas",
+        "scope": "in-memory bytes through decode, EXIF orientation, model input resize, normalization, forward and argmax",
+        "resize_occurred": true,
+        "disk_io_included": false
+      },
+      "temperature": 0.7607735048952593,
+      "calibration_ordinary": {
+        "accuracy": 0.7546666666666667,
+        "balanced_accuracy": 0.7546666666666667,
+        "macro_precision": 0.7318032400527821,
+        "macro_recall": 0.7546666666666667,
+        "macro_f1": 0.7297708952228172,
+        "weighted_precision": 0.7318032400527821,
+        "weighted_recall": 0.7546666666666667,
+        "weighted_f1": 0.7297708952228174,
+        "macro_specificity": 0.9386666666666666,
+        "confusion_matrix": [
+          [
+            35,
+            8,
+            16,
+            88,
+            3
+          ],
+          [
+            0,
+            149,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            145,
+            1,
+            2
+          ],
+          [
+            32,
+            12,
+            12,
+            91,
+            3
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            146
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.5147058823529411,
+            "recall": 0.23333333333333334,
+            "f1": 0.3211009174311927,
+            "specificity": 0.945,
+            "support": 150
+          },
+          "Blur": {
+            "precision": 0.8662790697674418,
+            "recall": 0.9933333333333333,
+            "f1": 0.9254658385093167,
+            "specificity": 0.9616666666666667,
+            "support": 150
+          },
+          "Low light": {
+            "precision": 0.8333333333333334,
+            "recall": 0.9666666666666667,
+            "f1": 0.8950617283950617,
+            "specificity": 0.9516666666666667,
+            "support": 150
+          },
+          "JPEG": {
+            "precision": 0.5027624309392266,
+            "recall": 0.6066666666666667,
+            "f1": 0.5498489425981873,
+            "specificity": 0.85,
+            "support": 150
+          },
+          "Occlusion": {
+            "precision": 0.9419354838709677,
+            "recall": 0.9733333333333334,
+            "f1": 0.9573770491803278,
+            "specificity": 0.985,
+            "support": 150
+          }
+        },
+        "raw": {
+          "ece": 0.02945002666655185,
+          "brier": 0.2878118860967732,
+          "nll": 0.5207895744818342,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 1,
+              "confidence": 0.253357184926931,
+              "accuracy": 0.0
+            },
+            {
+              "bin": 3,
+              "count": 54,
+              "confidence": 0.36317181050971903,
+              "accuracy": 0.42592592592592593
+            },
+            {
+              "bin": 4,
+              "count": 137,
+              "confidence": 0.45304510622837696,
+              "accuracy": 0.43795620437956206
+            },
+            {
+              "bin": 5,
+              "count": 106,
+              "confidence": 0.5367399959146011,
+              "accuracy": 0.5471698113207547
+            },
+            {
+              "bin": 6,
+              "count": 34,
+              "confidence": 0.6418722996884021,
+              "accuracy": 0.6764705882352942
+            },
+            {
+              "bin": 7,
+              "count": 47,
+              "confidence": 0.7486806338251373,
+              "accuracy": 0.8297872340425532
+            },
+            {
+              "bin": 8,
+              "count": 66,
+              "confidence": 0.8606905571133273,
+              "accuracy": 0.9848484848484849
+            },
+            {
+              "bin": 9,
+              "count": 305,
+              "confidence": 0.9701969660824964,
+              "accuracy": 0.9770491803278688
+            }
+          ]
+        },
+        "calibrated": {
+          "ece": 0.030182980284290395,
+          "brier": 0.28457485861980353,
+          "nll": 0.5056240448723408,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 1,
+              "confidence": 0.26819302647616783,
+              "accuracy": 0.0
+            },
+            {
+              "bin": 3,
+              "count": 23,
+              "confidence": 0.365205188319397,
+              "accuracy": 0.5652173913043478
+            },
+            {
+              "bin": 4,
+              "count": 112,
+              "confidence": 0.45234722819058654,
+              "accuracy": 0.39285714285714285
+            },
+            {
+              "bin": 5,
+              "count": 131,
+              "confidence": 0.5420196380203183,
+              "accuracy": 0.5267175572519084
+            },
+            {
+              "bin": 6,
+              "count": 37,
+              "confidence": 0.6470716030490063,
+              "accuracy": 0.5135135135135135
+            },
+            {
+              "bin": 7,
+              "count": 28,
+              "confidence": 0.7537956554703718,
+              "accuracy": 0.6785714285714286
+            },
+            {
+              "bin": 8,
+              "count": 49,
+              "confidence": 0.8518909488867807,
+              "accuracy": 0.8367346938775511
+            },
+            {
+              "bin": 9,
+              "count": 369,
+              "confidence": 0.9818718569610961,
+              "accuracy": 0.978319783197832
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R5-seed42",
+      "arm": "R5",
+      "seed": 42,
+      "selected_epoch": 2,
+      "side_px": 128,
+      "checkpoint_sha256": "af735abcd354986fafeb0f998edc5cbb34eeab39f35d1bf01524a80d0c2ac5ed",
+      "parameters": 41429,
+      "trainable_parameters": 41429,
+      "checkpoint_bytes": 182337,
+      "native_latency": {
+        "id": "R5-seed42",
+        "native_median_ms": 3.2416,
+        "native_p95_ms": 5.517944999999999,
+        "trials": 100,
+        "warmups": 15,
+        "scope": "native encoded JPEG bytes in memory including decode, EXIF, RGB conversion, crop/resize, scaling, forward and argmax",
+        "checkpoint_sha256": "af735abcd354986fafeb0f998edc5cbb34eeab39f35d1bf01524a80d0c2ac5ed"
+      },
+      "canonical_latency": {
+        "median_ms": 3.0157499999999997,
+        "p95_ms": 3.5245249999999992,
+        "warmups": 15,
+        "measured": 100,
+        "transport": "lossless PNG of degraded 192px canvas",
+        "scope": "in-memory bytes through decode, EXIF orientation, model input resize, normalization, forward and argmax",
+        "resize_occurred": true,
+        "disk_io_included": false
+      },
+      "temperature": 0.7071334206557877,
+      "calibration_ordinary": {
+        "accuracy": 0.688,
+        "balanced_accuracy": 0.6880000000000001,
+        "macro_precision": 0.6748450865530551,
+        "macro_recall": 0.6880000000000001,
+        "macro_f1": 0.6697350155115109,
+        "weighted_precision": 0.6748450865530551,
+        "weighted_recall": 0.688,
+        "weighted_f1": 0.6697350155115109,
+        "macro_specificity": 0.9219999999999999,
+        "confusion_matrix": [
+          [
+            48,
+            20,
+            13,
+            65,
+            4
+          ],
+          [
+            0,
+            147,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            9,
+            141,
+            0,
+            0
+          ],
+          [
+            45,
+            23,
+            16,
+            63,
+            3
+          ],
+          [
+            4,
+            15,
+            5,
+            9,
+            117
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.4948453608247423,
+            "recall": 0.32,
+            "f1": 0.38866396761133604,
+            "specificity": 0.9183333333333333,
+            "support": 150
+          },
+          "Blur": {
+            "precision": 0.6869158878504673,
+            "recall": 0.98,
+            "f1": 0.8076923076923077,
+            "specificity": 0.8883333333333333,
+            "support": 150
+          },
+          "Low light": {
+            "precision": 0.7966101694915254,
+            "recall": 0.94,
+            "f1": 0.8623853211009175,
+            "specificity": 0.94,
+            "support": 150
+          },
+          "JPEG": {
+            "precision": 0.45985401459854014,
+            "recall": 0.42,
+            "f1": 0.43902439024390244,
+            "specificity": 0.8766666666666667,
+            "support": 150
+          },
+          "Occlusion": {
+            "precision": 0.936,
+            "recall": 0.78,
+            "f1": 0.850909090909091,
+            "specificity": 0.9866666666666667,
+            "support": 150
+          }
+        },
+        "raw": {
+          "ece": 0.07182997151735254,
+          "brier": 0.3972213960292949,
+          "nll": 0.7774960523415586,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 27,
+              "confidence": 0.2712562321437901,
+              "accuracy": 0.18518518518518517
+            },
+            {
+              "bin": 3,
+              "count": 123,
+              "confidence": 0.3554607611174516,
+              "accuracy": 0.3902439024390244
+            },
+            {
+              "bin": 4,
+              "count": 132,
+              "confidence": 0.4430354229589332,
+              "accuracy": 0.4696969696969697
+            },
+            {
+              "bin": 5,
+              "count": 75,
+              "confidence": 0.5492125300004638,
+              "accuracy": 0.5866666666666667
+            },
+            {
+              "bin": 6,
+              "count": 89,
+              "confidence": 0.6559894311220974,
+              "accuracy": 0.7528089887640449
+            },
+            {
+              "bin": 7,
+              "count": 125,
+              "confidence": 0.7559358837986986,
+              "accuracy": 0.928
+            },
+            {
+              "bin": 8,
+              "count": 88,
+              "confidence": 0.8403029658177459,
+              "accuracy": 0.9431818181818182
+            },
+            {
+              "bin": 9,
+              "count": 91,
+              "confidence": 0.9806202702762834,
+              "accuracy": 1.0
+            }
+          ]
+        },
+        "calibrated": {
+          "ece": 0.026521501971723524,
+          "brier": 0.3865582543227657,
+          "nll": 0.7442543928660061,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 14,
+              "confidence": 0.2736109609580828,
+              "accuracy": 0.21428571428571427
+            },
+            {
+              "bin": 3,
+              "count": 65,
+              "confidence": 0.3563201492830588,
+              "accuracy": 0.2923076923076923
+            },
+            {
+              "bin": 4,
+              "count": 130,
+              "confidence": 0.4517497648735762,
+              "accuracy": 0.4461538461538462
+            },
+            {
+              "bin": 5,
+              "count": 84,
+              "confidence": 0.5495057249004074,
+              "accuracy": 0.4880952380952381
+            },
+            {
+              "bin": 6,
+              "count": 48,
+              "confidence": 0.652252411877296,
+              "accuracy": 0.5625
+            },
+            {
+              "bin": 7,
+              "count": 62,
+              "confidence": 0.7489723647412408,
+              "accuracy": 0.7258064516129032
+            },
+            {
+              "bin": 8,
+              "count": 134,
+              "confidence": 0.8590605615798647,
+              "accuracy": 0.8656716417910447
+            },
+            {
+              "bin": 9,
+              "count": 213,
+              "confidence": 0.9606407236412382,
+              "accuracy": 0.971830985915493
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R5-seed123",
+      "arm": "R5",
+      "seed": 123,
+      "selected_epoch": 9,
+      "side_px": 128,
+      "checkpoint_sha256": "3b398fa692c5dbf58adc6fd3c5d507d95ee7c4a8ae80ab1422807248bf9b057c",
+      "parameters": 41429,
+      "trainable_parameters": 41429,
+      "checkpoint_bytes": 182337,
+      "native_latency": {
+        "id": "R5-seed123",
+        "native_median_ms": 3.1159499999999998,
+        "native_p95_ms": 5.569985,
+        "trials": 100,
+        "warmups": 15,
+        "scope": "native encoded JPEG bytes in memory including decode, EXIF, RGB conversion, crop/resize, scaling, forward and argmax",
+        "checkpoint_sha256": "3b398fa692c5dbf58adc6fd3c5d507d95ee7c4a8ae80ab1422807248bf9b057c"
+      },
+      "canonical_latency": {
+        "median_ms": 3.0883000000000003,
+        "p95_ms": 5.494424999999999,
+        "warmups": 15,
+        "measured": 100,
+        "transport": "lossless PNG of degraded 192px canvas",
+        "scope": "in-memory bytes through decode, EXIF orientation, model input resize, normalization, forward and argmax",
+        "resize_occurred": true,
+        "disk_io_included": false
+      },
+      "temperature": 0.7233352788873052,
+      "calibration_ordinary": {
+        "accuracy": 0.7466666666666667,
+        "balanced_accuracy": 0.7466666666666667,
+        "macro_precision": 0.7351158061808003,
+        "macro_recall": 0.7466666666666667,
+        "macro_f1": 0.7149715817153522,
+        "weighted_precision": 0.7351158061808004,
+        "weighted_recall": 0.7466666666666667,
+        "weighted_f1": 0.7149715817153522,
+        "macro_specificity": 0.9366666666666668,
+        "confusion_matrix": [
+          [
+            24,
+            10,
+            13,
+            101,
+            2
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            144,
+            1,
+            0
+          ],
+          [
+            21,
+            14,
+            13,
+            102,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            8,
+            140
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.5333333333333333,
+            "recall": 0.16,
+            "f1": 0.24615384615384617,
+            "specificity": 0.965,
+            "support": 150
+          },
+          "Blur": {
+            "precision": 0.8379888268156425,
+            "recall": 1.0,
+            "f1": 0.9118541033434651,
+            "specificity": 0.9516666666666667,
+            "support": 150
+          },
+          "Low light": {
+            "precision": 0.8372093023255814,
+            "recall": 0.96,
+            "f1": 0.8944099378881988,
+            "specificity": 0.9533333333333334,
+            "support": 150
+          },
+          "JPEG": {
+            "precision": 0.4811320754716981,
+            "recall": 0.68,
+            "f1": 0.56353591160221,
+            "specificity": 0.8166666666666667,
+            "support": 150
+          },
+          "Occlusion": {
+            "precision": 0.9859154929577465,
+            "recall": 0.9333333333333333,
+            "f1": 0.958904109589041,
+            "specificity": 0.9966666666666667,
+            "support": 150
+          }
+        },
+        "raw": {
+          "ece": 0.03519087429106752,
+          "brier": 0.2850291986675573,
+          "nll": 0.4981941534953918,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 1,
+              "confidence": 0.29954314859247383,
+              "accuracy": 0.0
+            },
+            {
+              "bin": 3,
+              "count": 53,
+              "confidence": 0.36123885177457127,
+              "accuracy": 0.32075471698113206
+            },
+            {
+              "bin": 4,
+              "count": 164,
+              "confidence": 0.46204816524068404,
+              "accuracy": 0.4817073170731707
+            },
+            {
+              "bin": 5,
+              "count": 96,
+              "confidence": 0.5290232388892254,
+              "accuracy": 0.4895833333333333
+            },
+            {
+              "bin": 6,
+              "count": 19,
+              "confidence": 0.6462890356494669,
+              "accuracy": 0.7368421052631579
+            },
+            {
+              "bin": 7,
+              "count": 41,
+              "confidence": 0.7510805566460591,
+              "accuracy": 0.8048780487804879
+            },
+            {
+              "bin": 8,
+              "count": 71,
+              "confidence": 0.8520013296940584,
+              "accuracy": 0.9436619718309859
+            },
+            {
+              "bin": 9,
+              "count": 305,
+              "confidence": 0.9721196377053479,
+              "accuracy": 0.9934426229508196
+            }
+          ]
+        },
+        "calibrated": {
+          "ece": 0.024346658862422193,
+          "brier": 0.28296633986647296,
+          "nll": 0.47975809721510326,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 34,
+              "confidence": 0.368346158035568,
+              "accuracy": 0.14705882352941177
+            },
+            {
+              "bin": 4,
+              "count": 96,
+              "confidence": 0.4640175971448282,
+              "accuracy": 0.4479166666666667
+            },
+            {
+              "bin": 5,
+              "count": 163,
+              "confidence": 0.5390138536391498,
+              "accuracy": 0.5276073619631901
+            },
+            {
+              "bin": 6,
+              "count": 19,
+              "confidence": 0.6408738382859357,
+              "accuracy": 0.42105263157894735
+            },
+            {
+              "bin": 7,
+              "count": 18,
+              "confidence": 0.7476696161020104,
+              "accuracy": 0.7222222222222222
+            },
+            {
+              "bin": 8,
+              "count": 40,
+              "confidence": 0.8601348783984513,
+              "accuracy": 0.825
+            },
+            {
+              "bin": 9,
+              "count": 380,
+              "confidence": 0.9823453319771458,
+              "accuracy": 0.9789473684210527
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R5-seed2026",
+      "arm": "R5",
+      "seed": 2026,
+      "selected_epoch": 16,
+      "side_px": 128,
+      "checkpoint_sha256": "2139f159e634aee98b4ac507b9692e73eebdbf7af721e088a582a005154a8d11",
+      "parameters": 41429,
+      "trainable_parameters": 41429,
+      "checkpoint_bytes": 182337,
+      "native_latency": {
+        "id": "R5-seed2026",
+        "native_median_ms": 3.24965,
+        "native_p95_ms": 5.70862,
+        "trials": 100,
+        "warmups": 15,
+        "scope": "native encoded JPEG bytes in memory including decode, EXIF, RGB conversion, crop/resize, scaling, forward and argmax",
+        "checkpoint_sha256": "2139f159e634aee98b4ac507b9692e73eebdbf7af721e088a582a005154a8d11"
+      },
+      "canonical_latency": {
+        "median_ms": 3.05175,
+        "p95_ms": 3.758265,
+        "warmups": 15,
+        "measured": 100,
+        "transport": "lossless PNG of degraded 192px canvas",
+        "scope": "in-memory bytes through decode, EXIF orientation, model input resize, normalization, forward and argmax",
+        "resize_occurred": true,
+        "disk_io_included": false
+      },
+      "temperature": 1.0321788688841342,
+      "calibration_ordinary": {
+        "accuracy": 0.8946666666666667,
+        "balanced_accuracy": 0.8946666666666667,
+        "macro_precision": 0.9029451610973812,
+        "macro_recall": 0.8946666666666667,
+        "macro_f1": 0.8902165215574774,
+        "weighted_precision": 0.9029451610973812,
+        "weighted_recall": 0.8946666666666667,
+        "weighted_f1": 0.8902165215574773,
+        "macro_specificity": 0.9736666666666667,
+        "confusion_matrix": [
+          [
+            94,
+            6,
+            16,
+            34,
+            0
+          ],
+          [
+            1,
+            148,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            146,
+            1,
+            0
+          ],
+          [
+            2,
+            3,
+            1,
+            144,
+            0
+          ],
+          [
+            4,
+            3,
+            1,
+            3,
+            139
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.9306930693069307,
+            "recall": 0.6266666666666667,
+            "f1": 0.749003984063745,
+            "specificity": 0.9883333333333333,
+            "support": 150
+          },
+          "Blur": {
+            "precision": 0.9079754601226994,
+            "recall": 0.9866666666666667,
+            "f1": 0.9456869009584664,
+            "specificity": 0.975,
+            "support": 150
+          },
+          "Low light": {
+            "precision": 0.8848484848484849,
+            "recall": 0.9733333333333334,
+            "f1": 0.926984126984127,
+            "specificity": 0.9683333333333334,
+            "support": 150
+          },
+          "JPEG": {
+            "precision": 0.7912087912087912,
+            "recall": 0.96,
+            "f1": 0.8674698795180723,
+            "specificity": 0.9366666666666666,
+            "support": 150
+          },
+          "Occlusion": {
+            "precision": 1.0,
+            "recall": 0.9266666666666666,
+            "f1": 0.9619377162629758,
+            "specificity": 1.0,
+            "support": 150
+          }
+        },
+        "raw": {
+          "ece": 0.015181242647854868,
+          "brier": 0.15688711241020112,
+          "nll": 0.29094254257392277,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 3,
+              "confidence": 0.3795728130534863,
+              "accuracy": 0.0
+            },
+            {
+              "bin": 4,
+              "count": 12,
+              "confidence": 0.4670766722345026,
+              "accuracy": 0.5833333333333334
+            },
+            {
+              "bin": 5,
+              "count": 38,
+              "confidence": 0.5515322388677939,
+              "accuracy": 0.5
+            },
+            {
+              "bin": 6,
+              "count": 35,
+              "confidence": 0.6546728264442475,
+              "accuracy": 0.6
+            },
+            {
+              "bin": 7,
+              "count": 56,
+              "confidence": 0.7446099567726018,
+              "accuracy": 0.7678571428571429
+            },
+            {
+              "bin": 8,
+              "count": 61,
+              "confidence": 0.8567114812847044,
+              "accuracy": 0.8032786885245902
+            },
+            {
+              "bin": 9,
+              "count": 545,
+              "confidence": 0.9753777672808833,
+              "accuracy": 0.9761467889908257
+            }
+          ]
+        },
+        "calibrated": {
+          "ece": 0.010900532513220864,
+          "brier": 0.15672505464628866,
+          "nll": 0.29073704149935226,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 3,
+              "confidence": 0.37565906499986806,
+              "accuracy": 0.0
+            },
+            {
+              "bin": 4,
+              "count": 12,
+              "confidence": 0.4629810233781255,
+              "accuracy": 0.5833333333333334
+            },
+            {
+              "bin": 5,
+              "count": 38,
+              "confidence": 0.546517833275421,
+              "accuracy": 0.5
+            },
+            {
+              "bin": 6,
+              "count": 42,
+              "confidence": 0.6551380683340621,
+              "accuracy": 0.6190476190476191
+            },
+            {
+              "bin": 7,
+              "count": 53,
+              "confidence": 0.7454830443232433,
+              "accuracy": 0.7547169811320755
+            },
+            {
+              "bin": 8,
+              "count": 65,
+              "confidence": 0.8567003687939386,
+              "accuracy": 0.8461538461538461
+            },
+            {
+              "bin": 9,
+              "count": 537,
+              "confidence": 0.9736577368464007,
+              "accuracy": 0.9757914338919925
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R6-seed42",
+      "arm": "R6",
+      "seed": 42,
+      "selected_epoch": 13,
+      "side_px": 192,
+      "checkpoint_sha256": "3fe680f578e783fd34573d18d7fd20c58db3f2a60d957e94303183f07de5b4fc",
+      "parameters": 40349,
+      "trainable_parameters": 40349,
+      "checkpoint_bytes": 177729,
+      "native_latency": {
+        "id": "R6-seed42",
+        "native_median_ms": 3.5615,
+        "native_p95_ms": 6.476039999999999,
+        "trials": 100,
+        "warmups": 15,
+        "scope": "native encoded JPEG bytes in memory including decode, EXIF, RGB conversion, crop/resize, scaling, forward and argmax",
+        "checkpoint_sha256": "3fe680f578e783fd34573d18d7fd20c58db3f2a60d957e94303183f07de5b4fc"
+      },
+      "canonical_latency": {
+        "median_ms": 7.67525,
+        "p95_ms": 9.55752,
+        "warmups": 15,
+        "measured": 100,
+        "transport": "lossless PNG of degraded 192px canvas",
+        "scope": "in-memory bytes through decode, EXIF orientation, model input resize, normalization, forward and argmax",
+        "resize_occurred": false,
+        "disk_io_included": false
+      },
+      "temperature": 0.545988047681718,
+      "calibration_ordinary": {
+        "accuracy": 0.98,
+        "balanced_accuracy": 0.9800000000000001,
+        "macro_precision": 0.9806051719995708,
+        "macro_recall": 0.9800000000000001,
+        "macro_f1": 0.9798106736321408,
+        "weighted_precision": 0.9806051719995706,
+        "weighted_recall": 0.98,
+        "weighted_f1": 0.9798106736321408,
+        "macro_specificity": 0.9949999999999999,
+        "confusion_matrix": [
+          [
+            137,
+            2,
+            9,
+            2,
+            0
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            149,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            150,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            149
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.9927536231884058,
+            "recall": 0.9133333333333333,
+            "f1": 0.9513888888888888,
+            "specificity": 0.9983333333333333,
+            "support": 150
+          },
+          "Blur": {
+            "precision": 0.9803921568627451,
+            "recall": 1.0,
+            "f1": 0.9900990099009901,
+            "specificity": 0.995,
+            "support": 150
+          },
+          "Low light": {
+            "precision": 0.9430379746835443,
+            "recall": 0.9933333333333333,
+            "f1": 0.9675324675324676,
+            "specificity": 0.985,
+            "support": 150
+          },
+          "JPEG": {
+            "precision": 0.9868421052631579,
+            "recall": 1.0,
+            "f1": 0.9933774834437086,
+            "specificity": 0.9966666666666667,
+            "support": 150
+          },
+          "Occlusion": {
+            "precision": 1.0,
+            "recall": 0.9933333333333333,
+            "f1": 0.9966555183946488,
+            "specificity": 1.0,
+            "support": 150
+          }
+        },
+        "raw": {
+          "ece": 0.028699443711932067,
+          "brier": 0.030506723935149638,
+          "nll": 0.06671444124703123,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 4,
+              "count": 3,
+              "confidence": 0.4613129344711651,
+              "accuracy": 0.6666666666666666
+            },
+            {
+              "bin": 5,
+              "count": 12,
+              "confidence": 0.5529295030667406,
+              "accuracy": 0.4166666666666667
+            },
+            {
+              "bin": 6,
+              "count": 10,
+              "confidence": 0.6428003080250606,
+              "accuracy": 0.7
+            },
+            {
+              "bin": 7,
+              "count": 15,
+              "confidence": 0.7587919120148036,
+              "accuracy": 1.0
+            },
+            {
+              "bin": 8,
+              "count": 66,
+              "confidence": 0.8579760103948322,
+              "accuracy": 0.9545454545454546
+            },
+            {
+              "bin": 9,
+              "count": 644,
+              "confidence": 0.9849228788865012,
+              "accuracy": 0.9984472049689441
+            }
+          ]
+        },
+        "calibrated": {
+          "ece": 0.005557345189372495,
+          "brier": 0.027147791640399474,
+          "nll": 0.04757543597494321,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 4,
+              "count": 1,
+              "confidence": 0.4992773026705321,
+              "accuracy": 0.0
+            },
+            {
+              "bin": 5,
+              "count": 5,
+              "confidence": 0.5561752870382978,
+              "accuracy": 0.6
+            },
+            {
+              "bin": 6,
+              "count": 6,
+              "confidence": 0.6785792065569325,
+              "accuracy": 0.3333333333333333
+            },
+            {
+              "bin": 7,
+              "count": 9,
+              "confidence": 0.740677590554896,
+              "accuracy": 0.6666666666666666
+            },
+            {
+              "bin": 8,
+              "count": 10,
+              "confidence": 0.8602038037151267,
+              "accuracy": 0.9
+            },
+            {
+              "bin": 9,
+              "count": 719,
+              "confidence": 0.9948735361715799,
+              "accuracy": 0.9944367176634215
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R6-seed123",
+      "arm": "R6",
+      "seed": 123,
+      "selected_epoch": 10,
+      "side_px": 192,
+      "checkpoint_sha256": "49c3814a94c86033bd2717adc9e5a6f4b3c2fc367c0690a552482e0958621c0a",
+      "parameters": 40349,
+      "trainable_parameters": 40349,
+      "checkpoint_bytes": 177729,
+      "native_latency": {
+        "id": "R6-seed123",
+        "native_median_ms": 3.7059,
+        "native_p95_ms": 6.597715,
+        "trials": 100,
+        "warmups": 15,
+        "scope": "native encoded JPEG bytes in memory including decode, EXIF, RGB conversion, crop/resize, scaling, forward and argmax",
+        "checkpoint_sha256": "49c3814a94c86033bd2717adc9e5a6f4b3c2fc367c0690a552482e0958621c0a"
+      },
+      "canonical_latency": {
+        "median_ms": 3.16725,
+        "p95_ms": 4.029665,
+        "warmups": 15,
+        "measured": 100,
+        "transport": "lossless PNG of degraded 192px canvas",
+        "scope": "in-memory bytes through decode, EXIF orientation, model input resize, normalization, forward and argmax",
+        "resize_occurred": false,
+        "disk_io_included": false
+      },
+      "temperature": 0.7336065697805362,
+      "calibration_ordinary": {
+        "accuracy": 0.9706666666666667,
+        "balanced_accuracy": 0.9706666666666667,
+        "macro_precision": 0.972874630887876,
+        "macro_recall": 0.9706666666666667,
+        "macro_f1": 0.9703547628761827,
+        "weighted_precision": 0.9728746308878758,
+        "weighted_recall": 0.9706666666666667,
+        "weighted_f1": 0.9703547628761827,
+        "macro_specificity": 0.9926666666666666,
+        "confusion_matrix": [
+          [
+            130,
+            2,
+            17,
+            0,
+            1
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            148,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            150
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 1.0,
+            "recall": 0.8666666666666667,
+            "f1": 0.9285714285714286,
+            "specificity": 1.0,
+            "support": 150
+          },
+          "Blur": {
+            "precision": 0.974025974025974,
+            "recall": 1.0,
+            "f1": 0.9868421052631579,
+            "specificity": 0.9933333333333333,
+            "support": 150
+          },
+          "Low light": {
+            "precision": 0.896969696969697,
+            "recall": 0.9866666666666667,
+            "f1": 0.9396825396825397,
+            "specificity": 0.9716666666666667,
+            "support": 150
+          },
+          "JPEG": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "specificity": 1.0,
+            "support": 150
+          },
+          "Occlusion": {
+            "precision": 0.9933774834437086,
+            "recall": 1.0,
+            "f1": 0.9966777408637874,
+            "specificity": 0.9983333333333333,
+            "support": 150
+          }
+        },
+        "raw": {
+          "ece": 0.023932735158907897,
+          "brier": 0.043416489831068265,
+          "nll": 0.091870371251511,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 1,
+              "confidence": 0.3669468213160064,
+              "accuracy": 0.0
+            },
+            {
+              "bin": 4,
+              "count": 13,
+              "confidence": 0.4601397653301866,
+              "accuracy": 0.5384615384615384
+            },
+            {
+              "bin": 5,
+              "count": 7,
+              "confidence": 0.5540746731746014,
+              "accuracy": 0.2857142857142857
+            },
+            {
+              "bin": 6,
+              "count": 13,
+              "confidence": 0.6607813386569357,
+              "accuracy": 0.7692307692307693
+            },
+            {
+              "bin": 7,
+              "count": 18,
+              "confidence": 0.7467730312867965,
+              "accuracy": 0.8888888888888888
+            },
+            {
+              "bin": 8,
+              "count": 46,
+              "confidence": 0.8586467331047531,
+              "accuracy": 0.9347826086956522
+            },
+            {
+              "bin": 9,
+              "count": 652,
+              "confidence": 0.9858654593965395,
+              "accuracy": 0.9969325153374233
+            }
+          ]
+        },
+        "calibrated": {
+          "ece": 0.008580307237796913,
+          "brier": 0.04158241477780166,
+          "nll": 0.08408651039315763,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 4,
+              "count": 9,
+              "confidence": 0.46725966898198634,
+              "accuracy": 0.5555555555555556
+            },
+            {
+              "bin": 5,
+              "count": 8,
+              "confidence": 0.532168720249312,
+              "accuracy": 0.5
+            },
+            {
+              "bin": 6,
+              "count": 6,
+              "confidence": 0.6438476078202339,
+              "accuracy": 0.16666666666666666
+            },
+            {
+              "bin": 7,
+              "count": 14,
+              "confidence": 0.7600753314860954,
+              "accuracy": 0.8571428571428571
+            },
+            {
+              "bin": 8,
+              "count": 24,
+              "confidence": 0.8622877886951189,
+              "accuracy": 0.875
+            },
+            {
+              "bin": 9,
+              "count": 689,
+              "confidence": 0.9929519686360554,
+              "accuracy": 0.9941944847605225
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R6-seed2026",
+      "arm": "R6",
+      "seed": 2026,
+      "selected_epoch": 10,
+      "side_px": 192,
+      "checkpoint_sha256": "d8db690afc6a40bfec4847cbf9b1a12b79781a347cfaadd2db1bcb6a2d320fbe",
+      "parameters": 40349,
+      "trainable_parameters": 40349,
+      "checkpoint_bytes": 177729,
+      "native_latency": {
+        "id": "R6-seed2026",
+        "native_median_ms": 3.5968,
+        "native_p95_ms": 6.067919999999999,
+        "trials": 100,
+        "warmups": 15,
+        "scope": "native encoded JPEG bytes in memory including decode, EXIF, RGB conversion, crop/resize, scaling, forward and argmax",
+        "checkpoint_sha256": "d8db690afc6a40bfec4847cbf9b1a12b79781a347cfaadd2db1bcb6a2d320fbe"
+      },
+      "canonical_latency": {
+        "median_ms": 3.1839,
+        "p95_ms": 3.74379,
+        "warmups": 15,
+        "measured": 100,
+        "transport": "lossless PNG of degraded 192px canvas",
+        "scope": "in-memory bytes through decode, EXIF orientation, model input resize, normalization, forward and argmax",
+        "resize_occurred": false,
+        "disk_io_included": false
+      },
+      "temperature": 0.5749752276220986,
+      "calibration_ordinary": {
+        "accuracy": 0.9813333333333333,
+        "balanced_accuracy": 0.9813333333333334,
+        "macro_precision": 0.9818258748486774,
+        "macro_recall": 0.9813333333333334,
+        "macro_f1": 0.9812401553595471,
+        "weighted_precision": 0.9818258748486772,
+        "weighted_recall": 0.9813333333333333,
+        "weighted_f1": 0.981240155359547,
+        "macro_specificity": 0.9953333333333333,
+        "confusion_matrix": [
+          [
+            139,
+            1,
+            9,
+            0,
+            1
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            148,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            150,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            149
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.9928571428571429,
+            "recall": 0.9266666666666666,
+            "f1": 0.9586206896551724,
+            "specificity": 0.9983333333333333,
+            "support": 150
+          },
+          "Blur": {
+            "precision": 0.9868421052631579,
+            "recall": 1.0,
+            "f1": 0.9933774834437086,
+            "specificity": 0.9966666666666667,
+            "support": 150
+          },
+          "Low light": {
+            "precision": 0.9426751592356688,
+            "recall": 0.9866666666666667,
+            "f1": 0.9641693811074918,
+            "specificity": 0.985,
+            "support": 150
+          },
+          "JPEG": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "specificity": 1.0,
+            "support": 150
+          },
+          "Occlusion": {
+            "precision": 0.9867549668874173,
+            "recall": 0.9933333333333333,
+            "f1": 0.9900332225913622,
+            "specificity": 0.9966666666666667,
+            "support": 150
+          }
+        },
+        "raw": {
+          "ece": 0.028959730824419702,
+          "brier": 0.0329281880173372,
+          "nll": 0.07191423690780581,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 4,
+              "count": 3,
+              "confidence": 0.46705808514730834,
+              "accuracy": 0.6666666666666666
+            },
+            {
+              "bin": 5,
+              "count": 9,
+              "confidence": 0.537909127801478,
+              "accuracy": 0.7777777777777778
+            },
+            {
+              "bin": 6,
+              "count": 16,
+              "confidence": 0.6568409299975885,
+              "accuracy": 0.625
+            },
+            {
+              "bin": 7,
+              "count": 21,
+              "confidence": 0.7680951793846396,
+              "accuracy": 0.8095238095238095
+            },
+            {
+              "bin": 8,
+              "count": 63,
+              "confidence": 0.8627584638804812,
+              "accuracy": 0.9841269841269841
+            },
+            {
+              "bin": 9,
+              "count": 638,
+              "confidence": 0.9844255773737361,
+              "accuracy": 1.0
+            }
+          ]
+        },
+        "calibrated": {
+          "ece": 0.007410554205472074,
+          "brier": 0.030070304041044837,
+          "nll": 0.0537502334167807,
+          "bins": [
+            {
+              "bin": 0,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 1,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 2,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 3,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 4,
+              "count": 0,
+              "confidence": null,
+              "accuracy": null
+            },
+            {
+              "bin": 5,
+              "count": 6,
+              "confidence": 0.5341103683621208,
+              "accuracy": 0.6666666666666666
+            },
+            {
+              "bin": 6,
+              "count": 7,
+              "confidence": 0.6534260944395357,
+              "accuracy": 0.7142857142857143
+            },
+            {
+              "bin": 7,
+              "count": 8,
+              "confidence": 0.7461066680013291,
+              "accuracy": 0.625
+            },
+            {
+              "bin": 8,
+              "count": 15,
+              "confidence": 0.8708252358418949,
+              "accuracy": 0.7333333333333333
+            },
+            {
+              "bin": 9,
+              "count": 714,
+              "confidence": 0.9939701279499797,
+              "accuracy": 0.9957983193277311
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "frozen_utc": "2026-12-16T17:21:32.076328+00:00"
+}

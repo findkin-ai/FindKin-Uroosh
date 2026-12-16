@@ -1,0 +1,836 @@
+{
+  "id": "R3",
+  "configuration": {
+    "id": "R3",
+    "arm": "Focal loss",
+    "matched_parent": "R1",
+    "single_change": "replace CE with focal loss, gamma 2, unit class weights",
+    "seed": 42,
+    "epochs": 4,
+    "batch": 32,
+    "side": 128,
+    "optimizer": "AdamW",
+    "initial_lr": [
+      0.001
+    ],
+    "weight_decay": 0.0001,
+    "loss": "focal gamma=2",
+    "selection_rule": "maximize min(subtle, strong) macro F1, then ordinary macro F1, earliest tie",
+    "runner_sha256": "4c215726bb0a80d8fe6d7a4e1e56ac717f30389376ff174b772a9ebcee554458",
+    "plan_sha256": "af533e932899f0e2f4fe4529ee74f7a21965141ee7f884c37caa0d1159b7755f",
+    "cohort_sha256": "621a0fa054e18922b74eb1324ea8f588f5027bea62860d6c8c4529601a8d8482"
+  },
+  "selected_epoch": 4,
+  "metrics": {
+    "train": {
+      "ordinary": {
+        "loss_ce": 0.8486864346889924,
+        "accuracy": 0.695,
+        "macro_precision": 0.6869928500989309,
+        "macro_recall": 0.6950000000000001,
+        "macro_f1": 0.6639205944649881,
+        "raw_ece": 0.17195896884302725,
+        "raw_ece_bins": [
+          {
+            "bin": 2,
+            "count": 69,
+            "confidence": 0.27316461335875064,
+            "accuracy": 0.34782608695652173
+          },
+          {
+            "bin": 3,
+            "count": 207,
+            "confidence": 0.35356129849056867,
+            "accuracy": 0.41545893719806765
+          },
+          {
+            "bin": 4,
+            "count": 281,
+            "confidence": 0.4463337717945909,
+            "accuracy": 0.6192170818505338
+          },
+          {
+            "bin": 5,
+            "count": 159,
+            "confidence": 0.5461698335876347,
+            "accuracy": 0.8301886792452831
+          },
+          {
+            "bin": 6,
+            "count": 117,
+            "confidence": 0.6427330652292398,
+            "accuracy": 0.9743589743589743
+          },
+          {
+            "bin": 7,
+            "count": 60,
+            "confidence": 0.7369505456554866,
+            "accuracy": 0.9666666666666667
+          },
+          {
+            "bin": 8,
+            "count": 36,
+            "confidence": 0.8489995536394931,
+            "accuracy": 1.0
+          },
+          {
+            "bin": 9,
+            "count": 71,
+            "confidence": 0.9685057088843003,
+            "accuracy": 1.0
+          }
+        ],
+        "clean_to_corrupted": 0.405,
+        "corrupted_to_clean": 0.15,
+        "blur_to_clean": 0.0,
+        "low_light_to_clean": 0.025,
+        "confusion_matrix": [
+          [
+            119,
+            35,
+            12,
+            28,
+            6
+          ],
+          [
+            0,
+            193,
+            3,
+            0,
+            4
+          ],
+          [
+            5,
+            9,
+            185,
+            0,
+            1
+          ],
+          [
+            105,
+            40,
+            14,
+            34,
+            7
+          ],
+          [
+            10,
+            21,
+            4,
+            1,
+            164
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.497907949790795,
+            "recall": 0.595,
+            "f1": 0.5421412300683371,
+            "n": 200
+          },
+          "Blur": {
+            "precision": 0.6476510067114094,
+            "recall": 0.965,
+            "f1": 0.7751004016064257,
+            "n": 200
+          },
+          "Low light": {
+            "precision": 0.8486238532110092,
+            "recall": 0.925,
+            "f1": 0.8851674641148325,
+            "n": 200
+          },
+          "JPEG": {
+            "precision": 0.5396825396825397,
+            "recall": 0.17,
+            "f1": 0.2585551330798479,
+            "n": 200
+          },
+          "Occlusion": {
+            "precision": 0.9010989010989011,
+            "recall": 0.82,
+            "f1": 0.8586387434554974,
+            "n": 200
+          }
+        }
+      },
+      "subtle": {
+        "loss_ce": 0.9807230353451718,
+        "accuracy": 0.63,
+        "macro_precision": 0.6440103222329292,
+        "macro_recall": 0.63,
+        "macro_f1": 0.6097582645423217,
+        "raw_ece": 0.1549818544137233,
+        "raw_ece_bins": [
+          {
+            "bin": 2,
+            "count": 84,
+            "confidence": 0.27436028336594726,
+            "accuracy": 0.2857142857142857
+          },
+          {
+            "bin": 3,
+            "count": 295,
+            "confidence": 0.35573528304677016,
+            "accuracy": 0.4542372881355932
+          },
+          {
+            "bin": 4,
+            "count": 315,
+            "confidence": 0.4456147204174153,
+            "accuracy": 0.6190476190476191
+          },
+          {
+            "bin": 5,
+            "count": 127,
+            "confidence": 0.5441830847371988,
+            "accuracy": 0.8031496062992126
+          },
+          {
+            "bin": 6,
+            "count": 76,
+            "confidence": 0.6482966020850497,
+            "accuracy": 0.9736842105263158
+          },
+          {
+            "bin": 7,
+            "count": 36,
+            "confidence": 0.7456536360741558,
+            "accuracy": 0.9444444444444444
+          },
+          {
+            "bin": 8,
+            "count": 25,
+            "confidence": 0.8526581772901125,
+            "accuracy": 1.0
+          },
+          {
+            "bin": 9,
+            "count": 42,
+            "confidence": 0.9552275595772299,
+            "accuracy": 1.0
+          }
+        ],
+        "clean_to_corrupted": 0.405,
+        "corrupted_to_clean": 0.20375,
+        "blur_to_clean": 0.0,
+        "low_light_to_clean": 0.175,
+        "confusion_matrix": [
+          [
+            119,
+            35,
+            12,
+            28,
+            6
+          ],
+          [
+            0,
+            186,
+            10,
+            0,
+            4
+          ],
+          [
+            35,
+            26,
+            136,
+            2,
+            1
+          ],
+          [
+            110,
+            36,
+            12,
+            35,
+            7
+          ],
+          [
+            18,
+            20,
+            4,
+            4,
+            154
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.4219858156028369,
+            "recall": 0.595,
+            "f1": 0.49377593360995853,
+            "n": 200
+          },
+          "Blur": {
+            "precision": 0.6138613861386139,
+            "recall": 0.93,
+            "f1": 0.7395626242544732,
+            "n": 200
+          },
+          "Low light": {
+            "precision": 0.7816091954022989,
+            "recall": 0.68,
+            "f1": 0.7272727272727273,
+            "n": 200
+          },
+          "JPEG": {
+            "precision": 0.5072463768115942,
+            "recall": 0.175,
+            "f1": 0.26022304832713755,
+            "n": 200
+          },
+          "Occlusion": {
+            "precision": 0.8953488372093024,
+            "recall": 0.77,
+            "f1": 0.8279569892473119,
+            "n": 200
+          }
+        }
+      },
+      "strong": {
+        "loss_ce": 0.8213908350090577,
+        "accuracy": 0.704,
+        "macro_precision": 0.6830608402935304,
+        "macro_recall": 0.704,
+        "macro_f1": 0.6652073276827049,
+        "raw_ece": 0.16418355231560428,
+        "raw_ece_bins": [
+          {
+            "bin": 2,
+            "count": 61,
+            "confidence": 0.2722190765086584,
+            "accuracy": 0.32786885245901637
+          },
+          {
+            "bin": 3,
+            "count": 187,
+            "confidence": 0.3538628183825963,
+            "accuracy": 0.36363636363636365
+          },
+          {
+            "bin": 4,
+            "count": 260,
+            "confidence": 0.4481889314883398,
+            "accuracy": 0.6269230769230769
+          },
+          {
+            "bin": 5,
+            "count": 192,
+            "confidence": 0.5482113046759926,
+            "accuracy": 0.828125
+          },
+          {
+            "bin": 6,
+            "count": 129,
+            "confidence": 0.6461630253670482,
+            "accuracy": 0.9689922480620154
+          },
+          {
+            "bin": 7,
+            "count": 52,
+            "confidence": 0.7437679285437232,
+            "accuracy": 0.9615384615384616
+          },
+          {
+            "bin": 8,
+            "count": 27,
+            "confidence": 0.8579926434081581,
+            "accuracy": 1.0
+          },
+          {
+            "bin": 9,
+            "count": 92,
+            "confidence": 0.9788726126784784,
+            "accuracy": 1.0
+          }
+        ],
+        "clean_to_corrupted": 0.405,
+        "corrupted_to_clean": 0.13625,
+        "blur_to_clean": 0.0,
+        "low_light_to_clean": 0.0,
+        "confusion_matrix": [
+          [
+            119,
+            35,
+            12,
+            28,
+            6
+          ],
+          [
+            0,
+            193,
+            3,
+            0,
+            4
+          ],
+          [
+            0,
+            4,
+            196,
+            0,
+            0
+          ],
+          [
+            107,
+            45,
+            13,
+            27,
+            8
+          ],
+          [
+            2,
+            25,
+            4,
+            0,
+            169
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.5219298245614035,
+            "recall": 0.595,
+            "f1": 0.5560747663551402,
+            "n": 200
+          },
+          "Blur": {
+            "precision": 0.6390728476821192,
+            "recall": 0.965,
+            "f1": 0.7689243027888446,
+            "n": 200
+          },
+          "Low light": {
+            "precision": 0.8596491228070176,
+            "recall": 0.98,
+            "f1": 0.9158878504672897,
+            "n": 200
+          },
+          "JPEG": {
+            "precision": 0.4909090909090909,
+            "recall": 0.135,
+            "f1": 0.21176470588235294,
+            "n": 200
+          },
+          "Occlusion": {
+            "precision": 0.9037433155080213,
+            "recall": 0.845,
+            "f1": 0.8733850129198967,
+            "n": 200
+          }
+        }
+      }
+    },
+    "selection": {
+      "ordinary": {
+        "loss_ce": 0.861490692870005,
+        "accuracy": 0.668,
+        "macro_precision": 0.6450118886313818,
+        "macro_recall": 0.6679999999999999,
+        "macro_f1": 0.6307514177508751,
+        "raw_ece": 0.15706365520146479,
+        "raw_ece_bins": [
+          {
+            "bin": 2,
+            "count": 6,
+            "confidence": 0.2827375261650468,
+            "accuracy": 0.0
+          },
+          {
+            "bin": 3,
+            "count": 52,
+            "confidence": 0.3606410156417322,
+            "accuracy": 0.3076923076923077
+          },
+          {
+            "bin": 4,
+            "count": 64,
+            "confidence": 0.4446067329562319,
+            "accuracy": 0.578125
+          },
+          {
+            "bin": 5,
+            "count": 50,
+            "confidence": 0.5465316459333788,
+            "accuracy": 0.82
+          },
+          {
+            "bin": 6,
+            "count": 34,
+            "confidence": 0.6436616153179189,
+            "accuracy": 0.8529411764705882
+          },
+          {
+            "bin": 7,
+            "count": 15,
+            "confidence": 0.7384473678497407,
+            "accuracy": 1.0
+          },
+          {
+            "bin": 8,
+            "count": 7,
+            "confidence": 0.8499248893593927,
+            "accuracy": 1.0
+          },
+          {
+            "bin": 9,
+            "count": 22,
+            "confidence": 0.9768977863661484,
+            "accuracy": 1.0
+          }
+        ],
+        "clean_to_corrupted": 0.56,
+        "corrupted_to_clean": 0.135,
+        "blur_to_clean": 0.0,
+        "low_light_to_clean": 0.06,
+        "confusion_matrix": [
+          [
+            22,
+            13,
+            5,
+            8,
+            2
+          ],
+          [
+            0,
+            50,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            3,
+            44,
+            0,
+            0
+          ],
+          [
+            23,
+            14,
+            5,
+            7,
+            1
+          ],
+          [
+            1,
+            3,
+            1,
+            1,
+            44
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.4489795918367347,
+            "recall": 0.44,
+            "f1": 0.4444444444444444,
+            "n": 50
+          },
+          "Blur": {
+            "precision": 0.6024096385542169,
+            "recall": 1.0,
+            "f1": 0.7518796992481203,
+            "n": 50
+          },
+          "Low light": {
+            "precision": 0.8,
+            "recall": 0.88,
+            "f1": 0.8380952380952381,
+            "n": 50
+          },
+          "JPEG": {
+            "precision": 0.4375,
+            "recall": 0.14,
+            "f1": 0.21212121212121213,
+            "n": 50
+          },
+          "Occlusion": {
+            "precision": 0.9361702127659575,
+            "recall": 0.88,
+            "f1": 0.9072164948453608,
+            "n": 50
+          }
+        }
+      },
+      "subtle": {
+        "loss_ce": 0.990399857716944,
+        "accuracy": 0.608,
+        "macro_precision": 0.600318087709392,
+        "macro_recall": 0.608,
+        "macro_f1": 0.5841316135406702,
+        "raw_ece": 0.1250019170899044,
+        "raw_ece_bins": [
+          {
+            "bin": 2,
+            "count": 11,
+            "confidence": 0.2762873469881874,
+            "accuracy": 0.09090909090909091
+          },
+          {
+            "bin": 3,
+            "count": 71,
+            "confidence": 0.36011091212505014,
+            "accuracy": 0.38028169014084506
+          },
+          {
+            "bin": 4,
+            "count": 72,
+            "confidence": 0.4431193965639506,
+            "accuracy": 0.6111111111111112
+          },
+          {
+            "bin": 5,
+            "count": 43,
+            "confidence": 0.5453848613447985,
+            "accuracy": 0.7441860465116279
+          },
+          {
+            "bin": 6,
+            "count": 21,
+            "confidence": 0.6509847422053087,
+            "accuracy": 0.7619047619047619
+          },
+          {
+            "bin": 7,
+            "count": 12,
+            "confidence": 0.7270743148251669,
+            "accuracy": 1.0
+          },
+          {
+            "bin": 8,
+            "count": 7,
+            "confidence": 0.8564036164498219,
+            "accuracy": 1.0
+          },
+          {
+            "bin": 9,
+            "count": 13,
+            "confidence": 0.9595588087478758,
+            "accuracy": 1.0
+          }
+        ],
+        "clean_to_corrupted": 0.56,
+        "corrupted_to_clean": 0.165,
+        "blur_to_clean": 0.0,
+        "low_light_to_clean": 0.18,
+        "confusion_matrix": [
+          [
+            22,
+            13,
+            5,
+            8,
+            2
+          ],
+          [
+            0,
+            48,
+            2,
+            0,
+            0
+          ],
+          [
+            9,
+            5,
+            33,
+            3,
+            0
+          ],
+          [
+            22,
+            14,
+            5,
+            8,
+            1
+          ],
+          [
+            2,
+            4,
+            1,
+            2,
+            41
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.4,
+            "recall": 0.44,
+            "f1": 0.41904761904761906,
+            "n": 50
+          },
+          "Blur": {
+            "precision": 0.5714285714285714,
+            "recall": 0.96,
+            "f1": 0.7164179104477612,
+            "n": 50
+          },
+          "Low light": {
+            "precision": 0.717391304347826,
+            "recall": 0.66,
+            "f1": 0.6875,
+            "n": 50
+          },
+          "JPEG": {
+            "precision": 0.38095238095238093,
+            "recall": 0.16,
+            "f1": 0.22535211267605634,
+            "n": 50
+          },
+          "Occlusion": {
+            "precision": 0.9318181818181818,
+            "recall": 0.82,
+            "f1": 0.8723404255319149,
+            "n": 50
+          }
+        }
+      },
+      "strong": {
+        "loss_ce": 0.8261148701316378,
+        "accuracy": 0.692,
+        "macro_precision": 0.6599030366839342,
+        "macro_recall": 0.692,
+        "macro_f1": 0.649351056246054,
+        "raw_ece": 0.17809988965634535,
+        "raw_ece_bins": [
+          {
+            "bin": 2,
+            "count": 5,
+            "confidence": 0.27617080474788924,
+            "accuracy": 0.0
+          },
+          {
+            "bin": 3,
+            "count": 46,
+            "confidence": 0.36306099524843266,
+            "accuracy": 0.2608695652173913
+          },
+          {
+            "bin": 4,
+            "count": 64,
+            "confidence": 0.4488097482566793,
+            "accuracy": 0.59375
+          },
+          {
+            "bin": 5,
+            "count": 55,
+            "confidence": 0.5452313641646007,
+            "accuracy": 0.8545454545454545
+          },
+          {
+            "bin": 6,
+            "count": 36,
+            "confidence": 0.6502726274586732,
+            "accuracy": 0.8888888888888888
+          },
+          {
+            "bin": 7,
+            "count": 9,
+            "confidence": 0.7291819879042479,
+            "accuracy": 1.0
+          },
+          {
+            "bin": 8,
+            "count": 4,
+            "confidence": 0.8619005718505348,
+            "accuracy": 1.0
+          },
+          {
+            "bin": 9,
+            "count": 31,
+            "confidence": 0.9814543131144481,
+            "accuracy": 1.0
+          }
+        ],
+        "clean_to_corrupted": 0.56,
+        "corrupted_to_clean": 0.115,
+        "blur_to_clean": 0.0,
+        "low_light_to_clean": 0.0,
+        "confusion_matrix": [
+          [
+            22,
+            13,
+            5,
+            8,
+            2
+          ],
+          [
+            0,
+            50,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            50,
+            0,
+            0
+          ],
+          [
+            23,
+            14,
+            5,
+            7,
+            1
+          ],
+          [
+            0,
+            4,
+            1,
+            1,
+            44
+          ]
+        ],
+        "per_class": {
+          "Clean": {
+            "precision": 0.4888888888888889,
+            "recall": 0.44,
+            "f1": 0.4631578947368421,
+            "n": 50
+          },
+          "Blur": {
+            "precision": 0.6172839506172839,
+            "recall": 1.0,
+            "f1": 0.7633587786259542,
+            "n": 50
+          },
+          "Low light": {
+            "precision": 0.819672131147541,
+            "recall": 1.0,
+            "f1": 0.9009009009009009,
+            "n": 50
+          },
+          "JPEG": {
+            "precision": 0.4375,
+            "recall": 0.14,
+            "f1": 0.21212121212121213,
+            "n": 50
+          },
+          "Occlusion": {
+            "precision": 0.9361702127659575,
+            "recall": 0.88,
+            "f1": 0.9072164948453608,
+            "n": 50
+          }
+        }
+      }
+    }
+  },
+  "latency": {
+    "median_ms": 3.06935,
+    "p95_ms": 3.73059,
+    "warmups": 15,
+    "measured": 100,
+    "transport": "lossless PNG of degraded 192px canvas",
+    "scope": "in-memory bytes through decode, EXIF orientation, model input resize, normalization, forward and argmax",
+    "resize_occurred": true,
+    "disk_io_included": false
+  },
+  "parameters": 40349,
+  "trainable_parameters": 40349,
+  "checkpoint_bytes": 178817,
+  "checkpoint_sha256": "5217ec1c53c196072f1980c729fd039a2d3ab905842cec1130a55576c6fc6493",
+  "predictions_sha256": "33f4e68f3d6ed95c95d7132399a163bf0801649b50a7e101ecf8dd2c238ef0da",
+  "training_optimization_s": 6.640513799968176,
+  "epoch_metrics_s": 2.7477180999994744,
+  "frozen_feature_cache_s": 0.0,
+  "peak_working_set_mib": 754.59375,
+  "total_wall_s": 13.110262800008059
+}

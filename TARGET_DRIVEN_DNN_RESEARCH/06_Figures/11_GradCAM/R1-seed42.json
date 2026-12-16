@@ -1,0 +1,58 @@
+[
+  {
+    "condition": "Blur",
+    "prediction": "Blur",
+    "source_group": "ed37c56877cc35c606050a7f95201aad9638001f4db9896d931e788454741005",
+    "archive_member": "flower_photos/daisy/5869147563_66fb88119d.jpg",
+    "positive_map": true
+  },
+  {
+    "condition": "Blur",
+    "prediction": "Occlusion",
+    "source_group": "77a234eecff126bc02f7c1b7eb7414733238aa7743657e2fd7a941181e5a8e54",
+    "archive_member": "flower_photos/roses/15965652160_de91389965_m.jpg",
+    "positive_map": true
+  },
+  {
+    "condition": "Low light",
+    "prediction": "Low light",
+    "source_group": "ed37c56877cc35c606050a7f95201aad9638001f4db9896d931e788454741005",
+    "archive_member": "flower_photos/daisy/5869147563_66fb88119d.jpg",
+    "positive_map": true
+  },
+  {
+    "condition": "Low light",
+    "prediction": "Occlusion",
+    "source_group": "5530c706e4d52fd286c299b0dade8965c1c9d5e374a3ea4f0535f956746762e7",
+    "archive_member": "flower_photos/daisy/5561775629_a2b709b3a4_n.jpg",
+    "positive_map": true
+  },
+  {
+    "condition": "JPEG",
+    "prediction": "JPEG",
+    "source_group": "737c1b2264ac8e2feb8d084035e62c0ff0541043c73a19e8b2adec8d373c2f76",
+    "archive_member": "flower_photos/daisy/3098641292_76c908ba1f_n.jpg",
+    "positive_map": true
+  },
+  {
+    "condition": "JPEG",
+    "prediction": "Clean",
+    "source_group": "ed37c56877cc35c606050a7f95201aad9638001f4db9896d931e788454741005",
+    "archive_member": "flower_photos/daisy/5869147563_66fb88119d.jpg",
+    "positive_map": true
+  },
+  {
+    "condition": "Occlusion",
+    "prediction": "Occlusion",
+    "source_group": "ed37c56877cc35c606050a7f95201aad9638001f4db9896d931e788454741005",
+    "archive_member": "flower_photos/daisy/5869147563_66fb88119d.jpg",
+    "positive_map": true
+  },
+  {
+    "condition": "Occlusion",
+    "prediction": "JPEG",
+    "source_group": "59b679f136c3b327262eecf690c8f8eb025f6a336ee2b870152e984a86c74255",
+    "archive_member": "flower_photos/daisy/3533954656_79156c8473.jpg",
+    "positive_map": true
+  }
+]

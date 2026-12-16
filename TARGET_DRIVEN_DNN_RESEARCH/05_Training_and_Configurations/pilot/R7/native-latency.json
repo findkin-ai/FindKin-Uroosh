@@ -1,0 +1,9 @@
+{
+  "median_ms": 3.75375,
+  "p95_ms": 6.76637,
+  "n_trials": 100,
+  "warmups": 15,
+  "checkpoint_sha256": "171ed83fd08bda5e67a22623587ddf0d958d330c2c5330905ca8464be738feb2",
+  "scope": "Native JPEG bytes in memory, decode, EXIF orientation, center crop, resize, normalize, forward and argmax. No file I/O.",
+  "role": "model-selection only; untouched native images"
+}

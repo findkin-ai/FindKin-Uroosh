@@ -48,3 +48,7 @@ __pycache__/
 /tatus --short
 node_modules/
 venv/
+
+/TARGET_DRIVEN_DNN_RESEARCH/08_Datasets/flower_photos.tgz
+
+/TARGET_DRIVEN_DNN_RESEARCH/07_Examples/

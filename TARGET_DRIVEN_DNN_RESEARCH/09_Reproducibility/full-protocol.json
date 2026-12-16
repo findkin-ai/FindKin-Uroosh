@@ -1,0 +1,46 @@
+{
+  "arms": [
+    "R0",
+    "R1",
+    "R5",
+    "R6"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "budget_epochs": 16,
+  "patience": 4,
+  "batch_size": 32,
+  "torch_threads": 4,
+  "input_roles": {
+    "train": 600,
+    "selection": 150
+  },
+  "excluded_roles": {
+    "calibration": 150,
+    "final": 200
+  },
+  "checkpoint_selection": [
+    "maximize min(subtle, strong) selection macro F1",
+    "maximize ordinary selection macro F1 on exact tie",
+    "earliest epoch on exact tie"
+  ],
+  "optimizer": {
+    "type": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "loss": "cross_entropy",
+  "source_manifest_sha256": "e6652a4b631f73f4f02bb9541bec3af53bb12df1450972ab0367ace2f6658db5",
+  "locked_manifest_expected_sha256": "d0130334cf2af4432764e9cdc258dc22546da7d18e8b876df2b805f44b95201c",
+  "study_plan_sha256": "af533e932899f0e2f4fe4529ee74f7a21965141ee7f884c37caa0d1159b7755f",
+  "runner_sha256": "9474d02ee16b20a2d0d6389610de8decbb9d88bf98010b196fe0b3bf64033705",
+  "pilot_module_sha256": "4c215726bb0a80d8fe6d7a4e1e56ac717f30389376ff174b772a9ebcee554458",
+  "allocation": "R0 ordinary only; R1/R5/R6 use two ordinary and two subtle exposures per source each four-epoch cycle",
+  "training_history": "Fixed ordinary train panel after each epoch; optimization CE on the actual epoch mixture. Complete three-regime train metrics at selected epoch.",
+  "selection_history": "Fixed ordinary, subtle interpolation and strong selection panels after each epoch",
+  "architecture_guardrail": "ordinary F1 >= max(0.96, paired R0 ordinary F1 - 0.02)",
+  "deployment_target_status": "development only, raw ECE before any calibration"
+}

@@ -1,0 +1,180 @@
+{
+  "status": "awaiting_approval_no_training",
+  "training_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "pilot_seed": 42,
+  "pilot": {
+    "train_originals": 200,
+    "selection_originals": 50,
+    "epochs": 4,
+    "batch_size": 32,
+    "arm_count": 10
+  },
+  "full": {
+    "max_epochs": 16,
+    "patience": 4,
+    "train_originals": 600,
+    "selection_originals": 150,
+    "calibration_originals": 150,
+    "locked_final_originals": 200,
+    "fits_estimate": "9-12 including matched parents"
+  },
+  "goals": {
+    "macro_recall_min": 0.9,
+    "shifted_macro_f1_min": 0.75,
+    "ece_max": 0.1,
+    "parameter_cap": 25000000,
+    "batch1_end_to_end_cpu_p95_ms_max": 100,
+    "ordinary_f1_proposed_min": 0.96,
+    "ordinary_allowed_drop_vs_new_reference": 0.02
+  },
+  "severity_protocol": {
+    "canonical_canvas_px": 192,
+    "blur_units": "equivalent radius at 128 px; multiply by 192/128 on the common canvas",
+    "fixed_generator": "Gaussian blur, linear dimming, fixed JPEG subsampling/grid and solid rectangular occlusion. Random draws keyed by source and operation.",
+    "ordinary": {
+      "blur": [
+        1.2,
+        2.4
+      ],
+      "light": [
+        0.45,
+        0.7
+      ],
+      "jpeg": [
+        24,
+        45
+      ],
+      "occlusion": [
+        0.12,
+        0.22
+      ]
+    },
+    "development_subtle_training_support": {
+      "blur": [
+        0.55,
+        0.9
+      ],
+      "light": [
+        0.76,
+        0.9
+      ],
+      "jpeg": [
+        55,
+        75
+      ],
+      "occlusion": [
+        0.04,
+        0.09
+      ]
+    },
+    "subtle_heldout_interpolation": {
+      "blur": [
+        0.95,
+        1.1
+      ],
+      "light": [
+        0.71,
+        0.75
+      ],
+      "jpeg": [
+        46,
+        54
+      ],
+      "occlusion": [
+        0.095,
+        0.11
+      ]
+    },
+    "strong_shift": {
+      "blur": [
+        3,
+        4.5
+      ],
+      "light": [
+        0.22,
+        0.38
+      ],
+      "jpeg": [
+        8,
+        18
+      ],
+      "occlusion": [
+        0.25,
+        0.38
+      ]
+    },
+    "scope": "Use like bands on independent selection and final source groups without sharing variants, groups or parameters keyed to a source. Freeze bands and seeds before final scoring."
+  },
+  "controls": [
+    {
+      "id": "R0",
+      "arm": "Residual reference",
+      "matched_parent": "none",
+      "single_change": "128 px residual, historical ordinary-only severity, AdamW and CE"
+    },
+    {
+      "id": "R1",
+      "arm": "Multi-severity training",
+      "matched_parent": "R0",
+      "single_change": "replace severity distribution; match variants, batches and total updates"
+    },
+    {
+      "id": "R2",
+      "arm": "Curriculum",
+      "matched_parent": "R1",
+      "single_change": "order the identical drawn variants from salient to subtle; keep source and class exposure totals"
+    },
+    {
+      "id": "R3",
+      "arm": "Focal loss",
+      "matched_parent": "R1",
+      "single_change": "replace CE with focal loss, gamma 2, unit class weights"
+    },
+    {
+      "id": "R4",
+      "arm": "Hard-example sampling",
+      "matched_parent": "R1",
+      "single_change": "change the within-class severity-stratified sampling probabilities based on prior training loss; keep batches and update budget"
+    },
+    {
+      "id": "R5",
+      "arm": "Multi-scale spatial features",
+      "matched_parent": "R1",
+      "single_change": "replace single-scale head with pooled early/late features, retaining the same input and training recipe"
+    },
+    {
+      "id": "R6",
+      "arm": "Higher resolution",
+      "matched_parent": "R1",
+      "single_change": "128 to 192 px derived from the same encoded 192 px corrupted source canvases"
+    },
+    {
+      "id": "R7",
+      "arm": "Learning rate schedule",
+      "matched_parent": "R1",
+      "single_change": "constant to cosine at identical initial LR, weight decay and epoch cap"
+    },
+    {
+      "id": "P0",
+      "arm": "Pretrained transfer anchor",
+      "matched_parent": "none",
+      "single_change": "MobileNetV3-Small with a frozen backbone; separate architectural comparator"
+    },
+    {
+      "id": "P1",
+      "arm": "Partial fine-tuning",
+      "matched_parent": "P0",
+      "single_change": "unfreeze the last feature modules with a predeclared tail LR; same head recipe and frozen BN statistics"
+    }
+  ],
+  "freeze_before_open": true,
+  "final_conditions_scored_separately": [
+    "ordinary",
+    "subtle_heldout_interpolation",
+    "strong_shift"
+  ]
+}

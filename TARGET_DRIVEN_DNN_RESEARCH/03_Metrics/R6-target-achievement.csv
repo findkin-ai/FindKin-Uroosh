@@ -1,0 +1,12 @@
+target,scope,measured,criterion,limit,status
+Macro recall,ordinary,0.9710000000000001,>=,0.9,Achieved
+Calibrated ECE,ordinary,0.010048105653411316,<=,0.1,Achieved
+Macro F1,ordinary,0.9705522028920833,>=,0.96,Achieved
+Macro recall,subtle,0.9646666666666667,>=,0.9,Achieved
+Calibrated ECE,subtle,0.009338519260662967,<=,0.1,Achieved
+Macro F1,subtle,0.9642274231744408,>=,0.75,Achieved
+Macro recall,strong,0.967,>=,0.9,Achieved
+Calibrated ECE,strong,0.013089531823597376,<=,0.1,Achieved
+Macro F1,strong,0.9665746286581032,>=,0.75,Achieved
+Parameters,maximum across R6 seeds,40349,<=,25000000,Achieved
+"Native CPU P95, ms","maximum across R6 seeds, development timing",6.597715,<=,100,Achieved

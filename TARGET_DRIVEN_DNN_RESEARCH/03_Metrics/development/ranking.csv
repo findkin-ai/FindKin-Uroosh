@@ -1,0 +1,5 @@
+arm,ordinary_f1,subtle_f1,strong_f1,worst_shift_f1,ordinary_guardrail,ordinary_guardrail_floor,both_shift_f1_targets,all_macro_recall_targets,all_raw_ece_targets,all_seeds_latency_pass,parameter_cap_met
+R6,0.9781236593551508,0.9706649212688311,0.9741358008069464,0.9706649212688311,True,0.96,True,True,True,True,True
+R5,0.7565943202032674,0.7408672116171416,0.7557609701844006,0.7408672116171416,False,0.96,False,False,True,True,True
+R0,0.8167107915396324,0.7357245222910369,0.824165557039309,0.7357245222910369,False,0.96,False,False,True,True,True
+R1,0.7526305115447901,0.7320334932422512,0.7425725719485661,0.7320334932422512,False,0.96,False,False,True,True,True

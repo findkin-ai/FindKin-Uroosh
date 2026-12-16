@@ -1,0 +1,9 @@
+{
+  "id": "R5-seed2026",
+  "native_median_ms": 3.24965,
+  "native_p95_ms": 5.70862,
+  "trials": 100,
+  "warmups": 15,
+  "scope": "native encoded JPEG bytes in memory including decode, EXIF, RGB conversion, crop/resize, scaling, forward and argmax",
+  "checkpoint_sha256": "2139f159e634aee98b4ac507b9692e73eebdbf7af721e088a582a005154a8d11"
+}

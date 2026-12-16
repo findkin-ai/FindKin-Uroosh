@@ -1,0 +1,10 @@
+{
+  "arm": "R1",
+  "seed": 123,
+  "size": 128,
+  "parent": "R0",
+  "epoch_budget": 16,
+  "patience": 4,
+  "protocol_sha256": "6971eb6f18f66f1e015ede20dc5ed9bbdf977001c3970a33e20a52ccd38f9ce0",
+  "cohort_sha256": "a6cee63cbd4528407c8f0e5b834e70b01872266a1b130fb7c5fb2e0042a87874"
+}

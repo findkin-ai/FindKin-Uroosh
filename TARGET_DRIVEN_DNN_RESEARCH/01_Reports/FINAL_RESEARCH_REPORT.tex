@@ -1,0 +1,56 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{graphicx,booktabs,amsmath}
+\usepackage[hidelinks]{hyperref}
+\title{Target-Driven Robustness of a 192-Pixel Residual CNN\\Locked Flower-Image Quality Evaluation}
+\author{\IEEEauthorblockN{FindKin Supplementary Research}}
+\begin{document}
+\maketitle
+\begin{abstract}
+A development-selected lightweight residual CNN at 192 pixels was evaluated once on 200 locked original flower images and three paired corruption regimes. Across three seeds it achieved mean macro F1 of 0.9706, 0.9642, and 0.9666 for ordinary, subtle, and strong conditions. Temperature scaling used only separate calibration groups and yielded ECE of 0.0100, 0.0093, and 0.0131. All declared targets were met under their respective evaluation scopes. The nine comparator checkpoints remain descriptive.
+\end{abstract}
+\begin{IEEEkeywords}
+image quality, controlled corruption, residual CNN, temperature scaling
+\end{IEEEkeywords}
+\section{Protocol}
+The study uses authorized TensorFlow Flowers photographs with original credits retained in the dataset notice. Earlier study groups were excluded using source identifiers, exact hashes, and connected components of near-duplicate links. The source-disjoint roles contained 600 training, 150 selection, 150 calibration, and 200 final originals. The final cohort included 40 originals per flower species. Each regime contains 200 cases per condition.
+
+The five conditions were clean, Gaussian blur, low light, JPEG compression, and occlusion. Ordinary, subtle, and strong panels share the same sources and clean crop. The subtle panel uses held-out intermediate parameter bands. All perturbations use a shared 192-pixel corruption canvas, with final model resizing after corruption. Temperature, thresholds, checkpoints, construction code, and range definitions were recorded before the one-time opening. The classifier outputs a five-way argmax and uses no rejection threshold.
+
+\section{Models and calibration}
+R0 and R1 use the same compact residual CNN at 128 pixels with ordinary-only and multi-severity training, respectively. R5 adds a multi-scale feature head. R6 retains the same multi-severity residual architecture and uses 192-pixel input. Twelve development fits used AdamW, cross-entropy, seeds 42, 123, and 2026, and a common 16-epoch cap with four-epoch patience. R6 was selected using its validation results and the predeclared ordinary guardrail. R0, R1, and R5 serve as matched comparisons, with no model reselection after final observation.
+
+For each selected checkpoint, a scalar temperature $T$ minimizes NLL on 750 ordinary examples from 150 separate calibration originals. This maps logits to $\operatorname{softmax}(z/T)$ and preserves argmax. The same temperature is applied to all final regimes. ECE uses ten equal-width top-label bins. Multiclass Brier is mean summed squared probability error across the five classes.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.89\textwidth]{../06_Figures/01_Architecture/evaluated-models.png}
+\caption{Input resolution, common residual path, and classifier heads used for the frozen comparisons.}
+\end{figure*}
+
+\section{Locked results}
+Table~\ref{tab:f1} summarizes the macro F1 results. Seed variation is the sample standard deviation over three fits on a common source cohort. Equal support makes macro precision equal weighted precision, macro recall equal weighted recall and accuracy, and macro F1 equal weighted F1. Specificity is computed per class in one-vs-rest form. The accompanying tables contain the complete metric set, all 36 confusion matrices, and per-class support, precision, recall, F1 and specificity.
+\input{FINAL_TABLES.tex}
+
+R6 correctly classified 99.7\% of subtle JPEG inputs, averaged across the three seeds, compared with 55.5\% for R1 and 64.3\% for R5. Subtle R6 blur and low-light recall were 100.0\% and 96.5\%. Its clean recall was 86.3\%, so clean false alarms remain observable despite strong aggregate performance. The R6--R1 comparison changes model resolution on matched corruption canvases. The effect does not isolate JPEG block-grid alignment from other spatial evidence.
+
+Calibration reduced R6 NLL in each regime. Strong Brier increased from 0.0429 to 0.0442, consistent with a distinction between improvements in different probability metrics. Calibrated ECE remained below 0.10 in all three regimes. Figures~\ref{fig:eval} and~\ref{fig:reliability} show the frozen robustness, matched comparators, and a reliability example. The calibration and final manifests remained separate from development model selection.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.92\textwidth]{../06_Figures/05_Robustness_and_Ablation/three-seed-and-paired.png}
+\caption{Final macro F1 over three fit seeds and paired seed differences against the multi-severity 128-pixel reference. Error bars show sample SD.}
+\label{fig:eval}
+\par\bigskip
+\includegraphics[width=.92\textwidth]{../06_Figures/04_Reliability/R6-seed42.png}
+\caption{R6 seed-42 reliability before and after temperature scaling. Marker size tracks the number of predictions in each confidence bin.}
+\label{fig:reliability}
+\end{figure*}
+
+\section{Efficiency and limitations}
+R6 has 40,349 trainable parameters and each checkpoint is 177,729 bytes. The selected architecture's native CPU median and P95 averaged 3.62 ms and 6.38 ms across seeds. The worst seed's P95 was 6.60 ms against the 100 ms limit. Timing uses separate development JPEG bytes in memory and includes decode, orientation, crop, resize, normalization, forward and class decision. Disk I/O is excluded. The target ledger tests macro recall and calibrated ECE in each regime and the appropriate ordinary and shifted macro F1 floors. All eleven checks passed.
+
+The stored high-confidence errors show that calibrated aggregate scores do not eliminate individual mistakes. Grad-CAM uses development selection images for diagnostic support. Flower photographs, artificial single degradations, one source split and three fit seeds limit generalization. Historical comparison charts use different source cohorts and severity bands. This result does not measure facial identity retrieval or operational image quality on person photographs.
+
+\section{Evidence}
+The local research package contains the original authorized archive, creator attributions, deterministic transforms, development and final manifests, selected weights, resume states, all prediction rows and probabilities, the freeze and single opening receipt, and an executed evidence-only notebook.
+\end{document}

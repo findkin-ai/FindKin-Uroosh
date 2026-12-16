@@ -1,0 +1,2802 @@
+[
+  {
+    "archive_member": "flower_photos/daisy/5884807222_22f5326ba8_m.jpg",
+    "species": "daisy",
+    "flickr": "5884807222",
+    "raw_sha256": "6734439e87b5b1ee853b67138220e3003cebd48013d62255e69e84ef1f020e56",
+    "rgb128_sha256": "2865aecaf164f81544e357cdc6e08bca1b3d993911c50a4757afab8d7cf997bc",
+    "dhash": [
+      16209249734441332898,
+      16191235335931850914,
+      16209249734474887330
+    ],
+    "source_group": "6f3dee81dacf4612ec0630d23c22e1a158b8f782e1551077bd86391ebe6862a5",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/3386988684_bc5a66005e.jpg",
+    "species": "daisy",
+    "flickr": "3386988684",
+    "raw_sha256": "d7bb050eef88610671e1c50c04557cf914258e62b112417d910f637f9f8db5bd",
+    "rgb128_sha256": "f2f695813586460d39c3b0c14562f4bbec6278643f210fbfe4f76ddfb84962ea",
+    "dhash": [
+      3618395574375781266,
+      3618395574375781266,
+      3618395574375781266
+    ],
+    "source_group": "56f4cf8c8bdb77c898b2782c7ac0b44b7d87dda1c96c0166eb6c503320934c80",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/163978992_8128b49d3e_n.jpg",
+    "species": "daisy",
+    "flickr": "163978992",
+    "raw_sha256": "51d88c1257f414a8f07b25f0c29a221cc77d4f6404c3a4f52b41671dccc0760e",
+    "rgb128_sha256": "ffc191d612e3d85e07498cbeae5f024c92abf1f61dd4b754f559414c574073ed",
+    "dhash": [
+      15625292175291612220,
+      15625292175291612220,
+      15625292175291612220
+    ],
+    "source_group": "06db6c78bf7a3e450caf24ee0798280b777ed71a138d09d57f9c344170f272b4",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/19834392829_7d697871f6.jpg",
+    "species": "daisy",
+    "flickr": "19834392829",
+    "raw_sha256": "0b0cba76194eb9b98cf0c2da2dbb726fc6a587810abf4ee1ad797fcaceac998e",
+    "rgb128_sha256": "8463e45128570e35c3c45641133af11fbc62be8551e7dd88e5c74a4d27fa3df0",
+    "dhash": [
+      16197408097221273832,
+      16197408097221273832,
+      16197408097221273832
+    ],
+    "source_group": "910eeb5617f036b0ebb9312f0bb5d68e255702d39834916fe26a72d9ca9c558d",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/6054952060_c88612f3c5_n.jpg",
+    "species": "daisy",
+    "flickr": "6054952060",
+    "raw_sha256": "d21aa3cf6bcc47bb4e779614f1dda303f66722cd3ccd1dc190ced7ede3ee4615",
+    "rgb128_sha256": "eb59a13864d481917a05bfe53b88537f0e9cdfa79772034c9ac3b64b72c27d9b",
+    "dhash": [
+      10455420143998755649,
+      10455420143998755649,
+      10455420143998755649
+    ],
+    "source_group": "c8efff577b52dbfe3017be6cfa969115083de81c50b76951869c6108680bcbd6",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/5794835_d15905c7c8_n.jpg",
+    "species": "daisy",
+    "flickr": "5794835",
+    "raw_sha256": "a8e7fb50ee856852abe203bfc3b301f4c810b5ae1bc7e5f611411e61e2143c47",
+    "rgb128_sha256": "40810359c8d891c5bfd1a845dfaff0ef221f3450787acf1543cdb9a1ecde68c7",
+    "dhash": [
+      16420562460342133799,
+      16420562460342133799,
+      16420562460342133799
+    ],
+    "source_group": "ae00913e67572cb62c970e37f9e4548c2c224815fff04714b96b38b84e83e564",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/6148728633_27afc47b0c_m.jpg",
+    "species": "daisy",
+    "flickr": "6148728633",
+    "raw_sha256": "8f30d879fa034b07ee22d7d8a56a036145f6b4853207eff4f3a26406944b7771",
+    "rgb128_sha256": "73caa4dafbfe78e62d394233a1ebba8b1f090d832a32637b9c78326474452b8f",
+    "dhash": [
+      5787134491286341833,
+      5787134491286341833,
+      5787134491286341833
+    ],
+    "source_group": "75db1868a2623f4e6d6e194650222acd3ebc16a6341b182890b7bbbbeb272806",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/2666572212_2caca8de9f_n.jpg",
+    "species": "daisy",
+    "flickr": "2666572212",
+    "raw_sha256": "5cd048c932940cd899504e8e5fef21b7b7eb99afa101d8696a6c43f3ba80d79b",
+    "rgb128_sha256": "d11f50e4620eb82c89608ce82f9898739486c0c13cb3d5e3c3edcba2a6002523",
+    "dhash": [
+      15943941975080733064,
+      15943941975080733064,
+      15943941975080733064
+    ],
+    "source_group": "470dcb2f52540679819b078a214c29bea9c25c406abf80f6a7ec86ee79796744",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/9299302012_958c70564c_n.jpg",
+    "species": "daisy",
+    "flickr": "9299302012",
+    "raw_sha256": "1bacb6d7546ce68a00354d7ae566e0fcd5b7e9a6c4f47d9d4aa4dd92e6884e1e",
+    "rgb128_sha256": "d6d8a4846256ebc9526a7a8b0743600ec869b2368bfe34843613a58b456beb52",
+    "dhash": [
+      8246364579827380542,
+      8246364579827380542,
+      8246364579827380542
+    ],
+    "source_group": "bf7d0b5bfb16a5e08be12251da35d4bb17c465cbaa2c95299e9f07f967757e88",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/2908212142_5437fa67ff_n.jpg",
+    "species": "daisy",
+    "flickr": "2908212142",
+    "raw_sha256": "26b159606f73f2c58300f93b80320512cf403769aaa960f19425202cac0ce0f8",
+    "rgb128_sha256": "703d5eeda23d597753f3befc1cb12a8ead6a16dec5504aecb458889525326920",
+    "dhash": [
+      8247821682422560567,
+      7094900177815713591,
+      8247821682422560567
+    ],
+    "source_group": "641f1f7ed6a0d2f41ca2f8dd261ff946c135eb7b9160420f68c3732c0f6b8c24",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/4286053334_a75541f20b_m.jpg",
+    "species": "daisy",
+    "flickr": "4286053334",
+    "raw_sha256": "3bcbf00242096ebb776e5a1b5524b38de15b5849711c8c8acb7cff11eee525e6",
+    "rgb128_sha256": "18679721d761655f4fe6f7cde1353462282dd0ff45670954e2ab1a24a94fa477",
+    "dhash": [
+      17928993395013374144,
+      17928993395013374144,
+      17928993395013374144
+    ],
+    "source_group": "0458280d417dd9a8795c5b224f6e76d0d2bcf91ce6736ee92ddaa1ae2633323e",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/14907815010_bff495449f.jpg",
+    "species": "daisy",
+    "flickr": "14907815010",
+    "raw_sha256": "7bc1c519f281142ec93ef35232441146575397cd40ef32ad8271b755db9710d1",
+    "rgb128_sha256": "c1d11b36d211c52663d5d6cf04962c022db8d3a250b6839d8805076c67952ea8",
+    "dhash": [
+      16772977430654915487,
+      16845035024692974495,
+      16845035024692843423
+    ],
+    "source_group": "82f312e92969bab59606d4ea497fc13aa729ab4d873fa77ebe0a62dd14e436d7",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/4858518329_7563eb0baa_m.jpg",
+    "species": "daisy",
+    "flickr": "4858518329",
+    "raw_sha256": "5d6e03d8fd4a62337dfdd2d25bf32077d846835ed1a9356cdc1cc3e4e279f4cd",
+    "rgb128_sha256": "5922b3dbe529a406e15b197ecb3593c2cb161baffe811b9fb66333d8d53b1641",
+    "dhash": [
+      5246925145402908174,
+      5246925145402908174,
+      5246925145402908174
+    ],
+    "source_group": "5be60934f420cc7a106353b2310750642b9ff307ddcd826e6033e11e8fc259a9",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/3025866885_22fb0b61c6_n.jpg",
+    "species": "daisy",
+    "flickr": "3025866885",
+    "raw_sha256": "e91e4881b3ca9de25a8135572f2284ae0badcc37395923cdd1e61aae80e60be9",
+    "rgb128_sha256": "5e9282bd20a6372b98c42bfb8d780357475741a49007c18966bf06880168d924",
+    "dhash": [
+      17348015506796876257,
+      17348015506796876769,
+      17348015506796876257
+    ],
+    "source_group": "c82299a17c5959744084d9c35f567166d5bb1694653149c5c11303fab62c9ca9",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/1150395827_6f94a5c6e4_n.jpg",
+    "species": "daisy",
+    "flickr": "1150395827",
+    "raw_sha256": "604a0ed0ac6df7efc06e1721e3059ec0201f734c0de5691931920007e59e1336",
+    "rgb128_sha256": "6632f508afb0a07033086b3ce53bb21a7959a4fa4caee6bf548e8741f5437f68",
+    "dhash": [
+      2963527436803822530,
+      2963527436803822530,
+      2963527436803822530
+    ],
+    "source_group": "f0bd042299885d5b3b90819ab75a87b535c2015f3304b93524dde83e5926bd4a",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/5885826924_38fdc6bcaa_n.jpg",
+    "species": "daisy",
+    "flickr": "5885826924",
+    "raw_sha256": "45282f81119c99394b697303fe75b8c7bd31d8e7efceabe83234951c9e88d056",
+    "rgb128_sha256": "33dd11af3dc928413a53715ae599cdc766cb65366b06f403eda8ec7d7ddcd85e",
+    "dhash": [
+      5540809382009234644,
+      5540809382009234644,
+      5540809382009234644
+    ],
+    "source_group": "5436f842d30b3296d5ded3ac736dabb4826b0b55f951ca118a6cca221e5eb517",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/9180706736_092d43088c.jpg",
+    "species": "daisy",
+    "flickr": "9180706736",
+    "raw_sha256": "82b024a3113b91b8fee99d99ebe2c8341142d3787d8c3068029748965cbb5737",
+    "rgb128_sha256": "5f002b1643a2d1ce4fccc1072fb67cb1c7b0a487b2c732b04682da14bf5c69dd",
+    "dhash": [
+      2026299307734742311,
+      2026299308003177767,
+      2026299308003177767
+    ],
+    "source_group": "59961fe65dafb38ecc7039fbe780a395c44df479c2483a2330cb632254c634b6",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/20703737132_179560d0fb.jpg",
+    "species": "daisy",
+    "flickr": "20703737132",
+    "raw_sha256": "f0a06bc113d7660a1a684a7278d569f456cd1ef7de9053a832ce1ebd8f271bfc",
+    "rgb128_sha256": "b72624aa422ffbde76015c25c3c2c09ab433fab84dccc2ea43e38d557524ecd1",
+    "dhash": [
+      12303957541235726456,
+      13456879045842573432,
+      12303957541235726456
+    ],
+    "source_group": "9e25cc561995f50041fe9869d9b9851742b23c42b103a8237e3f4a27554cc4ae",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/5739768868_9f982684f9_n.jpg",
+    "species": "daisy",
+    "flickr": "5739768868",
+    "raw_sha256": "419af38c2e82e647513a6ebc327701ed55f4d3aee2878302fd257cf73fbdd7f6",
+    "rgb128_sha256": "c4bf5b4b55c5a75abafd77de22c7790c7f0dfc2455b145d8b0ac3588d189e35c",
+    "dhash": [
+      17435819795900769186,
+      17435819795900769186,
+      17435819795900769186
+    ],
+    "source_group": "2dcc17e7a3104a57d32de1ed95a279c13698497211ab2c8fbfeb69ac2b43bb53",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/8008258043_5457dd254b_n.jpg",
+    "species": "daisy",
+    "flickr": "8008258043",
+    "raw_sha256": "eabfc783db63443ea8a5b0a19d1cd6e10ae451fbd64493631fe24cd9d82acd9d",
+    "rgb128_sha256": "12db0690a8d95c7a015179af968a54b466a4fcaf35b9da88104ff1df8f6072aa",
+    "dhash": [
+      6075034406598010531,
+      6075034406598010531,
+      6075034406598010531
+    ],
+    "source_group": "aa0b052278633c003902b58e25eef9b6b37ff12a92227d70011c6bd98d00d4ad",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/7410356270_9dff4d0e2e_n.jpg",
+    "species": "daisy",
+    "flickr": "7410356270",
+    "raw_sha256": "e5ec9ff9f1ef5e1bdbb5aa33327bacacc41028f638b40ffb870ea81a53f3aa64",
+    "rgb128_sha256": "2b584375273908442098a5312a42d24bd3061ecc610ea6bd8a65a6dab92662fa",
+    "dhash": [
+      17840997815878619862,
+      17264537063575196374,
+      17840997815878619862
+    ],
+    "source_group": "6d7933d81a33365b1a73703de4ddc89ad96f5223b6a2f37e8f921afd990b49ca",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/512177035_70afc925c8.jpg",
+    "species": "daisy",
+    "flickr": "512177035",
+    "raw_sha256": "ff9d417c4174803a991231bda5099ba97a249f81a3d9e138b5af69b3d7954a7f",
+    "rgb128_sha256": "72d040e5177a1f6eac88d1be328d3d671bee120d029999d54ffb2c8f0ab3cb72",
+    "dhash": [
+      17937537047376924316,
+      17937537047376924316,
+      17937537047376924316
+    ],
+    "source_group": "433b318c693c1af0358175e846d22ff774087488310d1f91727f1975e52e8ac2",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/5809489674_5659b3ae5d_n.jpg",
+    "species": "daisy",
+    "flickr": "5809489674",
+    "raw_sha256": "87454c88ed087fe4d8a61e4d24890cb3b21cb01b8b698eb9ee79dab530bd8f01",
+    "rgb128_sha256": "b4e4e8ae9540d5a2e563c44053d380404fe13d1be979b4329eb69b881ebd19d4",
+    "dhash": [
+      14689044854465370194,
+      14689044854465370194,
+      14689044854465370194
+    ],
+    "source_group": "9d37287dd1838f09cd2d1c1d2d5775e5a61b860831f402e17b1ea6483273e735",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/19178753159_a471bf4b6b.jpg",
+    "species": "daisy",
+    "flickr": "19178753159",
+    "raw_sha256": "c1f76d5b453a703f1ccaf39b0887b51c5fd5eab4bc1727d5bfbc70ecb4ed879c",
+    "rgb128_sha256": "de06fa368983baff79d69d3b96585b55994d76dfdeef21cc27b74a1385527b48",
+    "dhash": [
+      9187194189337361126,
+      9187194189337361126,
+      9187194189337361126
+    ],
+    "source_group": "db1f3cd89992bf1c2f514746c81d21751f9625f86a37329b6fe9f236864e08db",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/7790614422_4557928ab9_n.jpg",
+    "species": "daisy",
+    "flickr": "7790614422",
+    "raw_sha256": "922b7a6e5160d55f1dbfcf02b3532bb9d1034ca51cf1191d5a4d67c54d8295ed",
+    "rgb128_sha256": "cb29eefb1d7fe877973a5bc7d7dbf16518b327ecf39b90e2390b19bad2e6f5be",
+    "dhash": [
+      16206424006667858162,
+      16206424006667858162,
+      16206424006667858162
+    ],
+    "source_group": "5a09700719b16181d99ff6829dbe04e245c36be5c77660a5f8d60052d7472ccc",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/721595842_bacd80a6ac.jpg",
+    "species": "daisy",
+    "flickr": "721595842",
+    "raw_sha256": "c96bbd61d3c64159f11f0d11154702d562a781374e00679620f89e96c71a274b",
+    "rgb128_sha256": "653bfa4301c6f3c7396ef8edd00279ccf1415902bb11d339b4da3bdecffed60e",
+    "dhash": [
+      944060341563803589,
+      944060341563803589,
+      944060341563803589
+    ],
+    "source_group": "0c0067f77ae07c4ee81e4eba25e40fe899ce42b6a9de34e1ffd1bf59603ed57e",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/14307766919_fac3c37a6b_m.jpg",
+    "species": "daisy",
+    "flickr": "14307766919",
+    "raw_sha256": "60f0db0c175f8a97f9d8b8931cd24595e7d41e20412702f3c5a41f4b9dbbbc9c",
+    "rgb128_sha256": "a0d2f94f53856c3d131fb3c81faaff61ed9b11c401dee104862033a31b9f3721",
+    "dhash": [
+      17648702923946694921,
+      17648702923946694921,
+      17648702923946694921
+    ],
+    "source_group": "8f469cdc1bcee13ba88ce491d535b64a007e991b927b582c31d1eb5716f296ed",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/8696022686_1f8d62c5cb_m.jpg",
+    "species": "daisy",
+    "flickr": "8696022686",
+    "raw_sha256": "c5d7d03db8fcc2881db2aef66bcfda8e5d48cddf9e653dcd50ecdedfe3f41976",
+    "rgb128_sha256": "6a53c049bd39bce4a0dfd37441c2fbcedaf55bdae6090a0f6536d5e0b9be0ef0",
+    "dhash": [
+      12012424470852866714,
+      12012424470852866714,
+      12012424470852866714
+    ],
+    "source_group": "7b62505b2da973a5ab57fe539daa4dce316307c9f55904853e4897564b9e89f6",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/14088053307_1a13a0bf91_n.jpg",
+    "species": "daisy",
+    "flickr": "14088053307",
+    "raw_sha256": "80fed52c77b9cbd708ff16ea1c98247baba9e01bd3870bde75aef1b0087a4c20",
+    "rgb128_sha256": "e1763e3dbe1e00f4844e87522e4e62b61361a100ccdd75836ce4c9800dea2551",
+    "dhash": [
+      7665832754627753510,
+      7665832754627753766,
+      7665832754627753766
+    ],
+    "source_group": "3d4f9dc6da69c9748bc542cb101f9a0af261564d55fb05bafbd251fd29aec0ef",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/4540555191_3254dc4608_n.jpg",
+    "species": "daisy",
+    "flickr": "4540555191",
+    "raw_sha256": "4968373c6a1af733da73b82203f99d5d00b51e239cffb5b1a3c6e6db8f8622ed",
+    "rgb128_sha256": "f389b0a388ac6eed9bdbe616fbd38ab58eb6a155586bdd777165236bb42b14d3",
+    "dhash": [
+      13875044129132309732,
+      13875044129132309732,
+      13875044129132309732
+    ],
+    "source_group": "b6bf27ddc2db4f7ac767ebf9fd6233490f9364473a4a0b4ae9b0f23b467e70da",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/20685027271_0e7306e7c1_n.jpg",
+    "species": "daisy",
+    "flickr": "20685027271",
+    "raw_sha256": "6a36c28059d3fd40b2a11b4ad2ea74f12d5ffbf34d2c0785db4c1da64c207fd4",
+    "rgb128_sha256": "63c2a711577357d97689a9bf131507656ebc92bd683dd885b2926f1ded43ea36",
+    "dhash": [
+      14611619427749401497,
+      14611619427749401497,
+      14611619427749401497
+    ],
+    "source_group": "2bec43adc38e41e72bb6b2d1d4d627d4f9be7d4d6cc1344a77a8ebde5468e052",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/1265350143_6e2b276ec9.jpg",
+    "species": "daisy",
+    "flickr": "1265350143",
+    "raw_sha256": "99db300c8408e89e22ca48238033ab44e02b4d0aa3d85ff6dc6e5fb64e766923",
+    "rgb128_sha256": "06737cd8d61497901411f49fa3c0036a3d601741b8b7cd618de02569fd409c0f",
+    "dhash": [
+      4124750033894413476,
+      4124750033894413476,
+      4124750033894413476
+    ],
+    "source_group": "1b5d8e172fc42faf7f957dec8312b4cb6afa5c4c5f5a00d4d5b83994b33c0254",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/9321854387_5f77c926cb_n.jpg",
+    "species": "daisy",
+    "flickr": "9321854387",
+    "raw_sha256": "3bf7f0942d6b5947c277b3f2d14b6c7761af3dd31b29fc4f0adef584c1aa9401",
+    "rgb128_sha256": "7fe2d4146399b6cf16b22ed3121c8bc733da6ca6f8a868177f351a188124b9bf",
+    "dhash": [
+      14739478031400187958,
+      14739478031400253494,
+      14739478031400187958
+    ],
+    "source_group": "d804c3a1e85221b9ec4bb7145dadb5e9955ac8a3188f0ae53f74bc7da176111a",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/14272874304_47c0a46f5a.jpg",
+    "species": "daisy",
+    "flickr": "14272874304",
+    "raw_sha256": "c4cc012f6060abfc1b5c133fd2f0bfda99d6fe92699a74d0c8beea66836cb5aa",
+    "rgb128_sha256": "4441c3801cd6079681783a1a0b48e7c3de3499e352f64afb5d9735da56d9c38f",
+    "dhash": [
+      10636756694620837165,
+      10636756694620837165,
+      10636756694620837165
+    ],
+    "source_group": "c219dab2f25a8f51575ce95fee8678243118fbd5b8ac32b3e2afbf7937d602b0",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/154332674_453cea64f4.jpg",
+    "species": "daisy",
+    "flickr": "154332674",
+    "raw_sha256": "4201717b400e4ab9d6e6fc6591b05d1b5928240da4b781e594d3a144ae3f7140",
+    "rgb128_sha256": "eaeec48baf51796646e74b39665d6f04ec9da38a5a1a69bef43a3fd9db7d5c19",
+    "dhash": [
+      14069955584891880207,
+      14069955584891880207,
+      14069955584891880207
+    ],
+    "source_group": "d180a972a4121f20583c73db9e1d9416addedfca031bd921c78b4f05cbd69aef",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/9489270024_1b05f08492_m.jpg",
+    "species": "daisy",
+    "flickr": "9489270024",
+    "raw_sha256": "61fa2a2a13fa8dcc321e78be2ae282a063003ddde4d84c7c5ec56a22ce34a942",
+    "rgb128_sha256": "ba53e283c9ac964d4f662555141ddd7f0e065d8ef306090ca86dfb2979e35838",
+    "dhash": [
+      14477072656948606771,
+      14477072656948606771,
+      14474820857134921523
+    ],
+    "source_group": "95fa014941d42b2b0793f089fe08428ee89d81eb5e9ff195e3f32e759b641147",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/5714327423_50af0cffe9.jpg",
+    "species": "daisy",
+    "flickr": "5714327423",
+    "raw_sha256": "29c33e9c0936dd51b2f65570c933a7223898ea60b566f0553d159355ec68074e",
+    "rgb128_sha256": "a70238fff288b1d3d43457b810aa0f77ef9c65dec0221e3e0cc917ec892e9a97",
+    "dhash": [
+      5610597406426720887,
+      5610597406426720887,
+      5610597406426720887
+    ],
+    "source_group": "80b2d56a8c863a359a0c7d44051d963ca22ac0fdb80c2eb9345b5df085ca2af9",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/2713919471_301fcc941f.jpg",
+    "species": "daisy",
+    "flickr": "2713919471",
+    "raw_sha256": "877083324593eec9ec9b4d07f401ffbe4537e2473ba4d0f683f8e79404e9c188",
+    "rgb128_sha256": "89f29ee7319dd8626a01e01fa471ce3d7ae300edc2486267fa69eb266f007f0f",
+    "dhash": [
+      14097289601507157044,
+      14097289601507157044,
+      14097289601507157044
+    ],
+    "source_group": "6064adda2200c8355660652fb8ec23c77fea357ff1551ad1bb80c5add8316419",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/102841525_bd6628ae3c.jpg",
+    "species": "daisy",
+    "flickr": "102841525",
+    "raw_sha256": "1adc5dbb8ba26a8d3d915ef8dc285241eb4d6e3e31cb2bbdcd04fc655f879c59",
+    "rgb128_sha256": "18df5149d931bab98b3f13a0630e1cb165f2bd08c3cbbab89fe263370da8bf63",
+    "dhash": [
+      11712330591225639762,
+      11712330591225639762,
+      11712330591225639762
+    ],
+    "source_group": "cab6d0cbc47014708db727bf9274517277d7d201a704f6004c39e466009ec0dc",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/daisy/813445367_187ecf080a_n.jpg",
+    "species": "daisy",
+    "flickr": "813445367",
+    "raw_sha256": "4d434e2624dcae37bb184fe84128099011201cb8458bcd2d6914bbc2a932c685",
+    "rgb128_sha256": "130d47ef42cc28675901432d7c2e8b07a4dcb6d2f7d394ff435f5ce1e2a06c3c",
+    "dhash": [
+      17348077767755102448,
+      17348077767755102448,
+      17348077767755102448
+    ],
+    "source_group": "09aa50b98ea2fc01b8797d7fd072adfd2add91105c0b2d6bf1ccd6cdfdc19c94",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/14439618952_470224b89b_n.jpg",
+    "species": "dandelion",
+    "flickr": "14439618952",
+    "raw_sha256": "7616a83492c09b080404256d9cc122e01ea3534f4ca3c82f5ba1eaba2d8486dd",
+    "rgb128_sha256": "125ac1d5f948232f7f5e9676d5aa5063a805739537fe3ec6d697ea4ba7e51e3c",
+    "dhash": [
+      4216741949523027664,
+      1910898940309333712,
+      1910898940309333712
+    ],
+    "source_group": "72f6c63e7bfecee96fa2ade681d6eb63990ce85d83ebefa558ef5589e9c41019",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/5760890854_c3e009bc8a_n.jpg",
+    "species": "dandelion",
+    "flickr": "5760890854",
+    "raw_sha256": "d3eb55db28f36eaf968a97bfa481176c2f61dbc20b88c3f217bf6d47980dac65",
+    "rgb128_sha256": "956addcfad39f35465d7d0f6eb86ff7b5a267e76c7fd78461243cd2a6b046640",
+    "dhash": [
+      3922881980256150422,
+      3922881980256150422,
+      3922881980256150422
+    ],
+    "source_group": "846c0fd3e9294c4af73527acef153d4fbc4dadb0a0fecc12571ef552b664bc6b",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/4275776457_d04b597cfa_n.jpg",
+    "species": "dandelion",
+    "flickr": "4275776457",
+    "raw_sha256": "1d2dbcbff18ada99383f04858894e0c94f1cdcc68e68c1d01fc466e98b2d2c1f",
+    "rgb128_sha256": "0615880c57cd73e189766f9a11f8de64092ade156eb4f18924433c5986f3554f",
+    "dhash": [
+      4069249536960295130,
+      4066997737146609882,
+      4066997737146609882
+    ],
+    "source_group": "cff138ee0dddc34181d8681998570f0f9fb39accb5050a122fffbfaf8d922a06",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/5110103388_78dc02558e_n.jpg",
+    "species": "dandelion",
+    "flickr": "5110103388",
+    "raw_sha256": "e18b8824f78620b3fde8bd824f73799bbac1168bef7e520dfc1679abcb68a7d1",
+    "rgb128_sha256": "51483d187362f68ed8848a44bf362f5cf2fb9f6aa60d67a2cb3c797090067b41",
+    "dhash": [
+      17940225900791919860,
+      17940225900791919868,
+      17940217104698897660
+    ],
+    "source_group": "4c7568882368895303cbc0f1def9ffa904641014d37e960b03f040e82bcb2bab",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/80846315_d997645bea_n.jpg",
+    "species": "dandelion",
+    "flickr": "80846315",
+    "raw_sha256": "9436a5adb5e137cc18e106f5630ba0545c630b759738cc4964bdcd395035ff2e",
+    "rgb128_sha256": "d0cd44d6c0fb79696d4083d4f7bcfdeaa8db4c73f0496a09c209b5383e646fd4",
+    "dhash": [
+      16312336462618927064,
+      16312336466913894360,
+      16312336466913894360
+    ],
+    "source_group": "8dd2180eb899f30b0371e6da8abf7612e459db562969f5428cf6b922967a35ae",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/14396023703_11c5dd35a9.jpg",
+    "species": "dandelion",
+    "flickr": "14396023703",
+    "raw_sha256": "3b22578b089eddd3f83785dfcae3839460ff881bffd3812938adbf3a81fb05a3",
+    "rgb128_sha256": "5ff38ef50791df4a9b889255b584cd549c3c88d831361261ea24b3ba5e039c9b",
+    "dhash": [
+      10239827987818808064,
+      10239827987818808064,
+      10239827987818808064
+    ],
+    "source_group": "12f57d60f8b628b3d17db0425c83ec30e745ba4716cb8c55d4982bd174f7f572",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/17276354745_2e312a72b5_n.jpg",
+    "species": "dandelion",
+    "flickr": "17276354745",
+    "raw_sha256": "7a7db0155bb422ec688f07f93e05d8e5c751eb9cdcbb59937425e4473b00d7f9",
+    "rgb128_sha256": "822320322420847bfefe805b2b8ca2a55cb4e2fbbc2ffd71e6d536e29acf3e18",
+    "dhash": [
+      17941469877888086264,
+      17941469878022303992,
+      17941469877888086264
+    ],
+    "source_group": "53879eef2a54f01963d2c96a91b6972f71282e45eab22973210994ddc0b0b10f",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/138132145_782763b84f_m.jpg",
+    "species": "dandelion",
+    "flickr": "138132145",
+    "raw_sha256": "0aec62fb89c88bb0ec957753f16e871a65d33c7623c52c7b3a5fa90811d226c5",
+    "rgb128_sha256": "49711f93e1137c5039809de5d81e4f93c78a9f8a197820c8a42e8dc66febf7a7",
+    "dhash": [
+      17076097107874952944,
+      17076097107874985712,
+      17076097107874952944
+    ],
+    "source_group": "3ead012e8591019c40031915f7d97d78c551957e5caca097c7c86313e0276616",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/425800274_27dba84fac_n.jpg",
+    "species": "dandelion",
+    "flickr": "425800274",
+    "raw_sha256": "d069a63b2bb94d593dd642af5f95e9df33a6ddc4b2dd8ca85426255683d4e2a0",
+    "rgb128_sha256": "b632ef6d52f5f5e2ed9996884d11996152395e360f63bee2c5a6621873bc1709",
+    "dhash": [
+      16195156329819847736,
+      16195156329819847736,
+      17348077834426694712
+    ],
+    "source_group": "43906dfb8da736943d2b0b38b387bd03f9bbfe4fae63f0ee28b9d59277376fc6",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/570127230_ce409f90f8_n.jpg",
+    "species": "dandelion",
+    "flickr": "570127230",
+    "raw_sha256": "8c057dcf90015ed6eec7925e16d3d8abd8417c7b5e671ccc031a21bde34ec8ea",
+    "rgb128_sha256": "cd6840992254ec3bdc0bbe467a89b14690568bb2155e4cbd1fcdbc2a8a0b170f",
+    "dhash": [
+      8133774219126661962,
+      8133774219126661962,
+      8133774219126661962
+    ],
+    "source_group": "10753f75143a53b1fc5528af04b04313903cbbc0df0981d65a4504c604dcdb01",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/1353279846_7e6b87606d.jpg",
+    "species": "dandelion",
+    "flickr": "1353279846",
+    "raw_sha256": "04bbe33cfc142e0dc99c667dec53b070cb448deb4b276f30b55111d639bde232",
+    "rgb128_sha256": "84334886ae494feb21058d5eebd0539c89da277b704867d8bda13534bef9c180",
+    "dhash": [
+      12205848810179616796,
+      16817534828607004700,
+      16817534828607004700
+    ],
+    "source_group": "4ceb58d60c9e3d94ee25c1cbfe7b2df325e6cd54f40473de1b884cee1fb4ad7b",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/7355522_b66e5d3078_m.jpg",
+    "species": "dandelion",
+    "flickr": "7355522",
+    "raw_sha256": "a83198cb3d7aed61b80667f5b3ce910d97ef7307585269af3658d1a20b070a34",
+    "rgb128_sha256": "440439d12cad9e831a8a8290e245b2117e1ec3bc2b95218ad0480d843c370391",
+    "dhash": [
+      17353664705366760568,
+      17353664705366760568,
+      17353664705366760568
+    ],
+    "source_group": "ae098c9f7baf89bc159af7c2cf0d5eae055f3ac646a01481cdf2bdf8620ecebb",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/4523239455_9c31a06aaf_n.jpg",
+    "species": "dandelion",
+    "flickr": "4523239455",
+    "raw_sha256": "88e0603b15813e84591cea7203fe1c942cb3ac86f0c4822e4edb9fe2ee5028e2",
+    "rgb128_sha256": "21a0291fc52e02d3ff719ef2548d67ec875e16904970aa3e83e753b6b59d891b",
+    "dhash": [
+      10276823604735610312,
+      10276823596145675720,
+      10276823604735610312
+    ],
+    "source_group": "566302513d78c01a92deceb67166707910e548e7f7cd02fa9e731a39befb19b2",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/578938011_34918b1468.jpg",
+    "species": "dandelion",
+    "flickr": "578938011",
+    "raw_sha256": "7ddf2022a5d799ba4cad3f7bc5c45439dff0419cd7087592171a992291d2c623",
+    "rgb128_sha256": "152e6ccb65685e6ac8ccdec7adbd9fab9860a3bb8ce1629664debda43713eb79",
+    "dhash": [
+      9524106480805175870,
+      9524106480805175870,
+      9524106480805175870
+    ],
+    "source_group": "b3492837f141cf13bd56ea8a35cfa0eb7caf4936338e054a4f0c78f58e53519c",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/14805304536_c321a7b061_n.jpg",
+    "species": "dandelion",
+    "flickr": "14805304536",
+    "raw_sha256": "6c36205495d52ab1a1984b8ff18e6af5b1265382efa732317ba38018ea7f5925",
+    "rgb128_sha256": "67d4f71f00fc9905824cdee98d638b84d342902457cc22bb530d2afb9bd998cc",
+    "dhash": [
+      13894984121008417012,
+      13894984121008417012,
+      13894984125303384308
+    ],
+    "source_group": "cd4e49c35d6b1dd579892d22371d1d2542fda60bdbd3ec9f18251290931894f2",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/14884028290_a1344eb446.jpg",
+    "species": "dandelion",
+    "flickr": "14884028290",
+    "raw_sha256": "96e9b234b32688111b0bb51203183d870c637c64ed44ab2b21e442e4239f96a4",
+    "rgb128_sha256": "cf6cc10891cd773b1f558c4b1d4779d47b74e5826a4387188caf942e00b05b39",
+    "dhash": [
+      17361641515548600054,
+      17361641515548600050,
+      17361641515548600050
+    ],
+    "source_group": "d53c4a845f9feb516664f3e522ed2d9679366689aa05313cdb893f3562bab64e",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/9188647508_3b56e62f69.jpg",
+    "species": "dandelion",
+    "flickr": "9188647508",
+    "raw_sha256": "ec9bb931909df1aecea9c202de60c58669da6016526a4b8ded91a8cf26e3257e",
+    "rgb128_sha256": "ba6f27800121c4a67aeb4913c0df65a7fccf764c4d1e5eeb46fcb67e1bf158a5",
+    "dhash": [
+      7456241915904716915,
+      7456241915904716915,
+      7456241915904716915
+    ],
+    "source_group": "299f6fc6310317e5f9ad58b4096e8fb87b4eb80b321e29cea7b816fda19149d5",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/4575406391_7a62c5f90f_n.jpg",
+    "species": "dandelion",
+    "flickr": "4575406391",
+    "raw_sha256": "ab57f66bfc88ec3cf49cf350d738603eb65bb0e2f7745adf53df971fc2a714c2",
+    "rgb128_sha256": "d6c69e350343c6d4c21c8dcdd511845fda8b5d5020429f6a4c5406ea6f75f21d",
+    "dhash": [
+      728232059945834202,
+      728196875573745370,
+      728232059945834202
+    ],
+    "source_group": "ad249b11a7e971f43ed4d9fd261629b7a52df7f9cc61e0be0dd25249a3fa2c79",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/14886860069_b84665a073.jpg",
+    "species": "dandelion",
+    "flickr": "14886860069",
+    "raw_sha256": "b58ca1ab4087604b164f95857645ec8b6801fb612272ae728e9e4f9520440991",
+    "rgb128_sha256": "c903989f4b07f02684c49725452fcb8232089a72e21a6cf033c1176e2f5f416e",
+    "dhash": [
+      17309633701434267843,
+      17309633701434267843,
+      17309633701434267843
+    ],
+    "source_group": "8884ee630efb5a716800e933893aefade97b25b26dd67c773dffba22dc78921f",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/16159487_3a6615a565_n.jpg",
+    "species": "dandelion",
+    "flickr": "16159487",
+    "raw_sha256": "6e17a29675c48258ebbd7b1bebbfc5f41567e3c54ad3339ea1a685dfde2faa88",
+    "rgb128_sha256": "a1d58c07356feb41c330160ad68008a3147d172db0e9883a16ef994bc18084c8",
+    "dhash": [
+      9371583738446412014,
+      9371583738446412014,
+      9371583738446412014
+    ],
+    "source_group": "788e994cb522da165e7539aafeb840a29c5c041136b9d1c24757259e49e745bb",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/2608937632_cfd93bc7cd.jpg",
+    "species": "dandelion",
+    "flickr": "2608937632",
+    "raw_sha256": "9613d6b47547f99500dd58f52bdb919bca151864e6ccaf02bb7010a4e5a7510a",
+    "rgb128_sha256": "8496bb20a59969b5f66f03b76c3979ee3de7443014ae680e8b13333569c22511",
+    "dhash": [
+      8138146369092444529,
+      8138146369092444529,
+      8138427844069155185
+    ],
+    "source_group": "f11bfe94164c0067fb9296046aeed5248805ee491832ecd53d4e877bbdb9b446",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/5715788902_9dd2b4ef1d.jpg",
+    "species": "dandelion",
+    "flickr": "5715788902",
+    "raw_sha256": "0d8ab8f835391fc36b41447245aa967c05395e0a4d00447bd06b17a4452976fb",
+    "rgb128_sha256": "bc8eac8c725875ba5fac232ba111c1cbf82d624fd6faeae6879a5095b56c711c",
+    "dhash": [
+      72559355836607433,
+      72559355836607433,
+      72559355836607433
+    ],
+    "source_group": "f6e13a5f0bcf0b01bd79ec58082cdef9503fbff10cdc426a8592f0e3384aa616",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/16766166609_ccb8344c9f_m.jpg",
+    "species": "dandelion",
+    "flickr": "16766166609",
+    "raw_sha256": "daa97e84d1e8818f3df299f84f5ebfb3c86a0f9b10500e89eb57293a5f03e173",
+    "rgb128_sha256": "8a19855f740ec55dce5f28ed55ddccf37ea215f4147dbd0c8db9aa7ecd962fd1",
+    "dhash": [
+      16655216542145900592,
+      16655216542145900592,
+      16655216542145900592
+    ],
+    "source_group": "8c41a86a3ce76fdee9a3abe4aedbbfffcf1482555bc88554e4f300397169c83b",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/5705695593_d79286ac0d.jpg",
+    "species": "dandelion",
+    "flickr": "5705695593",
+    "raw_sha256": "20161ffc57facc2c2a358eaee1e0313e591533d32b90068696974b94938a777e",
+    "rgb128_sha256": "b5c8e92fe2537e449daa36045f95bec661caf57e68af005a48849c6d9298c047",
+    "dhash": [
+      1705462555643526,
+      1705462555643526,
+      1705462555643526
+    ],
+    "source_group": "6d97fa391152e5ba4a1c9a015b2329989159905bdf20a5e99b445fdf447c0f67",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/14076873230_d0bd53b220.jpg",
+    "species": "dandelion",
+    "flickr": "14076873230",
+    "raw_sha256": "a6abf3f646ed894442cd131342acf9f07511d54bbcc3b90608b369f1302cf768",
+    "rgb128_sha256": "2d1172ddbabf74ae30ef8fc2b9c352b9361f5ffe255d06dd9d3571995cfa9f78",
+    "dhash": [
+      16206339865864765118,
+      16206339865864765118,
+      16206339865864765118
+    ],
+    "source_group": "218c07e6dcdb030814372d38c1e980029a85590ac2856f6e17251ecdf960fa3e",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/17020815734_81e8db8008_m.jpg",
+    "species": "dandelion",
+    "flickr": "17020815734",
+    "raw_sha256": "0f3773c001305096512f6d0deba05cf1e05e63185502b8bfbc4db64cd32353ca",
+    "rgb128_sha256": "854804462e2043240151bd404c2bacf77bc96752eeffc217ee1de102d55585f8",
+    "dhash": [
+      2749060751585741840,
+      2749060751585741840,
+      2749060751585741840
+    ],
+    "source_group": "c5417fc71a1773654f4ecd00c24bd526c9fad8abb226dee32d44d52d70efd14d",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/8756906129_b05a1b26f2.jpg",
+    "species": "dandelion",
+    "flickr": "8756906129",
+    "raw_sha256": "c01199903fc37a004712d4d9c06332f424a64df784606de5cefe36d7d00d3818",
+    "rgb128_sha256": "cb3724776e24bcfb38fe8097c58f78d28e47b2043c0392747de49e26016d3588",
+    "dhash": [
+      17435956883498629208,
+      17435956883498629208,
+      17435956883498629208
+    ],
+    "source_group": "736311aa80ba77dc672f9b57df4edc1a5809378d1239b23cc491b65f66215ddf",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/8267315764_129f2e1d77_m.jpg",
+    "species": "dandelion",
+    "flickr": "8267315764",
+    "raw_sha256": "7d0e772d8cf13c2e9d5bb5ff1d15556d078e83953b664032bb1d869090cbae38",
+    "rgb128_sha256": "ccce52b92de8f747d99908a3e7f645adc41285f8cc610aaeef2151010d2aef25",
+    "dhash": [
+      17271075591199406399,
+      14965232581985712447,
+      17271075591199406399
+    ],
+    "source_group": "fb7d11a3ebe2285da99ad4c9cbe4d915677f6ce33b17fad645aacafd862a835c",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/4847150510_7a5db086fa.jpg",
+    "species": "dandelion",
+    "flickr": "4847150510",
+    "raw_sha256": "32eda5ba0005b31320b1bc87b74bce0b366fbe27d15f38be86b5179535393891",
+    "rgb128_sha256": "b722006863c741f2011ab392489700d2ee048d48eacdf8084d4d416c7fdf5a8b",
+    "dhash": [
+      14174161592515752176,
+      14176413392463655152,
+      14176413392463655152
+    ],
+    "source_group": "8060177b797cf270b56c800c6715b2b3d8727af1d94f49c6bcb9853605eafbed",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/9029297232_de50698e2f_n.jpg",
+    "species": "dandelion",
+    "flickr": "9029297232",
+    "raw_sha256": "cebfa69a8006e36ceceece178400e693f3bddd817183d431c851cbca94edf788",
+    "rgb128_sha256": "da827939e01c7d62d028301ecaff4d57ab1629acaed0243bbc7b667d9361ecab",
+    "dhash": [
+      11455170414618669201,
+      11455170414618669201,
+      11455170414618669201
+    ],
+    "source_group": "569bf40f71ced99562a4a86581aad7bcaf9e58e02b005386b9ec765afde5920a",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/2494436687_775402e0aa.jpg",
+    "species": "dandelion",
+    "flickr": "2494436687",
+    "raw_sha256": "26606684d421617fa1c26ff0c2cee409d71c50e36290bb9ed5456936a1243842",
+    "rgb128_sha256": "085e84af8c1855d2cc1bd7261432fcb551d7a0c21bc185c1bc5326c1778c7413",
+    "dhash": [
+      16208705506234072316,
+      16204201889426832636,
+      16208705489054203132
+    ],
+    "source_group": "57c82c50728abf3ecdc0a16098f3be23f0e7434d9673eb64e13014a301c9f24c",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/2395009660_295c8ffd67_m.jpg",
+    "species": "dandelion",
+    "flickr": "2395009660",
+    "raw_sha256": "4a3206a85dd97b32cdf582bedb75a6dd901a3ad4302f01e36f9c6f2dc4e473c2",
+    "rgb128_sha256": "399a7d12222268023c49bab7bd3f90b565f296dbcd89f8ccfca56834e04483b2",
+    "dhash": [
+      2333253288683832075,
+      2333253563561739011,
+      2333253563561739019
+    ],
+    "source_group": "dba7c1299074425a359eb5993d906c69a5db19382cb91819e87e24b24487ac9a",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/19617643201_9922eec796.jpg",
+    "species": "dandelion",
+    "flickr": "19617643201",
+    "raw_sha256": "a919cc423105836be1ccb56bea988820b21757bbea4238855cc04d4cdefca1e2",
+    "rgb128_sha256": "f55167f1d0db15c81b2782740b3da5cabea92e9425705ed01a234fae706fe7b4",
+    "dhash": [
+      93464040929353098,
+      93464040929353098,
+      93464040929353098
+    ],
+    "source_group": "8ea15e5a4714ab673c2d143ccec8ed8447b1dec6fbddf51ea918bf800019b1d4",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/19622465055_2a62ebd504_m.jpg",
+    "species": "dandelion",
+    "flickr": "19622465055",
+    "raw_sha256": "a393232bd8e67d3b84c7bcc9c2adb57a17fcf9a954e0e321379a20b06003b551",
+    "rgb128_sha256": "d6431ad7f9aeca8519dc984a35a5cf024a4156eaca09c8cd03d798ea520132c8",
+    "dhash": [
+      17288159895170539381,
+      17288159895170539381,
+      17288159895170539381
+    ],
+    "source_group": "57a0980e616881e5c8473a636f9c7fc9e3a8847fd704d13aeeeb7a0afe951131",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/7280227122_7ea2bef7f4_n.jpg",
+    "species": "dandelion",
+    "flickr": "7280227122",
+    "raw_sha256": "cda51d2ddbbc4c934ed40f66ab1b5e0a9bf72ace5c774e05a9debb842a25e5e0",
+    "rgb128_sha256": "8998b4d72392d5125b3f88d67e94a211ca7a34cbce83ddce27b1eae697db5405",
+    "dhash": [
+      16420374826561075322,
+      16420374826561075322,
+      16420374826561108090
+    ],
+    "source_group": "d5a0595dee74f9c11b61cf2f97f6ecfaf8518f7eddd8003adde874d7424e359e",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/3461986955_29a1abc621.jpg",
+    "species": "dandelion",
+    "flickr": "3461986955",
+    "raw_sha256": "4387ed4656bf23b50c767f7f0e05bc77533571d8bdca4f57dfd8e71e43970479",
+    "rgb128_sha256": "f255ea7089c045d43fb40bc764e456f84f1dbce14508a5bed03b321bee066b2a",
+    "dhash": [
+      16567865449578029731,
+      16567865449578029731,
+      16567865449578029731
+    ],
+    "source_group": "33a76cf684f41b84f12c127b21162347e53752befff6c5111485b6048d5ff465",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/458011386_ec89115a19.jpg",
+    "species": "dandelion",
+    "flickr": "458011386",
+    "raw_sha256": "cc9b624a7a3fb7df2da9eb6cb99754241e093f1376d05af943cb9cbcbccf6c1f",
+    "rgb128_sha256": "752b165f5253b19f68a4f85723b9c51c9e80dd2d26e6f8102cdde9bb413e2fac",
+    "dhash": [
+      16397765435158837549,
+      16397765435158837549,
+      16397765435158837549
+    ],
+    "source_group": "8b1198369c1fd6f27172ee4f702cc3df7a54be8c2940038046176b98d2de2bf2",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/13887031789_97437f246b.jpg",
+    "species": "dandelion",
+    "flickr": "13887031789",
+    "raw_sha256": "cd452711f3873b6562716e8f4a7056365d393faca99bd4c4795ee6ddc0be96b7",
+    "rgb128_sha256": "8e2b7ae878899639c256ae3abd75d5af0d5e9049d1dddefb3ee2acfc3a69e7cc",
+    "dhash": [
+      3609186379374060642,
+      3609186379374060642,
+      3609186379374060642
+    ],
+    "source_group": "adb5dd256f457481137aac3538407c167902127f21bd760d57b08035d12c9f06",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/483097906_2c35054346.jpg",
+    "species": "dandelion",
+    "flickr": "483097906",
+    "raw_sha256": "fa76ee3f234409485f3b9593fdb4cf499733e6146f29e30421b28f6cf482ece6",
+    "rgb128_sha256": "219134f7f6b7bc638ebc961daede645c02ddcbceeee664a4871964ea9ab8d87c",
+    "dhash": [
+      16780573429934770288,
+      16780573429934770288,
+      16780573429934770288
+    ],
+    "source_group": "ebef3a1fc3799b20046d491242a5e2682b94b6627df7f18b0bf8e795c06857c8",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/dandelion/16656127943_2f70926b6c.jpg",
+    "species": "dandelion",
+    "flickr": "16656127943",
+    "raw_sha256": "8bf37901cccf7140ca70b07ba3c4543cb21d703b4210127da7f7519cb8c5d21d",
+    "rgb128_sha256": "27cd325b93c8b6f62a2654c34dfaa1897166e9c8556779b353dbaddb2cf7fe0b",
+    "dhash": [
+      4500067340630994699,
+      4500067340630994699,
+      4500067340630994699
+    ],
+    "source_group": "f870e4a337c91ba57844d7090bb3af14f2aa81adee6f3e56fba34e4d6ad66dc5",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/4694341873_65fe187a4e_n.jpg",
+    "species": "roses",
+    "flickr": "4694341873",
+    "raw_sha256": "b783a78cc539c1d68198e647f2614c586f9861f73e510b189e7b47be431e59f4",
+    "rgb128_sha256": "b1a002b0e91885161d27d4ea0deaf2758a253cd6dda1fee8d64cf3e54a772045",
+    "dhash": [
+      5543056962447481988,
+      5543056964594965636,
+      5543056962447481988
+    ],
+    "source_group": "3c03ae043b66318c71042080fecb5a6801d9f37eddc532ad27dd650b7a7cc251",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/15949087094_a8f565295c_m.jpg",
+    "species": "roses",
+    "flickr": "15949087094",
+    "raw_sha256": "e5c24e709de0e29408e85fe3920a83985b87e5c8eb62789863d2eeb460e1993c",
+    "rgb128_sha256": "ede0f455a98a9bb704f658e50ea29ba09ccec47154a1f3dba820f1c894600d5b",
+    "dhash": [
+      6853144955840304903,
+      6853149628764722951,
+      6853149353886816007
+    ],
+    "source_group": "13c638a86f1a9d4bf3d17940f891e535111ee097fec2bdfbb838e5f4c8f7e8ec",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/269037241_07fceff56a_m.jpg",
+    "species": "roses",
+    "flickr": "269037241",
+    "raw_sha256": "70d89c895cb2d5b5caf4102efd8bc1fd4530b64b759204db6ae7a6526356318e",
+    "rgb128_sha256": "e8cbfad81547de1c45fe61a96403efb311e4c7c3422aae7ad36a97e0f78bfba2",
+    "dhash": [
+      1661581005983787321,
+      1661581005983787321,
+      1661581005983787321
+    ],
+    "source_group": "d732ee4e7ce42d393dc35b136db4333b6d447a2db2928011d47075957e24cda1",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/8524505682_bda885af3a_n.jpg",
+    "species": "roses",
+    "flickr": "8524505682",
+    "raw_sha256": "ca8c8e8557055daf677ceb6862488a2f9ac8952ca5b50a6e3303bf211f4f4528",
+    "rgb128_sha256": "bd0e0ed673024a1d6a2e9a1de65763dd795c1ecbe33419448c18fb3c1466f7f5",
+    "dhash": [
+      3951549452455692,
+      3951549989326604,
+      3951549452455692
+    ],
+    "source_group": "bfd2cecda7ccacda8f94a27b74599793f19f94f43e3ce7da4b202092353a739b",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/12562723334_a2e0a9e3c8_n.jpg",
+    "species": "roses",
+    "flickr": "12562723334",
+    "raw_sha256": "ef1b87b185dd415a85fc10b9c2a2873e499e58d33846326f1f5554a9ef79af1f",
+    "rgb128_sha256": "a0261ac72622b10f8fb54a253798735e084d28d12758a7f3070a18c1451191c2",
+    "dhash": [
+      16093401334188429126,
+      16093401334188429126,
+      16093401334188429126
+    ],
+    "source_group": "e4ac51c4b957cd39a20953606c87c755614c5666d2f5cfd327ec0b86bd831abe",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/1813435848_7852708394_n.jpg",
+    "species": "roses",
+    "flickr": "1813435848",
+    "raw_sha256": "23d9eb09e73990db95c6eefab99f7e9b09201879eea078040874dad3c1a3173c",
+    "rgb128_sha256": "1e5f78532f556e950afea18ba71aa0f78c18a8de3506c78e4a86c7ebcf3e46b1",
+    "dhash": [
+      14321889962458670650,
+      14321889962458670650,
+      14321889962458670650
+    ],
+    "source_group": "a1171a97a67fc49014f52b29bc380c89a4d86c71b7ef2252fff8836159498b11",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/16100313047_c2e23cbb3d_n.jpg",
+    "species": "roses",
+    "flickr": "16100313047",
+    "raw_sha256": "1c8f09762ce4772214b7fcb538674e7a293abe3fa0b7f8921e1c8b1cbf595ee8",
+    "rgb128_sha256": "a64a8362dee958e76651f1dd516df023664ddd26bd2d5caa25b49ffcb7f8d90f",
+    "dhash": [
+      4593279865845310434,
+      4593279865845310434,
+      4593279865845310434
+    ],
+    "source_group": "b56cd22fb86ff5036c93b6dacfcdd7e1cfb0dd9521bd48ac4074a0a56250a62f",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/16155980245_6ab8d7b888.jpg",
+    "species": "roses",
+    "flickr": "16155980245",
+    "raw_sha256": "f666e59adff583e22768f2bde5f317c43faaf074e463bc8db22db256cdca4278",
+    "rgb128_sha256": "0d7a691caacaeb4bd12c274152d6dd4b9b924e4dac445f74be9f7497f7c2b94a",
+    "dhash": [
+      16254870559061991650,
+      16254870559061991650,
+      16254870833939898530
+    ],
+    "source_group": "8ee4281612f5e6b37241544be7843f458a7fa810cae9ae2d8f67b22b22d5e463",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/4495885281_fe2a3b671d.jpg",
+    "species": "roses",
+    "flickr": "4495885281",
+    "raw_sha256": "86779f4aaa99037923e78924ac15f62d1dc2e2ac90501d360239ec43d9151c38",
+    "rgb128_sha256": "0b84ddb2cd093915d78075ed84cc39b56f5b25a6b231b8e9aed0aac1712c007a",
+    "dhash": [
+      7414315804217883708,
+      16637687841072659516,
+      7414315804217883708
+    ],
+    "source_group": "6c1d8523ea218eb1b8fee02927b3e79a46bb297b01463de170f5bdbdd351bd49",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/172311368_49412f881b.jpg",
+    "species": "roses",
+    "flickr": "172311368",
+    "raw_sha256": "483f0fa4f486f14a8fd1c4d4c3a7b3c10fcb7b9789bddafc97daf78d8a8ee369",
+    "rgb128_sha256": "e8edb657a473554a81642a08315dd41f2e053423110b596830904526672a4717",
+    "dhash": [
+      6449627305742471827,
+      6449627305742471827,
+      6449627305742471827
+    ],
+    "source_group": "15e71d77786634554bb01e25d18aecc42304b4035ee58ebf1a157b16325e4fd2",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/14001990976_bd2da42dbc.jpg",
+    "species": "roses",
+    "flickr": "14001990976",
+    "raw_sha256": "a8bdad72dc86e55719f73fd43f7e2c1ad82bc61cde26277c2b7bb756b95aba81",
+    "rgb128_sha256": "4fc08d86f559631b71b2d3dcb65109052f97d0c7eb042ce226ca0e85b0b86cfa",
+    "dhash": [
+      3969401997733180566,
+      3969401997733180566,
+      3969401997716403350
+    ],
+    "source_group": "1bf2eb71bbfe1df04dcb0f977fee4393cb536d9a6eb0683a2bd93769fe905b48",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/7285188160_49d84b95a3_m.jpg",
+    "species": "roses",
+    "flickr": "7285188160",
+    "raw_sha256": "4f4292b79e2c94ccd6420f553ff89ffeb7e271a6cbb55af8ccaf720b16dab6c4",
+    "rgb128_sha256": "ff4959194fefad9d4863e592e14abe8d6bb3cf278c720078672274ac659afd9a",
+    "dhash": [
+      14105625954076839626,
+      14105625954076839626,
+      14105625954076839626
+    ],
+    "source_group": "f377e1f99d3f8f2e7f3a33db7f3e064b6ba156b3ee982493cd1c479f89d851fc",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/3663244576_97f595cf4a.jpg",
+    "species": "roses",
+    "flickr": "3663244576",
+    "raw_sha256": "36d30a87ad0dc41484b6299ab8775d98cc710836f4c1993c899341d022d6c233",
+    "rgb128_sha256": "7a46eb12ace172a7cd0baacbcdf5c58bb4fa315fc9fec0b118ed59d35d9e37b7",
+    "dhash": [
+      13953567573087840113,
+      13953567573087840113,
+      13953567573087840113
+    ],
+    "source_group": "cde4181f2dfc9e9d0c8f810e536a6732254b280eacfa237de182f52d54ba0e18",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/19153732586_9de58c8f53_n.jpg",
+    "species": "roses",
+    "flickr": "19153732586",
+    "raw_sha256": "0a98557d02f6d92115b98d354e82f73c442c67808c75fd1f0a190d3ba9599e70",
+    "rgb128_sha256": "34e55a218a561178c54bc93f486a297874d9a978652006f65b324cad781568be",
+    "dhash": [
+      10604335661339720025,
+      10604335661339720025,
+      10604335661339720025
+    ],
+    "source_group": "3b27ecf93698374b326c0b03e609c9032e3f62c0f0bd7ec4dd75f3d30c2f2334",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/15802657001_40fe77c030_m.jpg",
+    "species": "roses",
+    "flickr": "15802657001",
+    "raw_sha256": "cd714a96cbeac130e694bb48460287f923bd6a77609bc7d8971c385a3fd58274",
+    "rgb128_sha256": "7af199fd38160983d80ff879f0151d320dbd81b15036abaa5a14cc8f88801882",
+    "dhash": [
+      8310004847019456817,
+      8310004847019456817,
+      8310004847019456817
+    ],
+    "source_group": "917fa82682995b683223f74184e6c59aa42cf9f486103d7ac726c42874ed8182",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/2535495431_e6f950443c.jpg",
+    "species": "roses",
+    "flickr": "2535495431",
+    "raw_sha256": "db6f802df87f801e572e4dfc889487b1dfe7a704d2627d3ee022d8e33bb97abb",
+    "rgb128_sha256": "bfcb09a7322c67cebcfdda9abc85ef9370effc79511de1da80ff7f09952c3f51",
+    "dhash": [
+      11280788413334572144,
+      11280788413334572144,
+      11280788413334572144
+    ],
+    "source_group": "0beac91e9a548fc4e94784d614f12662ae4adef143fa7345829191ab6e563c7b",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/2408236801_f43c6bcff2.jpg",
+    "species": "roses",
+    "flickr": "2408236801",
+    "raw_sha256": "d4c9826ed5bf6d6d58b0f496efc67e29dfbdc1852b6be06d5e059b4da29d1700",
+    "rgb128_sha256": "dcf3d20d4fa6fbd156de8ab33e173f348d473666f07662b9e534630e079d73b9",
+    "dhash": [
+      13328645753087216764,
+      13328645753087216764,
+      13328645753087216764
+    ],
+    "source_group": "61dc53897dfb231491de4881b214154ee0b838d889116905637398b99fefff99",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/12243068283_ee4c2683e2_n.jpg",
+    "species": "roses",
+    "flickr": "12243068283",
+    "raw_sha256": "22c3224da56c98fbe1a392e865248614051648beb86a607b3c19bbaeda1890f7",
+    "rgb128_sha256": "a18885e4e28b26900a5b998d5be461fec57e836ca344e55f17c4fe73b8ce7ba1",
+    "dhash": [
+      3991425276129253641,
+      3991425276129253641,
+      3991425276129253641
+    ],
+    "source_group": "86c34b0422b66777aaf3292f513187a968a624f8b83e0a3c3ef65c5aaa3f992e",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/2300959680_8d22fa5ee2.jpg",
+    "species": "roses",
+    "flickr": "2300959680",
+    "raw_sha256": "1e2cbb11edf5b6fed268004974f40580513288b2b1a20aec073051a5c86a6b1c",
+    "rgb128_sha256": "65e47cff80b7c49cc09f15e32c8bfa6605842e3eb0d08d35831f616704b17b2c",
+    "dhash": [
+      15968809125731828252,
+      15968809125731828252,
+      15968809125731828252
+    ],
+    "source_group": "3e15d6528318146192517f46707720e2066aa780c155a3dd418e4ac88fa5ce85",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/4713531680_1110a2fa07_n.jpg",
+    "species": "roses",
+    "flickr": "4713531680",
+    "raw_sha256": "0b7c8fd00d8f0168cf096f434c559443afbe77e34e5393a25cee3d3204014dff",
+    "rgb128_sha256": "273004703bcbf4f630b3186765add5841ddb289a52de9dc845de454769ca171f",
+    "dhash": [
+      13201247928156527068,
+      13201247928156527068,
+      13201247928156527068
+    ],
+    "source_group": "1da9cda971e2dd1b4e648b78ef6bd21366a260a9dc62ccf655b0c751b3f75f6c",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/5172171681_5934378f08.jpg",
+    "species": "roses",
+    "flickr": "5172171681",
+    "raw_sha256": "fb8da330e10fa1ead0042c0b28edaa9727e54c43bbb81ecf0ef42609a806bd74",
+    "rgb128_sha256": "2334dd0dd6f2e835dfb9593edf0d2b11467b318f811e2d34c2612321ed339e27",
+    "dhash": [
+      16577203818904617735,
+      16577203819038835463,
+      16577203819038835463
+    ],
+    "source_group": "f3f9931c3acb04b082bb765b60550bfe2d74d6f9ab94c78d0c550dd04fd15f12",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/8622493424_877ae35ed7.jpg",
+    "species": "roses",
+    "flickr": "8622493424",
+    "raw_sha256": "90bc3bc2b239fc5f85c9a051a8711b48f07b00e17313dc26ffaa2ee603ba5a43",
+    "rgb128_sha256": "68ae6d17b8538772d66f7ef971a5d2fd7fa2c5bd046251a0f513303bd9f380fe",
+    "dhash": [
+      3610229494902590984,
+      3610229494902590984,
+      3610229494902590984
+    ],
+    "source_group": "7460c7bb2e8ada81b1554908dd35f6251f666f07f0cfc1971e79e7b5c1c7806f",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/4910094611_8c7170fc95_n.jpg",
+    "species": "roses",
+    "flickr": "4910094611",
+    "raw_sha256": "544c16e9fc3f438738913cd807381ae5f0c9b06a88e69a73b12b50db32eb4449",
+    "rgb128_sha256": "e74a63e24210aea98ad088823c3c2bbfe100a02dd3a3cb5fadfa212ad1355ae1",
+    "dhash": [
+      6984182306843114655,
+      6984182306843114655,
+      6984182306843114655
+    ],
+    "source_group": "471e39557c9a129d32eb7bbdd7578292b04eed93431885f4d595c93524e1a102",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/2414954629_3708a1a04d.jpg",
+    "species": "roses",
+    "flickr": "2414954629",
+    "raw_sha256": "dde3ba120a686c1256e7d552dcf592036cebbae222edb939dfcc3f7e48a4b899",
+    "rgb128_sha256": "fe85485266742603ee605cb55c7c36a010f9890c801b0d52709308d6f6718200",
+    "dhash": [
+      14656725168900832749,
+      14656725168900832749,
+      14656725168900832749
+    ],
+    "source_group": "035504aadef4982eb61a62205791bdafd8168e0a433dc2e2d0456c97245193d5",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/9614492283_66020fb4eb_n.jpg",
+    "species": "roses",
+    "flickr": "9614492283",
+    "raw_sha256": "160aef13442ef949ac372572687a9b34aac3c301dfdf7fa85a9f9ab662eb4248",
+    "rgb128_sha256": "5a3c3e6f40d433f487a6f69400d24ec012da34a97870b8a1a9cbb1bd09504fae",
+    "dhash": [
+      3726123762262107686,
+      3726123762262107686,
+      3726123762262107686
+    ],
+    "source_group": "bc0d44391878680e833d7dca359d6c2abe2116033bed32f0ac01029c018cdb61",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/123128873_546b8b7355_n.jpg",
+    "species": "roses",
+    "flickr": "123128873",
+    "raw_sha256": "9d0a8b85fde17245797dcc12bb377ac4c682cee334951a665f872829edac0a8e",
+    "rgb128_sha256": "ee95582c6801b6b892682b02c8da7ae4b067f1cd628d26101610477aec90d79c",
+    "dhash": [
+      16424868205053266446,
+      16424866006030010894,
+      16424868205053266446
+    ],
+    "source_group": "d4c9a584199e9d0d4bbc911b1775c62d5ada90abdef4c3258f49b5fdbb661078",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/18760363474_a707331322_n.jpg",
+    "species": "roses",
+    "flickr": "18760363474",
+    "raw_sha256": "6b4f43693af0b43a9af08270f7980ed8c1071ff00905e6275997606b40218041",
+    "rgb128_sha256": "dbf5482e74d7ea96dc32653922411ff4cdbc59bf6c4627cd484ae280d5767186",
+    "dhash": [
+      1978189931619879,
+      1978189931619879,
+      1978189931619879
+    ],
+    "source_group": "b995ad7afffed3685047ce8f6425f333bfb0c4072c98bece9537c9cdc03e9d82",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/14408977935_a397e796b8_m.jpg",
+    "species": "roses",
+    "flickr": "14408977935",
+    "raw_sha256": "c71fd2ce1f4036cf36de0bdd3b6f056430cbd0826774d4f5ecaa3dbaa7b8585b",
+    "rgb128_sha256": "e777dfbc80da043fa0bb66744eddd052bbc93cb8319b22c1a6d8f53269491d74",
+    "dhash": [
+      2896219611867415188,
+      2896219611867415188,
+      2896219611867415184
+    ],
+    "source_group": "415a9d369934858098e19c2475c08a825a14ad09128d43aa10495b988e114b87",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/8388497874_1fe750cc95_m.jpg",
+    "species": "roses",
+    "flickr": "8388497874",
+    "raw_sha256": "8b639ae07ee209c8f644e9f79c916b8bd5b1b2e11a8ba31e251720e90dc2d523",
+    "rgb128_sha256": "9c0f0104e6314d3db977e1837e138152562e6b2a65de7b9654997025c758aa7d",
+    "dhash": [
+      1545971402793894337,
+      1545971402793894337,
+      1545971402793894337
+    ],
+    "source_group": "bf2b80e066eb047b8bfaf93e4c00afd536de8c69f16c69bcf821a806c4424f40",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/8096324039_4db2555490.jpg",
+    "species": "roses",
+    "flickr": "8096324039",
+    "raw_sha256": "9307006efc3226ec88c7251ef468244952b97c416153da527b5f412a4dac71de",
+    "rgb128_sha256": "4a3d65bd1ca5fd801649e56ba105c60e0fefa0c181396b6e61363df58c05c77e",
+    "dhash": [
+      234543435464508163,
+      216529036955026179,
+      234543435464508163
+    ],
+    "source_group": "16a84b86023dc68884ba3515e1c37edc3cc4982fd0891b47a17cc573a27ce2e6",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/4093390305_4010c736c9.jpg",
+    "species": "roses",
+    "flickr": "4093390305",
+    "raw_sha256": "3fbce7f683ee71c8f7b49c402340e8d63c16f4084dd3f4a19c4bc8a0dd26d8ea",
+    "rgb128_sha256": "7e055de6733ce3258dfc41110e68d4f21a4b6a5daf29d5a028d17294ef4a48de",
+    "dhash": [
+      16170984579007065784,
+      16170984579007065784,
+      16170984579007065784
+    ],
+    "source_group": "942f653738c3728af54792660d2e3fca7916eaa5bb4bee3bbbba9d65087cf630",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/5292988046_a10f4b0365_n.jpg",
+    "species": "roses",
+    "flickr": "5292988046",
+    "raw_sha256": "5f23e0823b16cc924ffbdcaf5f7e59524f5045a2393da434e9bb8a54d0e6fff1",
+    "rgb128_sha256": "f95dd5c71e9835231688ee6ec27d756ff657375c6ff433af079261e1d407b1b3",
+    "dhash": [
+      17941979124460715197,
+      17941979124460715197,
+      17941979124460715197
+    ],
+    "source_group": "28b1b7bd1f804cb106e37d9121fc80196155fd0d0bd2ed96d16487498d7bc395",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/3236806990_a90c7bb520_m.jpg",
+    "species": "roses",
+    "flickr": "3236806990",
+    "raw_sha256": "3c83a82e2ab31382b1a7c00228f7a602c3fe6ec847c81af3a5eca2d14dc82366",
+    "rgb128_sha256": "c45ba84cda62a3dae7d1f4c51a24d42ef6ea0593e2d99a0423899bba21b062bb",
+    "dhash": [
+      13297665754328860236,
+      13297665754328860236,
+      13297665823048336972
+    ],
+    "source_group": "f7b874083527e6ae9c6bc6f5ac9ec8a443a8f4f9e0cd9b46b7d84218037900aa",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/9404876600_04f6d37685.jpg",
+    "species": "roses",
+    "flickr": "9404876600",
+    "raw_sha256": "fc1f2ec7b7cc64e6760066abb614f10afaa4988017fbff9cbd87d3c35b769285",
+    "rgb128_sha256": "6d40e088f2df98453fa2824ecf7dda3db50793e4cb0cfec5f217dc743eafbec6",
+    "dhash": [
+      4177303908509011400,
+      4177303908509011400,
+      4177303908509011400
+    ],
+    "source_group": "aa423caa5095c85bdd44bd5d0853f038b60204f546242691b1b4c08f48efa662",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/15094168139_8f636ffa1d_n.jpg",
+    "species": "roses",
+    "flickr": "15094168139",
+    "raw_sha256": "b20f001d735614d3d1435bc2e3780d42a015df85aa46a91e80df5773eeab528c",
+    "rgb128_sha256": "3912c8bba390e70a697c1f54ddb6114a2b67b4e3500a241e9239a5626842c8dd",
+    "dhash": [
+      6945431347356206790,
+      6945431347356206790,
+      6945431347356206790
+    ],
+    "source_group": "7fb725b6f1852d61531dcd2804e1d6e150eb2915655e89a82a2c74d5abd2459d",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/6676529655_9672b6f955_m.jpg",
+    "species": "roses",
+    "flickr": "6676529655",
+    "raw_sha256": "1b2c1f5a619edae2ceba62724edb70cc15971a8cab11e947332b0585421592af",
+    "rgb128_sha256": "aac253229e7fec4d483c37ed9de13e88be800fb96c3bd600dff3bc1520e923f1",
+    "dhash": [
+      7009172321212854385,
+      7009172321212854385,
+      7009172321212854385
+    ],
+    "source_group": "cf8d9999890ee4215c7785eab1300da40dd5c229b64f0bad8d859d8189554cfc",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/9164924345_6b63637acf.jpg",
+    "species": "roses",
+    "flickr": "9164924345",
+    "raw_sha256": "f994dc022a01c0692dfaaf267c2ff136255cb89d8ffc2ccd15fc0888570f3839",
+    "rgb128_sha256": "45e3ec0455221938d6f445d364202928653eec4bc9598946cfc82b21779b4f51",
+    "dhash": [
+      9890398737422175080,
+      9890398737422175080,
+      9890398737422175080
+    ],
+    "source_group": "c23ace8623f8aeaee9e093165eb040245ed6b4a2e26670437bff2b69a5d8aa76",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/9702378513_229a96b754_m.jpg",
+    "species": "roses",
+    "flickr": "9702378513",
+    "raw_sha256": "1ad7b1735dfcd5cae6c39d16fb01b1a80e56b119b6e0e468739c984beaac749a",
+    "rgb128_sha256": "3563758cf93e5657416089bc066d4a8aba765e6c19c3b8f61f1c46e21d8711b6",
+    "dhash": [
+      8079065839817158332,
+      8079065839817158332,
+      8079065839817158332
+    ],
+    "source_group": "9aca65dd0535d48adb9f6fd03b55e81f02aefcdf542a51f3974025b7015807ae",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/563847503_89e9756c80.jpg",
+    "species": "roses",
+    "flickr": "563847503",
+    "raw_sha256": "e92833b46ed6bac09586fc6d11b8d39b230a46e9a5196c712dc2716501537e37",
+    "rgb128_sha256": "daa7e2e515b844167146a8b46401e7511a8ffc28f50ed2ddd656710f712cf748",
+    "dhash": [
+      18192561755159158623,
+      18192561755159158623,
+      18192561755159158623
+    ],
+    "source_group": "bb4e998799e0dba4616908e2dfdfb1a3d3db8567bc3e044fe162195a43227470",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/roses/8667101118_87ea757b15.jpg",
+    "species": "roses",
+    "flickr": "8667101118",
+    "raw_sha256": "26027d224001b0dea30bc4ba83c3ab2212375f761a614bd79e83e8cfb3eb7e87",
+    "rgb128_sha256": "ae2df022b223ad1a81d050738167abecc618f24e122f4338859dfe252f03a063",
+    "dhash": [
+      14976712719763163103,
+      14976712719763163103,
+      14976712719763163103
+    ],
+    "source_group": "43d87b18f58d33171efd7180bcdcd4a7d9500fe443acc428f35bac008d673035",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/4895122831_83db2ba2d0_n.jpg",
+    "species": "sunflowers",
+    "flickr": "4895122831",
+    "raw_sha256": "06c6f46a4409f08a91e1cc0cc9d75c901fd34d26bba29265ecbb1a8a6bfbed02",
+    "rgb128_sha256": "1b6f58be88b7a28582c5317642b95ee6886fb46a0e7b2b9d125a47fa9e170a7b",
+    "dhash": [
+      11868345987689980379,
+      11832317190671016411,
+      11868345987689980371
+    ],
+    "source_group": "12038c14985bb6bfbb8cfdbaea6555fc459dea7980f7a43342fdf5aa370e6cef",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/200557977_bf24d9550b.jpg",
+    "species": "sunflowers",
+    "flickr": "200557977",
+    "raw_sha256": "9deebefc5333b8888f214dd001e7cd858743a8dafaacf86d670fadba4b7837b3",
+    "rgb128_sha256": "80c79c9dad494e70625c8b553934e028e5c63824c5ab023700c4709a83d715f4",
+    "dhash": [
+      3467785597129890956,
+      3467785597129890956,
+      3467785597129890956
+    ],
+    "source_group": "be3ba966810241e89c2253932b3715adbb203a6c6d75c5bf5d695697db143cff",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/16832961488_5f7e70eb5e_n.jpg",
+    "species": "sunflowers",
+    "flickr": "16832961488",
+    "raw_sha256": "092c82d9af519eb978c55bb380a969a267348cbf4df971a8cc85a939a677f7bb",
+    "rgb128_sha256": "18e6fc566f3af4a38c596eae87c5cf5ffc28c9cdd5e578b0ceea558304fa0e04",
+    "dhash": [
+      11465670683830633933,
+      11465670683830633933,
+      11465670683830633933
+    ],
+    "source_group": "71f49ac0f00fc3e7d54df8a5123c2dcf3c636b4e50a48fc01e0e6a2aa0aa400a",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/10386540696_0a95ee53a8_n.jpg",
+    "species": "sunflowers",
+    "flickr": "10386540696",
+    "raw_sha256": "73183c0dc368565ab408e92461349c0b1cf97e4d15210e5c8807f495e3453fbe",
+    "rgb128_sha256": "c5c62e622908878b6d16de3542ed905e2b964c342db4d8390b51dc9fba3f2ec2",
+    "dhash": [
+      949603299293787372,
+      949603299293787372,
+      949603849049601260
+    ],
+    "source_group": "98947db7f5461cbad993457067a791e1346b89c38c8cf39129d2decfe1f8b808",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/3893436870_034b79d118_n.jpg",
+    "species": "sunflowers",
+    "flickr": "3893436870",
+    "raw_sha256": "ffd017df51bc94b1620947f2441784e8afa7c955eee14c6fd5e6d4271afe73c3",
+    "rgb128_sha256": "64413fbd8b363acccb1b3537aca0b9302dc2df1390d48ee17023dc3761e22243",
+    "dhash": [
+      8519109431923375261,
+      8519109431923375261,
+      8519109431923375261
+    ],
+    "source_group": "562f28df6a9634e98f595c16ca91fcda9f9ba2466d3d957368c6a8b84b805a44",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/20410533613_56da1cce7c.jpg",
+    "species": "sunflowers",
+    "flickr": "20410533613",
+    "raw_sha256": "ee27cf3976052c8e08bcd858fb7094ce5263dcdcf096f935b7d55046aa657b41",
+    "rgb128_sha256": "1b52be7ec029a5f4b019f22bcf98ba59d00c72d1a020ae58e7b1989c2bd4bad9",
+    "dhash": [
+      4775053985230000858,
+      4775053985230000850,
+      4775053985230000858
+    ],
+    "source_group": "889f0ce043365a5f68211516c6bc9f2fa4df85a51544f7701ed809c7d2ef8433",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/8021568040_f891223c44_n.jpg",
+    "species": "sunflowers",
+    "flickr": "8021568040",
+    "raw_sha256": "22ca415e2521d9a9523c2f2cb9f538b5b377d3aa0351973f630db8bf3b920359",
+    "rgb128_sha256": "0a436db13a71f0ce9fc8358054a97e84847c2b126583bdfbc1b9b5725c8e2808",
+    "dhash": [
+      1374612955262126309,
+      1374612955262126309,
+      1374612955262126309
+    ],
+    "source_group": "dd98ab50216d34bb9bce4152b58631cb88c5a0a4f76eb8da5c771bc39c8178c8",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/9655029591_7a77f87500.jpg",
+    "species": "sunflowers",
+    "flickr": "9655029591",
+    "raw_sha256": "77eb77dbdaefa947a432fbc8c28305326149953537dbeb0fe106634c820e5337",
+    "rgb128_sha256": "c29a60760666945013517b33fd99efe039e5fd4ed1963ffaa55ab457d7f887d4",
+    "dhash": [
+      579844006103279994,
+      579842906591652218,
+      579844006103279994
+    ],
+    "source_group": "0fa99e9b3215d28cab034cf3a348eb63ea35315510e63945bdc78c7e837a7094",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/5139977283_530c508603_n.jpg",
+    "species": "sunflowers",
+    "flickr": "5139977283",
+    "raw_sha256": "d74e0cb3c1f60d1b7244eef467c32306ec4305b1d0e8c7b4ac4f6700427f257e",
+    "rgb128_sha256": "03d8fd6d826258b0ea2408e1f70b86516f3ceb0fe8f03e1ef1134a422981feb0",
+    "dhash": [
+      10127767694377732063,
+      10127767694377732063,
+      10127767694377732063
+    ],
+    "source_group": "28cb7f054c89004fbfdc304ec38217a054b0b7da01500667d2c2c58d1efd880a",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/2767688889_b176b0c3fb.jpg",
+    "species": "sunflowers",
+    "flickr": "2767688889",
+    "raw_sha256": "6bad5014ee00a3fce1be18bb77493c88e67a56f039ab8db4a9ec5dd89caa79bc",
+    "rgb128_sha256": "655f5f618f794f12cf9d175b6decb6cd9c0e85f08a3c9c86044915a502e6e6ac",
+    "dhash": [
+      17941421992284718343,
+      17941421992284717319,
+      17941421992284718343
+    ],
+    "source_group": "2ae6bce608240edf66ed39a52a269608597997ee6a3fc63252f348e2136ec18f",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/2950505226_529e013bf7_m.jpg",
+    "species": "sunflowers",
+    "flickr": "2950505226",
+    "raw_sha256": "efbeee121ebfafcb45b0460a99e16f82a1c21ded26bd34e86ea4becbf1b25909",
+    "rgb128_sha256": "04540b8d2fa659282e4549911d08cb3a0360e64552541e0d2f8d28074b77170c",
+    "dhash": [
+      15552004396819766856,
+      15552004396819766856,
+      15552004396819766856
+    ],
+    "source_group": "ac5076a79209f7b0fa42f28e6dc9c12f8abb199b5212dfbbf758b4c3e8adc0e2",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/3897174387_07aac6bf5f_n.jpg",
+    "species": "sunflowers",
+    "flickr": "3897174387",
+    "raw_sha256": "75529bb1241fd817ff4d2a3e05304b5180b190520873e2d700b7164fb6217ab7",
+    "rgb128_sha256": "9f540abdc3768ec4f239f0d4de7be855da73b57d30a2959e8edfde02b1789ebe",
+    "dhash": [
+      4823043854821,
+      9221090365925,
+      9221090365925
+    ],
+    "source_group": "0f7420e0c3a3479956397e85f57d1cd4e468c9f02d7d6cd5560e901b0afe1d96",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/8081530919_c882d46bb0_n.jpg",
+    "species": "sunflowers",
+    "flickr": "8081530919",
+    "raw_sha256": "d80be96c3348c605e46455de8127e79173ee013d0e4ce0b86195328ed75eb7db",
+    "rgb128_sha256": "68542292411901b1d1b70c7254a81b6d9445215b77ad15aec733a16e405cab3d",
+    "dhash": [
+      9233558946526443173,
+      9233558946526443173,
+      9233558946526443173
+    ],
+    "source_group": "742c0c6f0994133489bce2a29e6172dbb687b7b42ee919ed69462b89e9bf7cd1",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/3784815653_5df39aa9c2_m.jpg",
+    "species": "sunflowers",
+    "flickr": "3784815653",
+    "raw_sha256": "1769cab0e73ee6dc2344e08042fa91192427ec2020b17563c8368c7a75183fb8",
+    "rgb128_sha256": "72e3ffe96be4a1c02a78ab93c1a2bde5f21bcb58e3911278c7cd4e9998448842",
+    "dhash": [
+      5264275408024056113,
+      5273282607278797105,
+      5264275408024056113
+    ],
+    "source_group": "a5ea46ba14417ee1c0b6d2860bcbccdd514d33e2451163a560145aceb8217827",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/21134000558_d7d6c9b1fe_n.jpg",
+    "species": "sunflowers",
+    "flickr": "21134000558",
+    "raw_sha256": "37e5c64a217474ce5ca4461b6f1455088e4ce859e948da65e40b81d594bf9e94",
+    "rgb128_sha256": "9070cbf9b43a5d6b190959db94f8583e224394e9735a36cdbdd166463b38767f",
+    "dhash": [
+      8205713064978051170,
+      8205713064978051170,
+      8205713064978051170
+    ],
+    "source_group": "0a7046efcbab2fee322c9cc056e125402fd84ae1bdf57e0d2f62b770b4c8d0d4",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/2895404754_6d9f9416d7_n.jpg",
+    "species": "sunflowers",
+    "flickr": "2895404754",
+    "raw_sha256": "0b734812ca70794cda8852c12e2c22770fdf97efddb9b29eaefe448209c5e62d",
+    "rgb128_sha256": "848d549c7f5ded525cc31e35e369420dd758ce919ff94f3ff40e2f37fab9d59d",
+    "dhash": [
+      7785911833186638745,
+      7785911833186638747,
+      7785911833186638747
+    ],
+    "source_group": "80db14254bcad41ad1445e2d8cb4dce182efee0c4a78262e20f9a602aea159d3",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/9410186154_465642ed35.jpg",
+    "species": "sunflowers",
+    "flickr": "9410186154",
+    "raw_sha256": "6d0aa11410d4493ea9faaf4191c3a57e331401f94d9f78b9dfb141898bb95dcc",
+    "rgb128_sha256": "89ddd73ab20b1f24eaebd3790bef25f1adf3b800058265c421713efc47805a53",
+    "dhash": [
+      9223380591996744692,
+      9223380590923002868,
+      9223380591996744692
+    ],
+    "source_group": "9b4597fe46511434bbf03b74b26bae97f934cdb21aeabf5d990c6c8ffb3951cb",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/4831577091_f56157a5d5_n.jpg",
+    "species": "sunflowers",
+    "flickr": "4831577091",
+    "raw_sha256": "93f6c3c8fa56694627d9c66d60f4e8e5f88aeb0906a890433c823a177473d9bb",
+    "rgb128_sha256": "bae4e8ee776012f2b1b2faa2a11d73b62ba9b97537824809947ff4d8d5df9b68",
+    "dhash": [
+      14757339144588274884,
+      14757339144588274884,
+      14757339144588274820
+    ],
+    "source_group": "c3d58e785ab09ad513396e599eac4b4eb6913d8562d19dfa741d417bc1c1046e",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/3749091071_c146b33c74_n.jpg",
+    "species": "sunflowers",
+    "flickr": "3749091071",
+    "raw_sha256": "edeab00cc9679f51f3d0053da7f4f5c791cbd24e5f82b5f8bfee79270bd7feae",
+    "rgb128_sha256": "9baae3af82792a746a9a70ac03a1e445ddc8c80982728508e1729a082fc66ae4",
+    "dhash": [
+      9477463955151652140,
+      14088587023625618732,
+      9476901005198230828
+    ],
+    "source_group": "209f535d15011f4a07cb4d49b94206eacb8d4cd59139e104a06d45777a610858",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/3001533700_1c62fb8b4a_n.jpg",
+    "species": "sunflowers",
+    "flickr": "3001533700",
+    "raw_sha256": "c3b898b8430812cb6d1ad4937144a598ea05b32274d872a58464eb6a1fdfa261",
+    "rgb128_sha256": "bf869825e50597a630ddefcdbd82e59bbeea6204ed7abee2658a7ecbc5b6e183",
+    "dhash": [
+      6699329358366832892,
+      6699329358366832892,
+      6699329358366832892
+    ],
+    "source_group": "426bde8b6f9baa0c564cab6d9f078a6b27613527831ee3b8258d436fe6c6cbab",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/4933823300_39fd4420b6.jpg",
+    "species": "sunflowers",
+    "flickr": "4933823300",
+    "raw_sha256": "2a3d11b48f1b4b19f21f0d76af02c08287f83aa15584a752a5f8dfcc4c45b9b0",
+    "rgb128_sha256": "8c1f5063eb3bec57b84cc242bc2dd830f1e94559286a3e61aa60a4777fc7f2c7",
+    "dhash": [
+      4906729753382695857,
+      4906729753382695857,
+      4906729753382695857
+    ],
+    "source_group": "bd1bae73d9f56762212a74fbdf3e66eb8f81aa6eed2a6c4614697569184844e1",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/2442985637_8748180f69.jpg",
+    "species": "sunflowers",
+    "flickr": "2442985637",
+    "raw_sha256": "44faf4abb5b45a62a37d46a4f576a328eb57f3e285f7f82bc2e641ab0ef883f3",
+    "rgb128_sha256": "f05656d9d3ea09b9f996ff551426d81cdcf24016e9e0b35ad266fb32358cc1fa",
+    "dhash": [
+      13850313862869346316,
+      13850313862869346316,
+      13850313862869215244
+    ],
+    "source_group": "b086569348f684fe3f2e51720ab5ead256ae734f60efc2696bdbe95fedd3a8aa",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/39271782_b4335d09ae_n.jpg",
+    "species": "sunflowers",
+    "flickr": "39271782",
+    "raw_sha256": "ae7efdc0628de7637b0a247861b2c1b158a5009af6e7bbf56103b1bdbec395c3",
+    "rgb128_sha256": "8a366f6806a84a21b89518f930af6991e99899730c2aa5b06a01fa76d22f5cde",
+    "dhash": [
+      17931320341836527640,
+      17931320341836527640,
+      17931179604348172312
+    ],
+    "source_group": "0dc10e9d65f428de107bb3c08b5d4353704d1393faaa9144493ec00a3e15ad86",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/14623719696_1bb7970208_n.jpg",
+    "species": "sunflowers",
+    "flickr": "14623719696",
+    "raw_sha256": "fca21930c86870abcaed76727184e31ee8461b0287d79816887099facb2584ab",
+    "rgb128_sha256": "3885776e4cd68343611dd8d4fdc986da9baa5152f8be35b716dea4cad9f97a24",
+    "dhash": [
+      9247837748618634465,
+      9247837748618634465,
+      9247837748618634465
+    ],
+    "source_group": "5aacd8c304e672c06291c69fb146cf5a08378c455a6841a58c0ca5155f819745",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/19508264965_d1dfb565ea_n.jpg",
+    "species": "sunflowers",
+    "flickr": "19508264965",
+    "raw_sha256": "3bb359eb24834d2f27753b7b31ecc7a579c5602610c8992787c9ff000c9844fa",
+    "rgb128_sha256": "2c7d1a2a1c0d2c265a4a1fe1f9311277cfa113247de0b09644e609f36de6ba3b",
+    "dhash": [
+      7270371167609671149,
+      7270371167609671149,
+      7270371167609671149
+    ],
+    "source_group": "72d9fdf55959ae363a0a71f0a6bd4f44c4ea1386517b2ef55e52bbe49af89e6d",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/12471290635_1f9e3aae16_n.jpg",
+    "species": "sunflowers",
+    "flickr": "12471290635",
+    "raw_sha256": "b89deea9260c61852347cd47dc9c9550adcf487d31c8841c61ac8bc0818d4eb0",
+    "rgb128_sha256": "c80a6900254641b86fb6a14c2a82ab28d0eb30b3bbab778a0d188b32819efe32",
+    "dhash": [
+      5179685539238366918,
+      5179685539238366918,
+      5179685539238366918
+    ],
+    "source_group": "731e1494ab9764b234b7e16c74f93bdf24bc901a7dc90681555a6e1e8be82212",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/8192234807_fed4a46f1a_n.jpg",
+    "species": "sunflowers",
+    "flickr": "8192234807",
+    "raw_sha256": "e45cbb9ff8eee3c6ebe95e02e2086507b960a31195b453bde331e9f4c7a55f38",
+    "rgb128_sha256": "c6a45430445cbf10b17f9fd57cc459e7ff9946e941c4a62b5bcd816bc8a50857",
+    "dhash": [
+      18442487097239572720,
+      18442487097239572720,
+      18442487097239572720
+    ],
+    "source_group": "8ad72ed128bff2c7bca595611eb979e86b20c7757470c6aa64f02fbc0fc52f5c",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/5037790727_57c527494f.jpg",
+    "species": "sunflowers",
+    "flickr": "5037790727",
+    "raw_sha256": "319019393ade07e8f8db3b5bd37676b5e415668505b0185f6c643eb3cf954eb8",
+    "rgb128_sha256": "d316ae71103ccfa1f7500db5294bb4182f0f5f5f02fc16d04c705cc1e68b31db",
+    "dhash": [
+      13879981461839389001,
+      13879981461839389001,
+      13879981461839389001
+    ],
+    "source_group": "e036734860ac0d8e7cfa9ef00ea54dcd956070aeff1d33ee2937304c7d3cbc44",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/6606809995_edee55b770_m.jpg",
+    "species": "sunflowers",
+    "flickr": "6606809995",
+    "raw_sha256": "245b9d47aa8f2335e42cc3cd42bc7f60278b01af2b49a2d40fb059fe56d15001",
+    "rgb128_sha256": "07f83348780b7c380dabbf883159b06fd022dc7b74f5f86a7ec26669b8363e52",
+    "dhash": [
+      14141874334896860396,
+      14141874334896864492,
+      14177903131915824364
+    ],
+    "source_group": "b179f7f54c8fe38d05320a5179d9fe440efc4019f49dfb9fea9a35093eb20f21",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/4818994715_9d90527d18_n.jpg",
+    "species": "sunflowers",
+    "flickr": "4818994715",
+    "raw_sha256": "146d1c4878618f1f8c0387b9c2b2a7fca0c90379e9c5b3ff23afc947a47482cc",
+    "rgb128_sha256": "139eb9c0925fa6b97010e0e857afc88dd4cfdb68858597e2f8148bed315bdf83",
+    "dhash": [
+      6152800167051105039,
+      6152800167051105039,
+      6152800167051105039
+    ],
+    "source_group": "b9ab7d6072a8837ea4463f3ad6a91509f195401f904a2d8af290b3f55a5720dc",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/2720698862_486d3ec079_m.jpg",
+    "species": "sunflowers",
+    "flickr": "2720698862",
+    "raw_sha256": "588bca1fd641b3dac262eb6597c5e777269d904f38ca948f2a8bd8b1c8770bc0",
+    "rgb128_sha256": "10e6c7e2f35f03fc2b4b04f550a763d9d1ffc160ca6fc3b18d36871076322546",
+    "dhash": [
+      1371960744103841052,
+      1371960744103841052,
+      1371960744103841052
+    ],
+    "source_group": "bb3c435dc16b795546e49fc7a4743cae88736be091fb8f274885455a15409727",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/2706736074_b0fba20b3e.jpg",
+    "species": "sunflowers",
+    "flickr": "2706736074",
+    "raw_sha256": "ac0e35d7eb368964ea3ef27deb062c21503a6496b4cdfa34803f4af98d8b1ac1",
+    "rgb128_sha256": "f95761a7dae47d9c9b11a7b31367a8aa8804ca4e2122d094710fa148ed36ad4a",
+    "dhash": [
+      5629108220719150396,
+      5627982320812307772,
+      5629108220719150396
+    ],
+    "source_group": "937b89ffb7cbe00ba79085e523671812c2d199cc72c2c8206e742e0830836d98",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/6606746467_a668c8d417.jpg",
+    "species": "sunflowers",
+    "flickr": "6606746467",
+    "raw_sha256": "bc4e22abf381dd42092f34493b1158166d9ba29618f97e10d7df549403fd0641",
+    "rgb128_sha256": "c27ba11781b4ebf3a3969824a4db830a371f9611415354a62222176c21df7e56",
+    "dhash": [
+      7848864675943133605,
+      7848864675943133605,
+      7848864675943133605
+    ],
+    "source_group": "9074467ae66b3845c6c6beaed6fbbbc127378b853067bf1bb43a35a78f70f628",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/9432335346_e298e47713_n.jpg",
+    "species": "sunflowers",
+    "flickr": "9432335346",
+    "raw_sha256": "1db50d58e13d2e0565fab4b8fdd32de50969f30f1cec0ae8e66ac7529aa41ea9",
+    "rgb128_sha256": "d13b04a08946477660fa01fa3eabadef4bf8a75ceab838717d448666e2176f47",
+    "dhash": [
+      2224271973937712778,
+      2224271973937712778,
+      2224271973937712778
+    ],
+    "source_group": "b1a0725e907a4c3d28718a4d88bcc25a6032cf4f3538e07709a72622f02078c4",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/9399711558_7cb9547cd3_n.jpg",
+    "species": "sunflowers",
+    "flickr": "9399711558",
+    "raw_sha256": "86c8a04cd80f49a95da88c0715a098fd6984e9127da2d8eb8cd57afbaeb94383",
+    "rgb128_sha256": "0527f6958fea9df062e8f98351d989d0e4952bbdec94f704c0ade93fc61ff856",
+    "dhash": [
+      10982147467081628245,
+      10979895667267942997,
+      10982147467081628245
+    ],
+    "source_group": "2c0ffa9cc711379fb7132eb608396b8d32e9952a5b3224001667d98eb2a21310",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/5927432662_3ffd2461c2_n.jpg",
+    "species": "sunflowers",
+    "flickr": "5927432662",
+    "raw_sha256": "6dceddd707c3a317681fb535dd5595a77e61671faea0faa839ab4d55efcca34e",
+    "rgb128_sha256": "1e4d7b0a5ba927150c40deef77e7f4dfc0f35b31e9fb5aeb4fb4e15aa40c3606",
+    "dhash": [
+      2211532351770215501,
+      2211532351770215501,
+      2213784151585997901
+    ],
+    "source_group": "47af6dfa52c96ec49028ee78a793a359b0075ce9b36fb56501c556f67849c6a6",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/18828283553_e46504ae38.jpg",
+    "species": "sunflowers",
+    "flickr": "18828283553",
+    "raw_sha256": "13a01c26e6331914bdcdc01eacc65081858b5e671eb4b1483293ede378f47b08",
+    "rgb128_sha256": "aa86de0bea999a786c6a805f18b810564cfad62a657e7dceeb5f135850dfd985",
+    "dhash": [
+      17537347553439865241,
+      17537347553439865241,
+      17537347553439865241
+    ],
+    "source_group": "546b058ff9f8f6054eac202a85f797f2814418b88b8c86460cd2071916b29320",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/18097401209_910a46fae1_n.jpg",
+    "species": "sunflowers",
+    "flickr": "18097401209",
+    "raw_sha256": "1a11a86197a10c8a2e08ac6815fcaec83db47dfcf8ecc130c45f754646840c07",
+    "rgb128_sha256": "381ee508bd52e811fe85389a54435b93c2e49c22ca28d7572c6f642e0779091c",
+    "dhash": [
+      10724077401144162809,
+      10724077401144162809,
+      10724077401144162809
+    ],
+    "source_group": "8a28eeaacdc4ab8351fb2101405e85073c9344b951b163ce82adf92eed728e8a",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/58636535_bc53ef0a21_m.jpg",
+    "species": "sunflowers",
+    "flickr": "58636535",
+    "raw_sha256": "5b8661ffebd551c571c3bf5b494e60933628ea767d3ef673d85825d610552175",
+    "rgb128_sha256": "170abffb0af3e65af2378ddc011694065ef27e74c72690a3aa55d0016ff304ae",
+    "dhash": [
+      14542075679619239241,
+      14542071281572728137,
+      14542075679619239241
+    ],
+    "source_group": "b3de3a9228b1ea742958c268e6b9ec2b54bea2f34379c8626563c3f12ee72fbb",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/sunflowers/8928614683_6c168edcfc.jpg",
+    "species": "sunflowers",
+    "flickr": "8928614683",
+    "raw_sha256": "4e6580ac89c52ac0d3c38690785318e697877f485612baac916ea8e73e3053b1",
+    "rgb128_sha256": "2f37c3304baf4c78e0a776ed3cd146966d6f2f0606a9f3088c1d34c0444e9d4e",
+    "dhash": [
+      6150256385483098318,
+      6294371573558954190,
+      6294371573558954190
+    ],
+    "source_group": "2c471fe5cdfab0eaa269a26b1f30a06ceb698b490e5826cf800feacc021f7c2a",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/4546316433_202cc68c55.jpg",
+    "species": "tulips",
+    "flickr": "4546316433",
+    "raw_sha256": "2dadc64c3f4f1ea3efb1270dfb404c9349e2d40ee0bdd49cbf752cd631c33c12",
+    "rgb128_sha256": "bb38c066d6115114098a1d0e417617328b9e3dce8a4f661a88a9959f769793b1",
+    "dhash": [
+      3796990160858236578,
+      3796990160858236578,
+      3796990160858236578
+    ],
+    "source_group": "cd19c7c04186204281614016e9c355bf24c81c054a99653ff541b2a39c11c343",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/13953090784_0c7d7a904e.jpg",
+    "species": "tulips",
+    "flickr": "13953090784",
+    "raw_sha256": "14a79bb8d86525f10f926d1a794cc3f74694121a0ac3f19a92eccbfeccf903b1",
+    "rgb128_sha256": "280c3999b0c106548fa023eeaf51d93df8e5f3d049b92cdebda9487d4679db28",
+    "dhash": [
+      15115422610521994129,
+      15115422610521994129,
+      15115422610521994129
+    ],
+    "source_group": "c588793576c09b25e00c194b90adaf1ffdcb26c5cc9fbe7e89e38847ceb5f7cc",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/14026857634_500d7b41d6_m.jpg",
+    "species": "tulips",
+    "flickr": "14026857634",
+    "raw_sha256": "b8c7539fa59f4f6640ee84c0e81a8559963aadca36cfac7db36e828b38d9de8c",
+    "rgb128_sha256": "868f13a2d3e8488edfe05d245c5bd3240cb2c4f3ac346314065f4a2d00b30948",
+    "dhash": [
+      16710453443356224378,
+      16710453443356224378,
+      16710453443356224378
+    ],
+    "source_group": "7d0face68ccdeff711908016ededac54210cf49d282b54ec63d3d6a9db9f6f50",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/8562853756_73778dac25_n.jpg",
+    "species": "tulips",
+    "flickr": "8562853756",
+    "raw_sha256": "9bfe6975a831b681306cd4216987aa19a70a8c10ed97b4971c852488c72a793b",
+    "rgb128_sha256": "5b5036b72c3e733868fa6701950a7c4fe83ca19728c837fb37f5bdba7ed58a77",
+    "dhash": [
+      6392183589214004910,
+      6392183589214004908,
+      6392183589214004910
+    ],
+    "source_group": "5941e1b508d0a1cc4fdc00e0654f18bbda007eddeee84faff9f7558f969e56b0",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/17066862602_7530f21efe.jpg",
+    "species": "tulips",
+    "flickr": "17066862602",
+    "raw_sha256": "46d5c0735d7a14a7ce6f736001bab6580fe9ee67a64fe3d5e8228b1b7247ebda",
+    "rgb128_sha256": "62f1daa817b6422d6877aee799b7bb41a7a69587453d36cb98fad56cb6bc1090",
+    "dhash": [
+      17327532870219618396,
+      17327532870219618396,
+      17327532870219618396
+    ],
+    "source_group": "80edab8226e4c5341f2a2c07c41401600c376412e76eceabd3fedeed895cd788",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/14087860553_bf4f8ec56d.jpg",
+    "species": "tulips",
+    "flickr": "14087860553",
+    "raw_sha256": "3653c3e169b6b5553cbc63fc1ef67bb8a33e8d3f1aae7b2ec35d977f1d06a64f",
+    "rgb128_sha256": "6b8e224c4ad1660f301a8794170f8be145b95f47b06dc36f066b01d4de321ada",
+    "dhash": [
+      3546968352207856200,
+      3546968352207856200,
+      3546968352207856200
+    ],
+    "source_group": "b85feae8a2597ba5b2e4c3d3393547918d1ba3aa96be6cb331eb9d09c8a13f25",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/15881325303_f00807a051_n.jpg",
+    "species": "tulips",
+    "flickr": "15881325303",
+    "raw_sha256": "610953e67fe65ab5e2c8bb124954c718ac0208ad6ea8fe4b718d9b0a97c5609b",
+    "rgb128_sha256": "cbd8e37b888df045246807b28fbcf1a1fdde3e706a83c52f5db9eb6c87890aa1",
+    "dhash": [
+      1807157407082898656,
+      1807157407082898656,
+      1807157407082898656
+    ],
+    "source_group": "ceab64fb4b350a80760e5e24f8a535dfef7bd8bbba81775718ea79b2878d4ca8",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/14078067843_3573fcfc85_n.jpg",
+    "species": "tulips",
+    "flickr": "14078067843",
+    "raw_sha256": "13ab6cda64afafc62bb6e685a1564afbf365438930532b95a8324482ef63d5ca",
+    "rgb128_sha256": "a3cc001832a551a0969ec3a77db7f179a0a1d8c702193cbe3177854985212cf8",
+    "dhash": [
+      619362849679155971,
+      619362849679155971,
+      619362849679155971
+    ],
+    "source_group": "57fa2752eedfcc01b46332d9cddfe0775649580779f96b81db76dcb7dceb0e5b",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/5674704952_9bd225ed9e_n.jpg",
+    "species": "tulips",
+    "flickr": "5674704952",
+    "raw_sha256": "85f3e5d2da6dfc1c7c480e47cfb46e044c4a0998cb64689f36d5fb4c68d3db33",
+    "rgb128_sha256": "fddabc3543e74fe9c249bccc32e24c99aae03fb010ccec60f76c3813ba3c813f",
+    "dhash": [
+      13236608133179150607,
+      13236608133179150607,
+      13236608133179150607
+    ],
+    "source_group": "33e86844b8b15f863a42efba22ccba711927089c1cdf4e4eb3e09a1f23cd222f",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/3506615859_9850830cf0.jpg",
+    "species": "tulips",
+    "flickr": "3506615859",
+    "raw_sha256": "7da54907d0e7e2ba3cf9b0862fd592fec56baea6ed97fddd0d100f180d2253ca",
+    "rgb128_sha256": "f0d726a6b58403d034d414c0b16432e0b967dc4fe2e081a68fc0ce08611ec89c",
+    "dhash": [
+      1934526780083751774,
+      1934526780083751774,
+      1934526780083751774
+    ],
+    "source_group": "a3431fddf5b723c1a4b8b63ca5bcc7f9efc7358b94ce73c5f4d3c8edbc8e7a22",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/8555123165_2fe57eff4f.jpg",
+    "species": "tulips",
+    "flickr": "8555123165",
+    "raw_sha256": "4b9eadd2e93fc62ca27cfcd230083febcb1b236c4866aa98b8bb9f9cc76ea40d",
+    "rgb128_sha256": "0d64d8ee1ffe6929e4c0f4e96fdc8d39ad66b4867c06be5e48a4d0ec3228fdcf",
+    "dhash": [
+      7023326848794311041,
+      7023326848794311041,
+      7023326848794311041
+    ],
+    "source_group": "a48e1a3af379c1521d4deb1d7f3392f4077704daedf03a772553f11fb84336bb",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/5891485349_cce7b99549.jpg",
+    "species": "tulips",
+    "flickr": "5891485349",
+    "raw_sha256": "c7a4a211d10722f66cd204c8a39d5aa26579beae4a57bc4c1a33eeee273238cc",
+    "rgb128_sha256": "2c44b8ac640d25f62bcc31f9545f72a70fd242b3d0cfb423253409f357190ace",
+    "dhash": [
+      14295544026884823815,
+      14295544026884823815,
+      14295544026884823815
+    ],
+    "source_group": "b76a1fb4fc524a8122870be678c5cc4f407fccd83d486df90ee5462976d57080",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/12584810723_c97d00fcfd.jpg",
+    "species": "tulips",
+    "flickr": "12584810723",
+    "raw_sha256": "4a2d6a6261b0ab9a3cbe534c5016af5baa06b048a4702b6622534dd88bde8ec1",
+    "rgb128_sha256": "cb65312568511b7c281c7823fa111f233b52570f1b2bff78a8efadecfb1de617",
+    "dhash": [
+      2388542700806618675,
+      2388542700806618675,
+      2388542700806618675
+    ],
+    "source_group": "170c5bc537671c78dd0281a0e8a937f492697a122dfc673ffba8f142de752d1a",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/4550278535_dfdf7b74ef.jpg",
+    "species": "tulips",
+    "flickr": "4550278535",
+    "raw_sha256": "ca84541474fc4a11d8e218c839ef405d5dfff04532f7abf9091746385bb30b4b",
+    "rgb128_sha256": "dec29e186ddae3852388800c9e542f58ced03bc3e431d6bcb670b3d1e7af8c65",
+    "dhash": [
+      10386790963800558538,
+      1163418926945782730,
+      10386790963800558538
+    ],
+    "source_group": "d9d05aec52042a172cf6515a79e0bbe9ccf35fe420769cfc39f34931b75744c2",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/16862351376_f0fcc6fc91_n.jpg",
+    "species": "tulips",
+    "flickr": "16862351376",
+    "raw_sha256": "2a9d1573c04d7fbef3986853996d935a3895d0b193ff2b71bc81b31a74c4f94a",
+    "rgb128_sha256": "4ac9fa9c23ddb64295cc21e421b0512e7916a1e9d9deefa6949a4cb332f16044",
+    "dhash": [
+      17350877311549393992,
+      17350877311415176264,
+      17350877311415176264
+    ],
+    "source_group": "57bc954bef2997ac47b9733cbba7539ea9f5f9aa4c9a180fb352be7effa21965",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/14103897845_7986002615.jpg",
+    "species": "tulips",
+    "flickr": "14103897845",
+    "raw_sha256": "1e826b5df67a53c92e5a407304f760efde1056d1628b1fa09c0406a6bfff0ba4",
+    "rgb128_sha256": "44bc2a21333107ebad7084fa661ad33e78b16f16ba056849482f0ca5e96f58ea",
+    "dhash": [
+      2302994004265720,
+      2302994004265720,
+      2302994004265720
+    ],
+    "source_group": "171e9564628d1ff4ba80be5ae1e15fba230cb188f9216013ba4137974b8a85ed",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/3502251824_3be758edc6_m.jpg",
+    "species": "tulips",
+    "flickr": "3502251824",
+    "raw_sha256": "0c2db259aac0c8ce3673701fcd73908ba0fe462396e7186501f4d7ee86396e98",
+    "rgb128_sha256": "6e686b5d7cf9c33ecb9dc5dc80528eb57c2914ad291c16121a2d3da044eac58a",
+    "dhash": [
+      4245998601973798170,
+      4245998601973798170,
+      4245998601973798170
+    ],
+    "source_group": "345e9f47e32718110ac6257b989686007a0876dbccfa74f132998b9c536f404e",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/14067456066_87e15792d0.jpg",
+    "species": "tulips",
+    "flickr": "14067456066",
+    "raw_sha256": "5f7976409a22d45791c86b00fd8e8377d888dcb2b94b6c3af48e0d21ea837e69",
+    "rgb128_sha256": "fa1a5c66bdf927f86fa6f9864366dd1aabd3881344366b4447a49ae9159925f6",
+    "dhash": [
+      11138127021867634940,
+      11138127090587111676,
+      11138127090587111676
+    ],
+    "source_group": "08048ab42141b8c914f4f265690cb4410e8e45c2a217881e2762662e74f4d3ad",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/135994133_4f306fe4bf_n.jpg",
+    "species": "tulips",
+    "flickr": "135994133",
+    "raw_sha256": "1cc647c2092a4dc178129bd86de1c5127be6c769a3bba495fb9524795c74b86d",
+    "rgb128_sha256": "c73028d2a158fe333529ab8012bf51605b9c10256a2cccc43e8feb0ed389bb7e",
+    "dhash": [
+      8680744438646036828,
+      8680744438646036828,
+      8680744438646036828
+    ],
+    "source_group": "e897ea0286d20f69fea2f073898b690d1d9db4ba1a02107e7bbbe9e06319a330",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/13197345653_0f685b3c97_n.jpg",
+    "species": "tulips",
+    "flickr": "13197345653",
+    "raw_sha256": "0d4e61be3aa704c68b4ffce2ca61e8ef195b6167254dbb485b8b9bafc38066ee",
+    "rgb128_sha256": "fdbe9acc1b5073f21a3228c88dc466ebedc8c8be9b2c630c982de9d2904b1789",
+    "dhash": [
+      40136240449098900,
+      40136240449098900,
+      40136240449098900
+    ],
+    "source_group": "211637fd55e1c28b194d791d2eae27f2bbb92a587386925950834cc8078d8b99",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/3540595981_73f14d1227_n.jpg",
+    "species": "tulips",
+    "flickr": "3540595981",
+    "raw_sha256": "17f1015cb8117943fe4539762c01453b8caa632a8f2148db669a633c460fd0f2",
+    "rgb128_sha256": "a2093dae37560e168ca9d06dbbd2019d1c31a877ac9e8c42188e236728be1c30",
+    "dhash": [
+      16208649906337999341,
+      16208649906337999277,
+      16208649906337999341
+    ],
+    "source_group": "b25a43ba2498c0d35544007682c0b9594bd34b4e21b88ed43a70af1fa22190b1",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/8838354855_c474fc66a3_m.jpg",
+    "species": "tulips",
+    "flickr": "8838354855",
+    "raw_sha256": "5352982c52f0b94d9cceded29c06f5bdc670740bf0a7c45e9ae4479baa6a08fb",
+    "rgb128_sha256": "3897a541b245cd1e9a43668f2ce2bf72dcaf13e82b7a752cd0bf30dd7b8ea1ec",
+    "dhash": [
+      8680953199372335152,
+      8680953199372335152,
+      8680953199372335152
+    ],
+    "source_group": "64677e650d8850ff394fbb2518d221b810ef6ebcbae290e9ef28503595c5866c",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/16862374316_4135908d4c_m.jpg",
+    "species": "tulips",
+    "flickr": "16862374316",
+    "raw_sha256": "ea7f4e471a66bfe2b6babb63381b394b2c04e0c0a3e7fd7e735253f5711f5fec",
+    "rgb128_sha256": "5ce5467c77bb316c2967490eaf943886f399e618fb959a7a8fb4cf9d0b1df0eb",
+    "dhash": [
+      2317142522049640624,
+      2317142522049640624,
+      2317142522049640624
+    ],
+    "source_group": "cee113420ea45434d69a0cf15efe1e9da60e9d433d8639587bf074b0325bab63",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/2220085701_896054d263_n.jpg",
+    "species": "tulips",
+    "flickr": "2220085701",
+    "raw_sha256": "99e1a6c63fd9a0f78355cc3a6a8a9e7c2b37f396083266e4223dc01363736668",
+    "rgb128_sha256": "5d9c421897c1b8c9ed831a5c86e1fee1f5816e65f07dcd1f67b71a1e946209c4",
+    "dhash": [
+      4267505040293022410,
+      4267505040293022410,
+      4267505040293022410
+    ],
+    "source_group": "2c035a9509c12e840393c858df6428cba3faeb73a9709e749bfbde2095c87330",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/38287568_627de6ca20.jpg",
+    "species": "tulips",
+    "flickr": "38287568",
+    "raw_sha256": "3fd1768e4e11442576b024be8ccc384ec6455c785f71594c61c63436587cf259",
+    "rgb128_sha256": "31c8f9d585b286376ba7e139d9e820c49b93594eb89fa51a1d0599b612466d46",
+    "dhash": [
+      17339604819022145485,
+      15033761809808451533,
+      15033761809808451533
+    ],
+    "source_group": "e626adcf2a88e87a2aaceac7177793be731d8597d5cb9becae0c65627ff68887",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/3213012716_b4c0f7db88.jpg",
+    "species": "tulips",
+    "flickr": "3213012716",
+    "raw_sha256": "1d6cdaec88a56c9d91813977175bb784955db64e135a345dc6ff1194449b7ffe",
+    "rgb128_sha256": "c2f4c1304af10700a18ea4d7d2e3d582a78d2afbb9367686fdb21ede60faba2c",
+    "dhash": [
+      14684653097061236723,
+      14684635504875192307,
+      14684635504875192307
+    ],
+    "source_group": "213eb52716f7e547b0919229b43eb3fdc7b570daa876c164f9fa17e09bb7ca9e",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/4644110077_ff252cd7c4.jpg",
+    "species": "tulips",
+    "flickr": "4644110077",
+    "raw_sha256": "c13ce04321bc1d19542e4404e6d22aa8a26bf3b95b4c8c2d7db16a51a1e2f863",
+    "rgb128_sha256": "5104e42ad1bd2e43f228287cab898f2a7fbd10430efb2b80e49453a6f2101d61",
+    "dhash": [
+      12839816073141477584,
+      10533973063927783632,
+      10533973063927783632
+    ],
+    "source_group": "6fe0c534e6ada53cc7c0c669317938fb49501737938b52c66490fb186cf5c8cc",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/4522764992_e9d70b82c1_m.jpg",
+    "species": "tulips",
+    "flickr": "4522764992",
+    "raw_sha256": "145ab146762cd7f5c15efeba94e4c5b47fa058f9852c54942db19c38b7b0dbcb",
+    "rgb128_sha256": "a2bce892b36a4c8f0306be4f3954e45effe571520b16fa361eeb0ef55b3f1708",
+    "dhash": [
+      6402087736995792582,
+      6402087736995792582,
+      6402087736995792582
+    ],
+    "source_group": "fb387508d651f48176758e5c0ac8748c3718fe1e2a2578c5ba70ccaeb9130e0f",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/7166644048_b00a14f01b.jpg",
+    "species": "tulips",
+    "flickr": "7166644048",
+    "raw_sha256": "3eb59b1d40b997e424fdd5bcfad4294aaed8bada2e1ff3c4c037efccb2121460",
+    "rgb128_sha256": "34c7fb5dbe7045f505916ab1c8410766bdfac25a817ba35066d21ea3feb3e0a4",
+    "dhash": [
+      17353198611506551584,
+      17353198611506551584,
+      17353198611506551588
+    ],
+    "source_group": "a63249b026823d44ce13d7159357879249381ed11d0102294c5329550d6e323c",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/13910479407_936fd3122d.jpg",
+    "species": "tulips",
+    "flickr": "13910479407",
+    "raw_sha256": "55212b3c512504ad3308cd816baea038029b0d576ba3a0511af17a0a81b9458f",
+    "rgb128_sha256": "dc14a78d3bb26ebeef754c084305b3c9192ca4c7fdc7bb8c729d19e482e684d1",
+    "dhash": [
+      4357401525654873492,
+      4357401525654873492,
+      4357401525654873492
+    ],
+    "source_group": "900e2a42b8acc7b13914752bb73124fffd03c0ff486137377d2141e01f987af8",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/9444202147_405290415b_n.jpg",
+    "species": "tulips",
+    "flickr": "9444202147",
+    "raw_sha256": "045d127c7f98d6eef14bfbb47a872e1cad00085fcf883ff2f634d47b57274fd0",
+    "rgb128_sha256": "f897df409b704edcaf0eef55a96dded272814783caa86dd502306fee080c8cf8",
+    "dhash": [
+      1320896957426622866,
+      1320896957426622866,
+      1320896957426622866
+    ],
+    "source_group": "f7c64a384d52d320a0531b45120f7c74bb13dff161cb28c90f9bf8c811be73be",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/14087792403_f34f37ba3b_m.jpg",
+    "species": "tulips",
+    "flickr": "14087792403",
+    "raw_sha256": "12ebdaae175750cb082382c367db6eaaa25c83593db5425e62a302aa27b5a914",
+    "rgb128_sha256": "c4fb4ea18408dd4255c50d104b85e5e852bf54508fc7134199626923dc37c9c6",
+    "dhash": [
+      17357983410330377667,
+      17357983410330377667,
+      17357983410330377667
+    ],
+    "source_group": "0de3aa5340f056cf452a2d6760e21913432fc43836e950736e73b208334e30ef",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/4497976955_3f8c2a21c1_m.jpg",
+    "species": "tulips",
+    "flickr": "4497976955",
+    "raw_sha256": "c955713e9cb634d95c103708604d9c06e41ee02a2957ff29bcad4d6d81d8c115",
+    "rgb128_sha256": "c5cb4c6a20c85a54db071451e1cd304d10d514563d17f3606399768dd91fde30",
+    "dhash": [
+      6212203787812533568,
+      6212203787812533569,
+      6212203787812533568
+    ],
+    "source_group": "6ec7aa56ce805d5db7d80625d51ba7037f9da74c23af7dcc7f63672aaced2239",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/10995953955_089572caf0.jpg",
+    "species": "tulips",
+    "flickr": "10995953955",
+    "raw_sha256": "ab6fc9dfef4910fe2e69fa4fd1b69b0c932cc05619407274014e410a81f17b05",
+    "rgb128_sha256": "037b1dc381a8c6d702f80d96a259779f728a5c3a6041c5ddbf2a5044c0d65629",
+    "dhash": [
+      9013176886938211875,
+      9013176886938211875,
+      9013176886936114723
+    ],
+    "source_group": "7f93019f4d9b1fca6fe67733ae003ea55dd2f05b8065fa682175959c9dab04f7",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/4838669164_ffb6f67139.jpg",
+    "species": "tulips",
+    "flickr": "4838669164",
+    "raw_sha256": "f6fd00ca94a2922da19f115bd364d9f453014de74d59ab4bde164f72552255d7",
+    "rgb128_sha256": "d6a2e31c6d59ee9c6d47f61cd54e7582e0bf46043842a488bfa72b3fcd9eb28d",
+    "dhash": [
+      17884977677897868912,
+      17884973279851357808,
+      17308512527547934320
+    ],
+    "source_group": "62f2ede0f4acd7060e621c072817c19650ae28aefa47e86a9bff11d1d9cd24d9",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/16265883604_92be82b973.jpg",
+    "species": "tulips",
+    "flickr": "16265883604",
+    "raw_sha256": "030ab25d1009d57da11eaceafcbe627c5d3e179c422fb04a4f05b2a8832603fa",
+    "rgb128_sha256": "d3e380b909e2b1d883ef57b982be351cc4a82c773d86a3a91fd1c1824c63ca2c",
+    "dhash": [
+      7263307160445274164,
+      7839767912748697652,
+      7263307160445274164
+    ],
+    "source_group": "ca57b0d02a517bb02d693fb3a976f7e50eee6aa97211001a5f0c4e6097a24639",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/16062072523_1be3c0b61f.jpg",
+    "species": "tulips",
+    "flickr": "16062072523",
+    "raw_sha256": "287584dd709678f10c78ca8fc8bff12465f7b26616bb88a1832392e026f0966a",
+    "rgb128_sha256": "ef207a6ceec079e101c7abbbaea0847831e165f8c8c705b07617ae8223b993d1",
+    "dhash": [
+      10163389163281806951,
+      10163389163281806951,
+      10163389163281806951
+    ],
+    "source_group": "a9aa6d6a28e490d039c9dbed38b25403014cd0651190053a86fbfd1c5ffe69bc",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/3516269489_cef36e87a6.jpg",
+    "species": "tulips",
+    "flickr": "3516269489",
+    "raw_sha256": "e68bd949d4f2542d0a18f10a1c0e9168197052641cc75b7a94009f9ff160d933",
+    "rgb128_sha256": "3c6d470c9357b4f47e54da8f7ac2a1d7725c21624c7cd93755b097a80e645edd",
+    "dhash": [
+      11703530367894972709,
+      11702965218918295845,
+      11702965218918295845
+    ],
+    "source_group": "b4d50ec362e8abd511ab8986ee45991d5144f6bb007312c1fff489e3baed6c24",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/4681062529_36186617d9.jpg",
+    "species": "tulips",
+    "flickr": "4681062529",
+    "raw_sha256": "5e33f1fa7e4ffed0dd2f2994032c8a06ab1dc4caf5373bf61e843d4b3ebcfe88",
+    "rgb128_sha256": "a41b37716e4bc302d6fe55b4ccc7aec85b1f447f414cdb6617cec4dea70ff55f",
+    "dhash": [
+      10150789068340904992,
+      10150789068340904960,
+      10150789068340904992
+    ],
+    "source_group": "5d9cbc01cadc200eedfc27241ae84dc505705bf8ad4194ee58f50f8984de147b",
+    "group_size": 1
+  },
+  {
+    "archive_member": "flower_photos/tulips/13539384593_23449f7332_n.jpg",
+    "species": "tulips",
+    "flickr": "13539384593",
+    "raw_sha256": "be5a763e83a98d3fd4b0b1375c16b14880a31aa30d4462e364d98998c6c65072",
+    "rgb128_sha256": "d7f4986e52bec9e9819781569631427230bdd7e1333b94c7218b2773037a7a0e",
+    "dhash": [
+      9392106840404670202,
+      9392106840404670202,
+      9392106840404670202
+    ],
+    "source_group": "a450d8a18a308d963eabebee97f933a0fb0f42c4ac760ef233e87d94eb7decd3",
+    "group_size": 1
+  }
+]
