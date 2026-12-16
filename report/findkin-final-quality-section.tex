@@ -1,0 +1,89 @@
+\section{Frozen retrieval audit}
+The independent LFW cohort yielded Rank-1 of 25/100, Rank-5 of
+53/100 and mean average precision of 0.289. The validation result
+was 34/80 at Rank-1. The gallery grew from 80 to 100 views, and
+the cohort changed following model selection. The difference cannot
+isolate the contribution of individual causes.
+Development genuine and impostor median cosines were 0.476 and
+0.100 respectively, with an impostor 90th percentile of 0.551.
+This overlap is material after maximizing across many reference views.
+At the validation-frozen cutoff, the independent results contained
+three correct enrolled accepts, seven wrong enrolled accepts, 90
+enrolled rejections and 9/150 unknown accepts.
+The correctness AUROC was 0.643. Logistic Brier score was 0.100,
+versus 0.098 for a constant validation prevalence.
+Scores remain similarities for human examination.
+
+The 24-epoch encoder reduced the training objective from 6.096
+to 2.983 and development retrieval NLL from 3.644 to 2.588.
+The performance gap is consistent with incomplete discrimination
+and limited transfer to new identities. The curves do not establish
+a late-epoch overfitting diagnosis.
+The paired historical shifted probes fell from 23.75\% to 12.50\%
+at Rank-1, and all 80 shifted probes were rejected.
+The earlier 48 px ablation averaged 10.83\% Rank-1 against
+12.08\% for 64 px across three seeds. Larger resolutions were
+not tested for retrieval. The frozen FP32 checkpoint is 646,622
+bytes and takes 1.17 ms per processed input in the archived
+model-only CPU measurement.
+
+\section{Supplementary image-quality classification}
+This experiment classifies controlled image degradation in flower
+crops. A new source-level split from TensorFlow Flowers used
+240 training, 60 validation, 60 ordinary test and 60 separate
+shift sources with four conditions per source. The sample excludes
+sources and screened near-duplicates from the earlier Flowers
+study. The shifted cohort pairs ordinary degradations with motion
+blur, gamma dimming and milder, grid-displaced JPEG artifacts.
+The unaltered control is identical within each pair.
+
+The six-feature logistic baseline models luminance, local variation
+and JPEG boundaries. Two scratch CNNs use cross-entropy and AdamW
+at learning rate 0.003 with 12 epochs of budget. The second
+uses stride-1 convolutions and preserves a coarse spatial grid.
+ImageNet-initialized ResNet18, EfficientNet-B0 and MobileNetV3-Small
+\cite{resnet,effnet,mobile} use newly fitted linear heads, trained at learning rate 0.008
+for up to 16 epochs. Batch size is 48 and weight decay is
+\(10^{-4}\). The MobileNet validation comparison covered cosine
+decay, dropout, horizontal flips, late fine-tuning and resolution.
+Its frozen 128 px recipe led validation macro F1 (0.909), versus
+0.819 at 96 px and 0.828 with late fine-tuning at 96 px.
+Checkpoints were frozen before held-out scoring.
+
+\begin{table}[!t]
+\caption{Non-identity quality classification on held-out sources.}
+\label{tab:quality-followup}
+\centering\scriptsize
+\begin{tabular}{lrrrr}
+\hline
+Model & Test acc. & Test F1 & Shift F1 & CPU ms\\
+\hline
+Statistics & .967 & .967 & .344 & 0.18\\
+Custom CNN & .529 & .458 & .346 & 0.48\\
+Texture CNN & .717 & .692 & .595 & 1.10\\
+ResNet18 & .808 & .811 & .566 & 6.45\\
+EfficientNet-B0 & .850 & .851 & .538 & 9.86\\
+MobileNetV3-Small & .854 & .853 & .563 & 4.74\\
+\hline
+\end{tabular}
+\end{table}
+
+The statistical classifier's JPEG recall declined from 60/60
+ordinary test examples to 1/60 under shift. The 11,188-parameter,
+52,382-byte Texture CNN had the highest observed shifted macro F1.
+It also mislabeled 31/60 unaltered shifted-cohort controls as JPEG.
+MobileNet offered higher ordinary accuracy among neural models
+and lower measured CPU forward time than ResNet18 and EfficientNet.
+Latency excludes decoding and preprocessing, including baseline
+feature extraction. These results use one seed, one flower
+archive and mutually exclusive artificial degradations. The
+experiment has no validated warning operating point for FindKin
+uploads. The quality classifiers were kept out of the application.
+The dataset is documented at
+\url{https://www.tensorflow.org/tutorials/load_data/images}.
+
+The Flowers archive has CC BY photos and lists their creators \cite{flowers}.
+The exact weight downloads \cite{vision,weights} and SHA-256s are
+recorded in the run configuration. TorchVision notes that weight terms
+may differ from the code license. Redistribution permission for these
+particular weight files was not verified. The files stay local.

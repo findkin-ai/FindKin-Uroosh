@@ -1,0 +1,122 @@
+{
+  "input": "generated fixture inputs",
+  "results": [
+    {
+      "scenario": "missing-first",
+      "expected": "Attach both originals to their own reports, observe the metadata suggestion decision, exercise reviewer notifications and check persistence after restart.",
+      "actual": "Both reports and their attachments were verified, and review/tracking persisted. Related suggestions: 1.",
+      "status": "PASS",
+      "wall_ms": 905.499
+    },
+    {
+      "scenario": "found-first",
+      "expected": "Attach both originals to their own reports, observe the metadata suggestion decision, exercise reviewer notifications and check persistence after restart.",
+      "actual": "Both reports and their attachments were verified, and review/tracking persisted. Related suggestions: 1.",
+      "status": "PASS",
+      "wall_ms": 864.357
+    },
+    {
+      "scenario": "unrelated-different",
+      "expected": "Attach both originals to their own reports, observe the metadata suggestion decision, exercise reviewer notifications and check persistence after restart.",
+      "actual": "Both reports and their attachments were verified, and review/tracking persisted. Related suggestions: 0.",
+      "status": "PASS",
+      "wall_ms": 876.692
+    },
+    {
+      "scenario": "unrelated-similar",
+      "expected": "Attach both originals to their own reports, observe the metadata suggestion decision, exercise reviewer notifications and check persistence after restart.",
+      "actual": "Observed a false suggestion for intentionally unrelated fictional reports with matching metadata; dismissal persisted and produced no reporter notices.",
+      "status": "PASS",
+      "wall_ms": 862.333
+    },
+    {
+      "scenario": "research",
+      "expected": "Run the frozen development examples and uploaded image path, verify cutoff handling, reject a corrupted payload and check robustness.",
+      "actual": "Both frozen decisions, uploaded image processing (1), invalid input and live perturbation verified.",
+      "status": "PASS",
+      "wall_ms": 429.141
+    }
+  ],
+  "timings": {
+    "CNN model and ranking (server-reported)": {
+      "count": 1,
+      "median_ms": 1.5579999999317806,
+      "max_ms": 1.5579999999317806
+    },
+    "authorized attachment": {
+      "count": 8,
+      "median_ms": 2.798,
+      "max_ms": 7.455
+    },
+    "case directory": {
+      "count": 8,
+      "median_ms": 3.811,
+      "max_ms": 5.124
+    },
+    "corrupted image rejection": {
+      "count": 1,
+      "median_ms": 1.199,
+      "max_ms": 1.199
+    },
+    "model info": {
+      "count": 1,
+      "median_ms": 1.781,
+      "max_ms": 1.781
+    },
+    "monitor after restart": {
+      "count": 4,
+      "median_ms": 16.9445,
+      "max_ms": 36.025
+    },
+    "monitor inbox": {
+      "count": 4,
+      "median_ms": 8.461500000000001,
+      "max_ms": 11.091
+    },
+    "prepared CNN inference": {
+      "count": 2,
+      "median_ms": 4.853,
+      "max_ms": 6.58
+    },
+    "private tracking": {
+      "count": 8,
+      "median_ms": 4.140000000000001,
+      "max_ms": 6.159
+    },
+    "record review": {
+      "count": 3,
+      "median_ms": 12.895,
+      "max_ms": 15.759
+    },
+    "research readiness": {
+      "count": 1,
+      "median_ms": 6.038,
+      "max_ms": 6.038
+    },
+    "research robustness": {
+      "count": 1,
+      "median_ms": 6.877,
+      "max_ms": 6.877
+    },
+    "reviewer entry": {
+      "count": 8,
+      "median_ms": 5.5725,
+      "max_ms": 10.852
+    },
+    "submit report": {
+      "count": 8,
+      "median_ms": 12.006499999999999,
+      "max_ms": 27.8
+    },
+    "unauthorized attachment": {
+      "count": 8,
+      "median_ms": 1.2895,
+      "max_ms": 1.614
+    },
+    "uploaded CNN inference": {
+      "count": 1,
+      "median_ms": 3.929,
+      "max_ms": 3.929
+    }
+  }
+}

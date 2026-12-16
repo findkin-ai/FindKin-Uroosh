@@ -1,0 +1,541 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{graphicx,booktabs,amsmath}
+\usepackage{hyperref}
+\graphicspath{{results/lfw/study/}{results/lfw/tuning-v2/}{results/lfw/compliance/}{../results/lfw/study/}{../results/lfw/tuning-v2/}{../results/lfw/compliance/}}
+\title{FindKin: Accuracy, Robustness and Trust in Held-Out Facial Image Retrieval}
+\author{\IEEEauthorblockN{FindKin project contributors}
+\IEEEauthorblockA{AI341 Deep Neural Networks, Fall 2026\\Ghulam Ishaq Khan Institute}}
+\begin{document}
+\maketitle
+\begin{abstract}
+FindKin ranks face-image candidates for independent review and offers an
+abstention status. A tuned CNN reached 42.5\% Rank-1 on original validation
+versus 13.75\% for the baseline, and 25/100 on a separately reserved fresh
+test. Its frozen gate accepted 3/100 correct enrolled queries and 9/150
+unknowns. In a separate paired evaluation of the original locked probes,
+darkening plus blur reduced tuned Rank-1 from 23.75\% to 12.5\%. Every
+model rejected every shifted probe. Development channel slimming reduced
+latency but raised unknown acceptance to 88\%. INT8 reduced serialized
+size, slightly degraded ranking and increased measured latency. The
+evidence supports an educational prototype with weak operational rejection.
+\end{abstract}
+
+\section{Decision and requirements}
+FindKin models a university safeguarding or volunteer response team prioritizing voluntarily enrolled candidate photos for manual review.
+A visual reviewer needs a short list and high retrieval recall. An ethics
+reviewer needs restricted access and low false acceptance. An operator needs
+short CPU latency and a small model. We rank our targets (1) suppress wrong
+accepted candidates and show explicit abstention, (2) retain useful candidates (measure Rank-1 and Rank-5; maximize correct enrolled accepts under the validation FAR ceiling),
+and (3) keep embedding inference below 100 ms and 25M parameters. We attempt
+a validation unknown FAR at most 5\% and treat the suggested ECE of 0.10 as a
+diagnostic assessed alongside Brier score and bin counts. No numerical minimum was predeclared for Rank-1 or Rank-5. Coverage
+conflicts with preventing false accepts. LFW has no defined high-cost identity group.
+The suggested 75\% shifted macro-F1 target was missed.
+
+\section{Data and protocol}
+We used the funneled LFW research release \cite{lfw,funneled} via scikit-learn's
+checksum-pinned archive \cite{archive}. The 13,233 RGB images (250 by 250)
+cover 5,749 identity directories. No image failed decoding and no exact
+decoded duplicates were found. A 64-bit dHash and thumbnail difference screen
+flagged three near-duplicate pairs, all within identities. We excluded one
+view per pair. There were 4,069 singleton identities and one identity with
+530 original views. After filtering, 311 identities retained at least six
+views. Equal counts per selected role address imbalance within the experiment
+and narrow its population. Raw photos and identity paths stay local. This
+custom retrieval protocol is distinct from the published LFW pairs task.
+
+Split seed 42 fixes five disjoint identity groups. In training, 120 identities
+contribute six photos each. Validation and clean test each use 40 enrolled
+identities with two gallery and two distinct probe photos each, and 100 other
+identities with one unknown probe each. Two further distinct views per test
+enrolled identity form the 80-image locked companion for 0.55 intensity and
+five-pixel box blur. Manifests and selected raw image bytes are hash-bound.
+The locked companion was subsequently evaluated once with a predeclared protocol. Training seeds
+are independent of the fixed split and evaluation galleries are equal in size.
+
+\section{Architecture and baselines}
+Following standard convolutional design \cite{lecun}, three same-padded $3{\times}3$ convolution blocks use 32, 64 and 128 channels.
+Batch normalization and ReLU follow each convolution. The first two blocks
+include $2{\times}2$ max pooling, reducing spatial size from 64 to 32 to 16.
+Global average pooling produces 128 features. A linear layer projects to
+128 coordinates. L2 normalization gives $z=f(x)/\|f(x)\|_2$. Retrieval ranks
+gallery embeddings by $z_q^\top z_g$.
+
+A separate 120-class linear head sees $16z$ during training. The scale
+allows normalized inputs to produce larger logits. Adam optimizes mean
+cross-entropy for three epochs, learning rate $10^{-3}$ and batch size 32.
+The 110,208-parameter embedding checkpoint omits the head. Input is bicubic
+resized RGB divided by 255. For seed 42, cross-entropy moved
+$5.102\to4.647\to4.415$ and epoch-three training accuracy reached 5.69\%.
+These measurements do not establish that three epochs are sufficient.
+
+Controls are the same CNN at initialization and normalized mean RGB from
+four corner patches. Both use the same gallery and queries. Corner patches
+can contain foreground. In preliminary synthetic runs the trained CNN,
+untrained CNN and color control each reached 18/18 clean Rank-1 in all
+three seeds. The old 0.5 cutoff accepted every unknown probe. The earlier
+zero-rank case had no matching gallery identity for any query.
+
+\section{Ablations and results}
+Table~\ref{tab:ablations} uses validation only. Each variant changes one
+factor from the 64px, 128-dimensional reference and keeps the same split.
+The three training seeds are 42, 123 and 2026. The reference ties the 64-d
+variant on mean Rank-1 and wins on the prespecified mAP tiebreak.
+The representative test seed is 42. Differences are small relative to
+seed variability. Clean test results were obtained after selection and
+operating point freezing.
+
+\begin{table}[ht]\centering
+\caption{Validation mean $\pm$ sample SD over training seeds.}
+\label{tab:ablations}
+\begin{tabular}{@{}lrr@{}}\toprule
+Variant & Rank-1 (\%) & mAP (\%)\\\midrule
+Reference & $12.08\pm4.02$ & $16.01\pm1.31$\\
+48px input & $10.83\pm2.60$ & $16.04\pm0.59$\\
+64-d embedding & $12.08\pm3.61$ & $15.38\pm0.99$\\
+Random horizontal flip & $11.67\pm3.82$ & $15.88\pm1.13$\\
+Label smoothing 0.1 & $11.67\pm4.73$ & $16.00\pm1.44$\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]\centering
+\caption{Clean test on 80 enrolled and 100 unknown probes.}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Model & Rank-1 hits & Rank-5 hits & mAP & FAR\\\midrule
+Trained reference & 3 & 15 & .1004 & .06\\
+Untrained CNN & 2 & 15 & .0887 & .01\\
+Corner RGB & 2 & 14 & .0829 & .00\\\bottomrule
+\end{tabular}
+\end{table}
+
+Rank-$K$ requires either genuine gallery image among the first $K$.
+AP averages precision at the two genuine ranks and mAP averages AP over
+enrolled probes. Unknown queries have no genuine rank. The trained CNN
+gained one first-place hit versus either control and tied the untrained
+CNN at Rank-5. This is weak evidence of improved retrieval.
+
+\begin{figure*}[ht]\centering
+\includegraphics[width=.84\textwidth]{training-ranking-calibration.png}
+\caption{Training, validation ablations, clean cumulative match and candidate reliability. Reliability marker area reflects bin count.}
+\end{figure*}
+
+\section{Abstention and calibration}
+We maximize validation correct enrolled acceptance subject to empirical
+unknown FAR of at most 5\%, breaking ties toward the higher cutoff.
+The selected cutoff was 0.982151. On validation it accepted 5/100
+unknowns and 3/80 enrolled queries correctly. On clean test it accepted 6/100
+unknowns and rejected 75/80 enrolled probes. The remaining five enrolled
+probes were accepted as the wrong identity. All 11 accepted probes were
+wrong. A 100-query unknown validation set has one-percentage-point
+granularity. Its empirical ceiling does not bound unseen FAR.
+
+Calibration compares estimated probabilities with observed correctness \cite{guo}. Here the target is top-candidate correctness, counting unknowns as
+incorrect outcomes. The raw comparator maps cosine via $(s+1)/2$ and had
+test ECE 0.9567. A validation-fitted logistic map reached ECE 0.0468 and
+Brier loss 0.01921. A constant probability equal to validation prevalence
+gave lower Brier loss (0.01836). This illustrates the distinction between
+small aggregate calibration error and useful correctness discrimination.
+The interface shows cosine and cutoff status.
+
+\section{Efficiency and robustness}
+The CPU build used Python 3.13.7, Torch 2.14.1+cpu and four threads.
+The timings use 80 forwards after a warm-up, excluding resize and search.
+The separately timed reference seeds took 9.1 and 10.9 seconds including
+validation and artifact saving. The reused seed-42 anchor has no recorded
+training timer.
+
+\begin{table}[ht]\centering
+\caption{Efficiency strategies on the same clean probes.}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Variant & KiB & ms & Rank-1 & FAR\\\midrule
+FP32 reference & 439.5 & 1.00 & .0375 & .06\\
+64-d projection & 407.2 & 1.16 & .0250 & .09\\
+48px input & 439.5 & 0.75 & .0375 & .06\\
+Dynamic linear INT8 & 392.2 & 1.25 & .0375 & .09\\\bottomrule
+\end{tabular}
+\end{table}
+
+INT8 dominates by state size and Rank-1, including versus the smaller
+embedding. It is slower and accepts more unknowns. The 48px setting has
+the lowest latency at the same Rank-1, with lower Rank-5 (13/80 versus
+15/80). Including latency or rejection therefore changes the trade-off.
+
+Query-only darkening, blur, JPEG and occlusion left Rank-1 at 3/80, while
+unknown FAR changed to 4\%, 0\%, 9\% and 2\%. Grayscaling query and gallery
+raised Rank-1 to 4/80 and FAR to 78\% at the fixed RGB cutoff. This exposes
+score-scale sensitivity. Stable Rank-1 at a low floor does not imply
+robustness. These results are clean-probe stress tests. The later paired shift uses separate locked probe photos.
+
+\begin{figure*}[ht]\centering
+\includegraphics[width=.84\textwidth]{robustness-efficiency.png}
+\caption{Fixed-model stress checks and size versus clean Rank-1.}
+\end{figure*}
+
+\section{Failures and explanation}
+Table~\ref{tab:cases} presents five observed cases and hypotheses to test
+on independent development data. Grad-CAM \cite{gradcam} attributes the
+query's cosine against its top gallery embedding using gradients at the
+last convolution. Attribution supports inspection. It cannot establish the
+cause of an error.
+
+\begin{table*}[ht]\centering\small
+\caption{Five clean-test failures and candidate remedies.}
+\label{tab:cases}
+\begin{tabular}{@{}rlrp{8.4cm}@{}}\toprule
+Query & Observation & Cosine & Evidence and proposed follow-up\\\midrule
+167 & Unknown accepted & .99127 & An impostor exceeds the cutoff despite the missing identity. Test explicit impostor supervision on independent validation.\\
+29 & Correct Rank-1 rejected & .98047 & Correct candidate falls just below cutoff. Better separation is needed before accepting more queries.\\
+16 & Wrong enrolled candidate accepted & .98812 & Genuine rank 10. A strong impostor can defeat thresholding. Test a retrieval objective and separate validation.\\
+78 & Near tie at the top & .89771 & Margin 0.00029 and genuine rank 67. Margin may flag ambiguity but cannot correct the ranking.\\
+31 & Genuine rank 59 & .97085 & High cosine with the impostor hides poor rank. Test view augmentation with new validation evidence.\\
+\bottomrule\end{tabular}
+\end{table*}
+
+\begin{figure*}[ht]\centering
+\fbox{\small Attribution figure available in the course edition.}
+\caption{Cosine-targeted attribution for the five cases in listed order. No original face pixels are shown.}
+\end{figure*}
+
+\section{Prototype and reproduction}
+Gradio returns up to five distinct candidates and a cosine threshold
+status. The local demo uses the saved validation gallery and a verified
+operating point tied to the exact checkpoint. The repository records fixed
+configurations, manifests, checkpoints, environment and a results notebook.
+Historical synthetic and CelebA evidence is preserved. The authorized
+identity annotation for training CelebA remains pending.
+
+
+\section{Learning follow-up and one-time fresh evaluation}
+A reproduced first optimizer step gave the first convolution a gradient
+L2 norm of 1.116 and changed its parameters by 0.0294 in L2 norm. The
+original embeddings had unit norm. On validation, genuine versus impostor
+median cosine was .763 versus .698, and pair AUROC was .604. Top-score
+tails overlapped. Unseen validation labels have no classifier output.
+The development curves track retrieval NLL, the negative log probability
+of the genuine gallery set with score scale fixed at 16, alongside Rank-1
+and mAP. Extended cross-entropy with AdamW and cosine decay reached 30.0\%
+validation Rank-1 at epoch 21, after which training accuracy continued
+improving faster than validation retrieval.
+
+We reserved 50 fresh enrolled identities and 150 unused singleton unknowns
+before expanding training from 720 images of 120 identities to 2,219 images
+of 260 identities. Earlier validation and test identities were excluded from
+expansion and from the new evaluation. The fresh gallery has 100 photos.
+The old 80-photo gallery and old test cohort are different, so their
+Rank-1 values are not a paired comparison.
+
+The spatial CNN uses a $2\times2$ adaptive average pool over 128 maps,
+giving 512 pooled features projected to a unit 128-dimensional vector.
+Balanced batches choose 16 identities and three views per identity,
+with flip, brightness and contrast augmentation. Flips encourage
+view-direction tolerance. Brightness factors $[0.7,1.3]$ and contrast
+factors $[0.8,1.2]$ represent moderate lighting and exposure variation.
+The final recipe did not isolate their effects. The three-seed baseline
+flip and label-smoothing (0.1) arms each averaged 11.67\% Rank-1 versus
+12.08\% for the reference. Neither shows an isolated gain. The tuned
+model retained hard targets and used AdamW decay $10^{-4}$ to limit
+weight growth. Decay was not independently ablated. The selected loss,
+informed by triplet embedding work \cite{facenet}, is
+cross-entropy plus $0.5L_{\rm triplet}$, with
+$L_{\rm triplet}=[d(a,p_{\rm hardest})-d(a,n_{\rm closest})+0.20]_+$ and
+$d(u,v)=2-2u^\top v$ for unit embeddings. Batch-hard mining picks the
+furthest positive and nearest negative. Supervised contrastive learning
+instead uses all same-identity positives. CosFace subtracts a margin from
+the angular classifier's target logit before scaling.
+
+\begin{table}[ht]\centering
+\caption{Follow-up validation on the same original identities.}
+\begin{tabular}{@{}lrr@{}}\toprule
+Spatial objective & Rank-1, seeds 42 / 123 & mAP, seeds 42 / 123\\\midrule
+Cross-entropy & .3750 / .3875 & .368 / .369\\
+Sup. contrastive & .4375 / .3250 & .411 / .360\\
+CosFace & .4000 / .3250 & .366 / .348\\
+Batch-hard triplet & .4250 / .3750 & .402 / .375\\\bottomrule
+\end{tabular}
+\end{table}
+
+Selection used clean mAP and Rank-1, brightness and grayscale mAP, grouped
+validation correct acceptance and excess unknown FAR. Latency broke ties.
+The selected triplet CNN achieved .830 validation pair AUROC versus .604 for
+the original. With 159,360 parameters, its CPU forward took approximately
+1.06 ms. Validation Rank-1 fell to 31.25\% under dimming and 23.75\% under
+blur. Both-side grayscale gave 28.75\% Rank-1 and 52\% unknown FAR at the
+frozen RGB cutoff. These are development diagnostics.
+
+We compared raw cosine, the gap to the next distinct identity, cohort
+normalization against other gallery scores, and logistic fusion on
+identity-grouped validation folds. Cosine yielded 11/80 correct enrolled
+accepts and 5/100 unknown accepts. Refit on all validation data, cutoff
+0.819485 yielded 12/80 and 4/100. Logistic calibration improved grouped
+validation Brier loss from .1541 (constant prevalence) to .1295. The
+architecture, seed-42 weights, input and cutoff were frozen before the
+fresh test. This test was executed once after explicit approval.
+
+\begin{table}[ht]\centering
+\caption{One-time fresh LFW evaluation.}
+\begin{tabular}{@{}lr@{}}\toprule
+Measure & Value\\\midrule
+Rank-1 / Rank-5 / mAP & 25\% / 53\% / .2887\\
+Correct enrolled accepts & 3 / 100\\
+Wrong enrolled accepts & 7 / 100\\
+Unknown accepts & 9 / 150\\
+Accepted precision & 3 / 19\\
+Correctness AUROC / AP & .6427 / .2502\\
+Fitted Brier / ECE & .09987 / .09139\\
+Constant-prevalence Brier & .09790\\\bottomrule
+\end{tabular}
+\end{table}
+
+Unknown FAR of 6\% exceeded the 5\% development target. Low ECE did
+not translate to better Brier loss than a constant control. The fresh
+result supports ranking signal with a weak acceptance operating point.
+The directly comparable same-cohort development result is 13.75\% to
+42.5\% validation Rank-1. The local demo uses the exact evaluated weights,
+frozen RGB cutoff and original \emph{validation} gallery. The original shift was still
+sealed when the independent fresh result was recorded. It was opened
+once afterward under the separate protocol described below. The
+tuned shifted macro-F1 is zero.
+
+\begin{figure*}[ht]\centering
+\includegraphics[width=.85\textwidth]{validation-diagnostics.png}
+\caption{Follow-up learning trajectories, genuine and impostor score overlap, and grouped validation rejection.}
+\end{figure*}
+
+
+\section{Compliance study on the frozen CNN}
+\subsection{Two efficiency strategies and Pareto analysis}
+Development uses the same original validation gallery, 80 enrolled queries,
+100 unknown queries, and the cutoff 0.819485. Structured slimming retains
+75\% of convolution filters by L1 magnitude, trims batch normalization and
+dependent inputs, and copies matching spatial projection columns. The three
+widths become 24, 48 and 96. No recovery fine-tuning was performed. Dynamic
+INT8 packs the final linear weights and quantizes its inputs dynamically.
+Logical counts include packed parameters. Each variant rebuilds a gallery.
+Timing on four CPU threads used batch-one 64px RGB, 20 warm-ups and the median
+of five rotated trials of 100 forwards, excluding preprocessing and search.
+\begin{table}[ht]\centering\small
+\caption{Validation efficiency. Rank-1 and FAR in percent.}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Variant & Params & KiB & ms & R1 & FAR\\\midrule
+FP32 reference & 159360 & 631.5 & 1.171 & 42.50 & 4.00 \\
+Slim FP32 & 102272 & 408.2 & 0.952 & 28.75 & 88.00 \\
+Linear INT8 & 159360 & 440.2 & 1.325 & 41.25 & 4.00 \\
+Slim + linear INT8 & 102272 & 265.0 & 1.114 & 28.75 & 88.00 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+INT8 lost 1.25 Rank-1 points, kept development FAR unchanged and cost
+latency. Slimming lost 13.75 points and accepted 88 unknowns out of 100,
+versus four for FP32. It changes the score distribution. At fixed
+cutoff, both slim variants miss the 5\% development target. For latency
+and Rank-1, reference FP32 dominates INT8 and slim FP32 dominates
+slim+INT8. For size and Rank-1, slim+INT8 dominates slim FP32. With all
+three axes together, all four are nondominated. The original tuned
+FP32 weights remain the reference.
+
+\begin{figure}[ht]\centering
+\includegraphics[width=\columnwidth]{development-pareto.png}
+\caption{Development Rank-1 versus size and latency.}
+\end{figure}
+
+\subsection{One-time paired locked shift}
+We verified the original and expanded training and validation roles, locked
+source hashes, and frozen checkpoint and cutoff bindings before scoring.
+The 40 locked enrolled identities are absent from training, validation
+and the fresh final cohort. The historical clean test had distinct probe
+photos of the same enrolled identities. Those results motivated the
+follow-up, and validation controlled model selection. No original clean
+or fresh final probes were rescored. The predeclared comparison uses the
+same 80 locked photos unmodified and with 0.55 brightness plus five-pixel
+box blur. It uses the same 80-image enrollment gallery. Seeded untrained
+CNN and corner RGB controls follow the same protocol. A receipt blocks
+repeat scoring.
+\begin{table*}[ht]\centering
+\caption{Original locked probes. All rates except mAP are in percent.}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Model & Paired clean R1 & Shift R1 & Shift R5 & Shift mAP & Paired clean macro-F1 & Shift macro-F1\\\midrule
+Trained CE & 13.75 & 5.00 & 21.25 & 0.091 & 5.00 & 0.00 \\
+Tuned triplet & 23.75 & 12.50 & 45.00 & 0.198 & 6.67 & 0.00 \\
+Untrained CNN & 7.50 & 1.25 & 13.75 & 0.073 & 0.00 & 0.00 \\
+Corner RGB & 2.50 & 2.50 & 15.00 & 0.088 & 0.00 & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+Tuned Rank-1 lost 11.25 points and trained CE lost 8.75. Every model
+rejected all 80 shifted queries, yielding zero macro recall and macro-F1
+with rejections. The 75\% shifted macro-F1 target was missed. The locked
+cohort has only enrolled identities, so shifted unknown FAR is undefined.
+
+\subsection{Robustness, OOD and calibration}
+Query input changes are brightness 0.55, five-pixel box blur, JPEG
+quality 35, and 24px square masks at the center and edge. Center masking
+lowered Rank-1 by 20 points, versus 6.25 for the same-size edge mask.
+This is evidence of central-pixel sensitivity on aligned crops. The
+synthetic color shortcut is a separate control. Neither observation
+isolates a semantic face feature.
+\begin{table}[ht]\centering\small
+\caption{Tuned development stress checks. R1, delta and FAR in percent.}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Query & R1 & $\Delta$R1 & FAR & Correct acc. & Rejected\\\midrule
+Clean & 42.50 & 0.00 & 4.00 & 12 & 65 \\
+Low light & 31.25 & -11.25 & 0.00 & 3 & 77 \\
+Box blur & 23.75 & -18.75 & 4.00 & 5 & 72 \\
+JPEG Q35 & 38.75 & -3.75 & 4.00 & 12 & 65 \\
+Center mask & 22.50 & -20.00 & 0.00 & 0 & 80 \\
+Edge mask & 36.25 & -6.25 & 2.00 & 7 & 70 \\
+\bottomrule
+\end{tabular}
+\end{table}
+Development accepted 4/100 unknown LFW queries. For off-domain controls it
+accepted 0/48 generated face-like queries, 0/96 procedural non-face inputs
+and 0/2 natural non-face photos from scikit-learn's Creative Commons temple
+and flower samples. These controls do not establish broad OOD reliability.
+
+\begin{figure*}[ht]\centering
+\includegraphics[width=.91\textwidth]{development-robustness-calibration.png}
+\caption{Development stress and OOD. The right panel uses calibration-fit data and is descriptive.}
+\end{figure*}
+
+The grouped cross-fitted development reliability diagram uses logistic
+cosine correctness probabilities and a constant fold-prevalence control.
+Fitted Brier was .12946 vs .15415 constant. ECE was .04821 vs .0250 constant.
+On fresh final data, the ranking score's candidate-correctness AUROC was
+.6427 and AP .2502. Fitted ECE .09139 met the numerical guide while Brier
+.09987 was worse than .09790 from a constant. The frozen gate accepted
+3 enrolled correctly, 7 enrolled incorrectly and 9 unknowns. It rejected
+90/100 enrolled probes. Unknown FAR was 6\%, above the development target.
+The app presents a similarity and human-review advice.
+
+\begin{figure}[ht]\centering
+\includegraphics[width=.94\columnwidth]{crossfit-reliability.png}
+\caption{Identity-grouped, out-of-fold development reliability.}
+\end{figure}
+
+\subsection{Seven observed failure cases}
+For each case, the target is the cosine between the query and its fixed
+leading gallery vector. Grad-CAM differentiates that target at the last
+convolution, averages gradients spatially, weights feature maps, then
+sums, clips at zero and normalizes. On perturbed inputs we keep the same
+candidate when generating both maps. The observed score/rank changes
+support the interventions. Attribution alone does not establish causality.
+\begin{table*}[ht]\centering\small
+\caption{Tuned validation failures; an enrolled query should rank its identity first and an unknown should be rejected.}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rp{2.4cm}rrrlp{7.4cm}@{}}\toprule
+Case & Error & Probe & True rank & Cosine & Gate & Evidence and proposed fix\\\midrule
+1 & Accepted unknown & 146 & -- & 0.8872 & Accept & The maximum impostor cosine exceeds the cutoff. Collect diverse unknown validation probes and test stronger rejection scores. \\
+2 & Rejected genuine leader & 34 & 1 & 0.7979 & Reject & A genuine first-ranked image lies below the cutoff. Improve same-identity score separation before adjusting the cutoff. \\
+3 & Accepted wrong enrolled candidate & 7 & 2 & 0.8880 & Accept & An impostor outranks the genuine gallery and exceeds the cutoff. Train with harder sampled identities and test on a new development cohort. \\
+4 & Low-light rank failure & 74 & 3 & 0.8071 & Reject & The same query ranked correctly before this single perturbation. Validate brightness augmentation on a separate cohort. \\
+5 & Blur-induced rank failure & 11 & 3 & 0.8081 & Reject & The same query ranked correctly before this single perturbation. Add blur augmentation and validate multiscale features. \\
+6 & Central-region masking failure & 27 & 2 & 0.7442 & Reject & The same query ranked correctly before this single perturbation. Validate occlusion-aware training and quality warnings. \\
+7 & Wrong first rank & 43 & 12 & 0.8824 & Accept & The first genuine image has rank greater than one. Improve the embedding with additional pose and appearance variation. \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\begin{figure*}[ht]\centering
+\fbox{\small Attribution figure available in the course edition.}
+\caption{Cosine-targeted maps, comparing clean and case-condition inputs without reproducing original photographs.}
+\end{figure*}
+
+\appendices
+\section{Frozen model card and trade-offs}
+\textbf{Use and limitations.} Local educational ranking of authorized,
+aligned photos, followed by independent human review. Surveillance,
+emergency identification and consequential identity decisions are out of
+scope. Small galleries, imbalanced public-figure LFW, overlapping genuine
+and impostor scores, and blur and lighting sensitivity limit transfer.
+Face detection and demographic performance were not verified. Restrict
+photos, identity paths and embeddings to authorized storage. A candidate
+never establishes identity. The separate case workspace uses structured
+metadata and does not enroll case photos in the research CNN.
+
+\textbf{Model and data.} Three CNN blocks, 2-by-2 spatial pooling,
+64 px bicubic RGB, and a unit 128-dimensional embedding.
+The 159,360-parameter model used 2,219 views of 260 LFW identities
+and cross-entropy plus batch-hard triplet loss. Training started
+from scratch. The original validation panel contained 80 enrolled
+and 100 unknown queries. The separate fresh final panel contained
+100 enrolled and 150 unknown queries. A separate locked paired
+panel used 80 enrolled probes and no unknowns.
+
+\textbf{Performance and rejection.} The cosine cutoff is
+\nolinkurl{0.8194849491119385}. Validation Rank-1 was 42.5\%
+and unknown FAR was 4/100. Fresh Rank-1 and Rank-5 were
+25\% and 53\%, and mAP was \nolinkurl{0.28873099815551045}.
+The gate correctly accepted 3/100 enrolled probes, made seven wrong
+enrolled accepts, rejected 90 enrolled probes and accepted 9/150
+unknowns (6\%, above the 5\% validation ceiling). Fresh enrolled macro
+recall after rejection is 3\%, derived from two queries for each of
+50 identities. Fresh macro-F1 cannot be reconstructed from the
+saved aggregate. The paired Rank-1 fell from 23.75\% to 12.50\%.
+All 80 shifted probes were rejected, yielding zero macro recall and
+macro-F1 with rejections. This misses the suggested 75\% shifted
+macro-F1. Shifted unknown FAR is undefined.
+
+\textbf{Calibration.} The app displays cosine similarity. The offline
+logistic map estimates top-candidate correctness. Fresh ECE was
+\nolinkurl{0.09139444761712659}. Its Brier loss
+\nolinkurl{0.09986736796943388} exceeded the constant-prevalence
+control \nolinkurl{0.09790123456790126}. Brier scores individual
+probability errors, whereas binned ECE can conceal within-bin errors.
+Correctness prevalence fell from 34/180 in validation to 25/250
+on fresh data and fresh correctness AUROC was 0.6427. These
+observations are consistent with weak calibration transfer.
+They do not isolate the cause of the Brier gap.
+
+\textbf{Efficiency and selection.} The 646,622-byte reference took
+\nolinkurl{1.170736999483779} ms per batch-one CPU forward on four
+threads, excluding decoding, preprocessing and gallery search.
+It meets the compute guidance. Slim FP32 took 0.952 ms and used
+418,014 bytes, but reached 28.75\% validation Rank-1 and 88\%
+unknown FAR at the fixed cutoff. Linear INT8 used 450,776 bytes
+but took 1.325 ms and reached 41.25\% Rank-1. Slim+INT8 used
+271,320 bytes and retained 88\% FAR. FP32 preserves the best
+observed development ranking and the chosen rejection behavior
+at modest compute cost. Those gains do not establish field robustness.
+
+\section{AI assistance disclosure}
+AI assisted implementation, experiments, documentation and report
+drafting. Team attribution details are recorded in the course edition.
+
+\begin{thebibliography}{99}
+\bibitem{lfw} G. B. Huang, M. Ramesh, T. Berg, and E. Learned-Miller,
+\emph{Labeled Faces in the Wild: A Database for Studying Face Recognition in
+Unconstrained Environments}, UMass Amherst Tech. Rep. 07-49, 2007.
+\bibitem{funneled} G. B. Huang, V. Jain, and E. Learned-Miller,
+\emph{Unsupervised Joint Alignment of Complex Images}, ICCV, 2007.
+\bibitem{archive} scikit-learn developers, \emph{LFW dataset loader and
+archive metadata}, \url{https://github.com/scikit-learn/scikit-learn/blob/main/sklearn/datasets/_lfw.py}.
+\bibitem{gradcam} R. R. Selvaraju et al., \emph{Grad-CAM: Visual Explanations
+from Deep Networks via Gradient-Based Localization}, ICCV, 2017.
+\bibitem{lecun} Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner,
+\emph{Gradient-based learning applied to document recognition},
+Proc. IEEE, vol. 86, no. 11, pp. 2278--2324, 1998.
+\bibitem{facenet} F. Schroff, D. Kalenichenko, and J. Philbin,
+\emph{FaceNet: A unified embedding for face recognition and clustering},
+CVPR, 2015.
+\bibitem{guo} C. Guo, G. Pleiss, Y. Sun, and K. Q. Weinberger,
+\emph{On calibration of modern neural networks}, ICML, 2017.
+\bibitem{fei} FEI, \emph{FEI Face Database, Original Images Part 1}.
+\url{https://fei.edu.br/~cet/facedatabase.html}.
+\bibitem{flowers} TensorFlow, \emph{Load and preprocess images: Flowers}.
+\url{https://www.tensorflow.org/tutorials/load_data/images}.
+\bibitem{vision} PyTorch, \emph{TorchVision models and pre-trained weights}.
+\url{https://docs.pytorch.org/vision/stable/models.html}.
+\bibitem{weights} PyTorch model downloads, ImageNet-1K V1:
+\nolinkurl{resnet18-f37072fd.pth},
+\nolinkurl{mobilenet_v3_small-047dcff4.pth}, and
+\nolinkurl{efficientnet_b0_rwightman-7f5810bc.pth},
+\url{https://download.pytorch.org/models/}.
+\bibitem{mobile} A. Howard et al., \emph{Searching for MobileNetV3}, ICCV, 2019.
+\bibitem{resnet} K. He, X. Zhang, S. Ren, and J. Sun,
+\emph{Deep residual learning for image recognition}, CVPR, 2016.
+\bibitem{effnet} M. Tan and Q. V. Le,
+\emph{EfficientNet: Rethinking model scaling for convolutional neural networks},
+ICML, 2019.
+\end{thebibliography}
+\end{document}

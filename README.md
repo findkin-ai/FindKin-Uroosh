@@ -42,6 +42,14 @@ npm.cmd --prefix web run build
 
 Tests bound to the authorized face gallery skip if its bundle is absent. The full query and browser checks use an authorized local research copy and isolate fictional case test data. [Test and browser commands](docs/findkin-web.md)
 
+## End-to-end testing with authorized images
+
+Use the [testing runbook](docs/private-testing.md) to run the included generated
+scenarios or assign your own authorized images to fictional reports. Run the
+case suite in an isolated workspace and keep your photographs and test databases
+private. See the [generated-fixture report](results/testing/framework-smoke.md)
+for observed outcomes and local timings.
+
 ## Evidence and reproduction
 
 - [Public IEEE report](report/findkin-submission-audit.pdf), [analysis notebook](report/lfw-compliance-analysis.ipynb), [technical audit](docs/submission-technical-audit.md), and [model card](MODEL_CARD.md).
